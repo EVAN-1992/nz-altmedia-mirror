@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-11-29T07:43:32Z",
+  "generated_utc": "2026-11-29T17:59:11Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "Quilae Wong Is No Kingmaker",
+        "url": "https://realitycheck.radio/quilae-wong-is-no-kingmaker/",
+        "date_utc": "2026-11-29T03:04:32Z",
+        "summary": "by Claire Deeks Rodney Hide made a crucial point on RCR’s election results webinar yesterday. “You’re only a kingmaker if you’ve got an option.” And that’s the problem for Qiulae Wong. Opportunity has seven seats, but it can’t deliver a majority for Labour. Its bottom lines are diametrically opposed to those of NZ First and ACT. So negotiations seem fraught with issues. But there is another option. Go back to the polls. A second election could leave the centre-right considerably stronger, and Opportunity out of Parliament altogether. The VoteSmart educational campaign we ran through RCR helped hundreds of thousands of New Zealanders understand something that had largely escaped mainstream discussion: how our two votes work under MMP, and this election’s extraordinary opportunity for strategic vote-splitting. We printed a million flyers, put up dozens of billboards and ran 21 full-page newspaper ads. We built multiple websites, reached more than a million people on social media and produced hundreds of hours of election interviews, commentary and analysis. And thousands of New Zealanders gave their time, money and considerable shoe leather to the cause. The legacy media did their ab"
+      },
+      {
+        "title": "What public service leaders model",
+        "url": "https://realitycheck.radio/what-public-service-leaders-model/",
+        "date_utc": "2026-11-28T23:09:44Z",
+        "summary": "by Dr Benno Blaschke ‘Culture eats strategy for breakfast,’ so the saying goes. In our new report, No Minister, we map the culture of New Zealand’s public service – the shared beliefs and norms of officials. We surveyed 718 public servants through Curia Market Research. We sorted surveyed officials by how they viewed ministers and democracy. Under the ‘Westminster bargain’, officials keep their jobs when the government changes. In return, they wholeheartedly and enthusiastically support successive governments, whatever their political persuasion. A full 83% of surveyed officials who trusted ministers’ judgement agreed that officials should put in their best effort to implement a lawful policy they think is misguided. Of those who distrusted ministers but still accepted that they have a democratic mandate to make decisions, 53% agreed. Among those who distrusted ministers’ judgement and rejected ministers’ democratic mandate, only 25% agreed to put in effort. These results call into question whether the public service is politically neutral. We asked what officials should do when they are convinced a minister is wrong. Majorities backed both open and covert interventions, including "
+      },
       {
         "title": "Putting the National Interest First",
         "url": "https://realitycheck.radio/putting-the-national-interest-first/",
@@ -109,18 +121,6 @@
         "title": "JOSHUA RILEY: Immigration Pause: Is Mass Migration Quietly Killing the Country?",
         "url": "https://realitycheck.radio/episodes/joshua-riley-immigration-pause-is-mass-migration-quietly-killing-the-country/",
         "date_utc": "2026-11-25T19:49:24Z",
-        "summary": ""
-      },
-      {
-        "title": "DEAN HARRISON: NZ’s Split Vote Shake-Up: Can Grassroots Power Keep Hipkins Out?",
-        "url": "https://realitycheck.radio/episodes/dean-harrison-nzs-split-vote-shake-up-can-grassroots-power-keep-hipkins-out/",
-        "date_utc": "2026-11-25T19:49:07Z",
-        "summary": ""
-      },
-      {
-        "title": "JOSHUA RILEY: NZ Immigration Voting Blocs: Is National Engineering Its Own Electorate?",
-        "url": "https://realitycheck.radio/episodes/joshua-riley-nz-immigration-voting-blocs-is-national-engineering-its-own-electorate/",
-        "date_utc": "2026-11-25T19:48:50Z",
         "summary": ""
       }
     ],
@@ -414,7 +414,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-27T23:03:26Z"
+      "newest_utc": "2026-11-29T03:04:32Z"
     },
     "rcr youtube": {
       "ok": true,
