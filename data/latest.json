@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-11-29T17:59:11Z",
+  "generated_utc": "2026-11-30T00:30:04Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "TIMOTHY ROBERTS: NSW Council for Civil Liberties President: Defence Legislation Raises Serious Civil Liberties Concerns",
+        "url": "https://realitycheck.radio/episodes/timothy-roberts-nsw-council-for-civil-liberties-president-defence-legislation-raises-serious-civil-liberties-concerns/",
+        "date_utc": "2026-11-29T23:40:21Z",
+        "summary": "Talking to Michael Arbon, Timothy Roberts, President of the NSW Council for Civil Liberties, warns that the Australian Government’s new defence legislation grants ministers sweeping powers to override existing laws while imposing restrictions on filming and photographing defence-related sites. For more on the NSW Council for Civil Liberties or find them on X [...] The post TIMOTHY ROBERTS: NSW Council for Civil Liberties President: Defence Legislation Raises Serious Civil Liberties Concerns appeared first on Reality Check Radio ."
+      },
+      {
+        "title": "MAREE’S MUSING: Kingmaker or Political Pariah?",
+        "url": "https://realitycheck.radio/episodes/marees-musing-kingmaker-or-political-pariah/",
+        "date_utc": "2026-11-29T21:08:38Z",
+        "summary": "Following the election deadlock, Maree Buscke examines National’s campaign failures, allegations of media influence and the challenge facing Qiulei Wong’s Opportunity Party. For election news that matters, get RCR Bites FREE every weekday The post MAREE’S MUSING: Kingmaker or Political Pariah? appeared first on Reality Check Radio ."
+      },
       {
         "title": "Quilae Wong Is No Kingmaker",
         "url": "https://realitycheck.radio/quilae-wong-is-no-kingmaker/",
@@ -110,21 +122,33 @@
         "url": "https://realitycheck.radio/no-thugs-veto/",
         "date_utc": "2026-11-25T23:00:20Z",
         "summary": "by Peter Williams We first heard of the thugs or […]"
-      },
-      {
-        "title": "CASEY HODGKINSON: Power & the Press: Is Independent Media the Last Line of Defence?",
-        "url": "https://realitycheck.radio/episodes/casey-hodgkinson-power-the-press-is-independent-media-the-last-line-of-defence/",
-        "date_utc": "2026-11-25T19:49:47Z",
-        "summary": ""
-      },
-      {
-        "title": "JOSHUA RILEY: Immigration Pause: Is Mass Migration Quietly Killing the Country?",
-        "url": "https://realitycheck.radio/episodes/joshua-riley-immigration-pause-is-mass-migration-quietly-killing-the-country/",
-        "date_utc": "2026-11-25T19:49:24Z",
-        "summary": ""
       }
     ],
     "youtube": [
+      {
+        "title": "\"I think this has to be a true coalition of three parties working together\" - Paul Henry, ACT MP",
+        "url": "https://www.youtube.com/shorts/jYgWf2qAMBI",
+        "date_utc": "2026-11-29T20:01:08Z",
+        "summary": "\"I think this has to be a true coalition of three parties working together\" - Paul Henry, ACT MP Paul Henry wants National, ACT and NZ First to operate as genuine equals in government, rather than National calling the shots. If National can't govern without ACT and NZ First, shouldn't all three parties have a proper seat at the table instead of two being treated like hired help? 🎥 Watch here: https://rcr.media/episodes/paul-henry-act-mp-act-pushing-for-a-genuine-three-party-coalition #RCRMedia"
+      },
+      {
+        "title": "This one million somehow was a spark that got 200+ people into this meeting last night at Gore...",
+        "url": "https://www.youtube.com/shorts/axdDjdd6Dmc",
+        "date_utc": "2026-11-29T19:01:36Z",
+        "summary": "\"This one million somehow was a spark that got 200+ people into this meeting last night at Gore, and another 700-800 online.\" - Jaspreet Boparai Farmlands' $1 million investment in AgriZero has sparked a major backlash among farmers questioning where their co-op's money is going. Could Farmlands' $1 million AgriZero investment become the spark for the biggest farmer revolt since the tractor protests of 2003? 🎥 Watch here: https://rcr.media/episodes/greenwashed-farmlands-shareholders-challenge-agrizero-investment #RCRMedia #Greenwashed"
+      },
+      {
+        "title": "\"Many names from New Zealand was actually basically stored, watched, tracked, monitored.\"",
+        "url": "https://www.youtube.com/watch?v=c2tiqQYmLZY",
+        "date_utc": "2026-11-29T18:30:54Z",
+        "summary": "\"Many names from New Zealand was actually basically stored, watched, tracked, monitored.\" Freddie Ponton - Global Affairs Associate Editor 21st Century Wire @21stCenturyWireTV Freddie Ponton questions why an Israeli government ministry would track the activities of pro-Palestine protesters in New Zealand. Should foreign governments be permitted to maintain files on New Zealand political activists simply because they disagree with their protests? 🎥 Watch here: https://rcr.media/episodes/freddie-ponton-associate-editor-21st-century-wire-israels-surveillance-of-australia-nz-protesters-revealed #RCRMedia"
+      },
+      {
+        "title": "I was choking on my cornies when I listened to national radio and heard people saying...",
+        "url": "https://www.youtube.com/shorts/4DLqeSMqgL4",
+        "date_utc": "2026-11-29T18:01:23Z",
+        "summary": "\"I was choking on my cornies when I listened to national radio and heard people saying: 'Oh, what we could do is have it like Germany, where someone wins a constituency, and because it's more than the party's vote, we tell them to stay home, that they're not an MP'.\" - Nick Smith, Nelson Mayor & Former National MP Nick Smith blasts the idea of denying electorate winners a seat in Parliament simply to make the numbers more proportional. Have MMP reformers spent so long crunching numbers in their ivory towers that they've forgotten the whole point of an election is to let people choose who represents them? 🎥 Watch here: https://rcr.media/episodes/nick-smith-nelson-mayor-the-case-for-protecting-electorate-mps #RCRMedia"
+      },
       {
         "title": "🇦🇺 Our hope is that Victoria changes the Equal Opportunity Act, we reinstate biological reality...",
         "url": "https://www.youtube.com/shorts/K6ZBxjGBxYY",
@@ -190,35 +214,29 @@
         "url": "https://www.youtube.com/watch?v=YjZN4ZQg8-0",
         "date_utc": "2026-11-28T02:45:40Z",
         "summary": "\"You're toast.\" - Rodney Hide, Former ACT Party Leader Rodney Hide predicts Opportunity could emerge from coalition talks with little more than a promise that Luxon will consider its policies. Will Opportunity's five bottom lines survive negotiations, or will Luxon turn them into five agenda items for a committee that never actually delivers? 😂 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-results-are-in #RCRMedia #Webinar"
-      },
-      {
-        "title": "A discussion about a Green Party politician's conduct raises questions about respect for Parliament",
-        "url": "https://www.youtube.com/shorts/WUO3THRVOfg",
-        "date_utc": "2026-11-27T22:47:05Z",
-        "summary": "\"It's not a disrespect to a piece of furniture or even a government minister; it's to our democracy.\" - Simon O’Connor, Former National Party MP A discussion about a Green Party politician's conduct raises questions about respect for Parliament and democratic institutions. Would a National, ACT or NZ First politician survive making the same comments, or does Parliament have one rule for the Greens and another for everyone else? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-results-are-in #RCRMedia #Webinar"
-      },
-      {
-        "title": "\"They can't decide who'll be Prime Minister. They can only affirm Mr Luxon as Prime Minister.\"",
-        "url": "https://www.youtube.com/shorts/85TIjiJbgqQ",
-        "date_utc": "2026-11-27T21:36:41Z",
-        "summary": "\"They can't decide who'll be Prime Minister. They can only affirm Mr Luxon as Prime Minister.\" - Rodney Hide, Former ACT Party Leader Rodney Hide argues that Opportunity can't realistically choose Labour, can't comfortably oppose National, and has little leverage in coalition negotiations. Is this the most unfortunate party name in New Zealand politics, or has Opportunity simply discovered that its biggest opportunity is to become Luxon's doormat? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-results-are-in #RCRMedia #Webinar"
-      },
-      {
-        "title": "\"New Zealanders that were unaware of the strategy before are certainly very aware of it now\"",
-        "url": "https://www.youtube.com/shorts/er4pblf3I8o",
-        "date_utc": "2026-11-27T20:01:58Z",
-        "summary": "\"New Zealanders that were unaware of the strategy before are certainly very aware of it now\" - Maree Buscke The first election possibly gave New Zealand a hung Parliament. The media frenzy gave VoteSmart an unexpected publicity boost. If there's a second election, could the mainstream media discover it accidentally taught thousands of Kiwis the very voting strategy it spent so much time criticising? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-results-are-in #RCRMedia #Webinar"
-      },
-      {
-        "title": "It seems like they haven't been taught critical thinking. They don't know how to challenge their...",
-        "url": "https://www.youtube.com/shorts/v-hfpUBoPhk",
-        "date_utc": "2026-11-27T19:02:21Z",
-        "summary": "\"It seems like they haven't been taught critical thinking. They don't know how to challenge their own views, or they're not willing to.\" - Brynn Neilson, Founder of NZ Media World Brynn Neilson questions whether journalism schools are producing independent investigators or graduates already programmed with a particular worldview. If a journalist graduates knowing exactly what to believe before they've investigated a single story, are they reporting the news or campaigning through it? 🎥 Watch here: https://rcr.media/episodes/the-fourth-estate-brynn-neilson-founder-of-nz-media-world-msm-bias-and-the-rise-of-the-fifth-estate #RCRMedia #TheFourthEstate"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Sam Uffindell On Marty Grenfell’s $150K+ Resignation Payout",
+        "url": "https://www.youtube.com/watch?v=rPS9vq2SFHI",
+        "date_utc": "2026-11-30T00:11:30Z",
+        "summary": ""
+      },
+      {
+        "title": "Graeme Edgeler Tells You Everything You Need to Know About Forming A Government",
+        "url": "https://www.youtube.com/watch?v=GvePQghRLos",
+        "date_utc": "2026-11-29T23:52:15Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket Explains Why We Are Going To Have Another Election",
+        "url": "https://www.youtube.com/watch?v=YTylbcIKtaI",
+        "date_utc": "2026-11-29T23:41:30Z",
+        "summary": ""
+      },
       {
         "title": "So Who Won The 2026 Election? The Winners, Losers & Future Predictions",
         "url": "https://www.youtube.com/watch?v=3_XrEnVfIHo",
@@ -290,27 +308,33 @@
         "url": "https://www.youtube.com/watch?v=wpmBGg-1-Dk",
         "date_utc": "2026-11-26T09:18:29Z",
         "summary": "Dying matters all right - Deborah McCullough on the new 'death doulas' and why you may need one."
-      },
-      {
-        "title": "Mary Blair, Wine Author & Expert On The Latest Happenings In The Wine Industry",
-        "url": "https://www.youtube.com/watch?v=qu2Lq5SQ9P0",
-        "date_utc": "2026-11-26T04:49:41Z",
-        "summary": "Mary Blair, wine author and expert on the latest happenings in the wine industry here and abroad."
-      },
-      {
-        "title": "Clinical Trials Contributed Greatly To NZ’s Economy, But We're At Risk Of Losing To Other Countries",
-        "url": "https://www.youtube.com/watch?v=5zX3CFoJvh0",
-        "date_utc": "2026-11-26T04:30:38Z",
-        "summary": "Graeme Jarvis, CEO of Medicines New Zealand - Clinical trials contributed greatly to New Zealand's economy last year, but we're at risk of losing trials and investment to other countries."
-      },
-      {
-        "title": "The AI Tool Being Used By ACC To Identify Injured People Whose Weekly Compensation Could Be Stopped",
-        "url": "https://www.youtube.com/watch?v=vCiXaPFIqGY",
-        "date_utc": "2026-11-26T03:46:03Z",
-        "summary": "Warren Forster, Lawyer and ACC Researcher - The AI tool being used by ACC to identify injured people whose weekly compensation could be stopped, and why this could be bad for genuine cases."
       }
     ],
     "opinions": [
+      {
+        "title": "Sam Uffindell On Marty Grenfell’s $150K+ Resignation Payout",
+        "url": "https://www.theplatform.kiwi/p/sam-uffindell-on-marty-grenfells",
+        "date_utc": "2026-11-29T23:55:29Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Graeme Edgeler Tells You Everything You Need to Know About Forming A Government",
+        "url": "https://www.theplatform.kiwi/p/graeme-edgeler-tells-you-everything",
+        "date_utc": "2026-11-29T23:44:30Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket Explains Why We Are Going To Have Another Election",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-explains-why-we-are",
+        "date_utc": "2026-11-29T23:36:16Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket - 30 November 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-30-november-2026",
+        "date_utc": "2026-11-29T22:39:41Z",
+        "summary": "Read more"
+      },
       {
         "title": "So Who Won The 2026 Election? The Winners, Losers & Future Predictions",
         "url": "https://www.theplatform.kiwi/p/so-who-won-the-2026-election-the",
@@ -358,30 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/top-pollster-david-farrar-says-this",
         "date_utc": "2026-11-27T03:23:00Z",
         "summary": "Read more"
-      },
-      {
-        "title": "Sean Plunket On The Announcement Of New Zealand's 2026 Election Results",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-on-the-announcement",
-        "date_utc": "2026-11-27T02:24:58Z",
-        "summary": ""
-      },
-      {
-        "title": "Michael Laws - 27 November 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-27-november-2026",
-        "date_utc": "2026-11-27T01:08:39Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Tameem From Centrist On Abusive Election Comments & Local Councils On Climate Change",
-        "url": "https://www.theplatform.kiwi/p/tameem-from-centrist-on-abusive-election",
-        "date_utc": "2026-11-26T22:59:20Z",
-        "summary": ""
-      },
-      {
-        "title": "Free Speech Fridays #184 – Stephen Franks & Muriel Newman",
-        "url": "https://www.theplatform.kiwi/p/free-speech-fridays-184-stephen-franks",
-        "date_utc": "2026-11-26T22:26:53Z",
-        "summary": "Free Speech Fridays with Stephen Franks & Muriel Newman is brought to you by the Free Speech Union. Read more"
       }
     ]
   },
@@ -408,7 +408,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-27T05:30:17Z"
+      "newest_utc": "2026-11-29T23:40:21Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -420,19 +420,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-29T07:30:47Z"
+      "newest_utc": "2026-11-29T20:01:08Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-27T19:55:10Z"
+      "newest_utc": "2026-11-30T00:11:30Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-11-27T19:20:50Z"
+      "newest_utc": "2026-11-29T23:55:29Z"
     }
   }
 }
