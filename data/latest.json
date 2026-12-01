@@ -1,130 +1,154 @@
 {
-  "generated_utc": "2026-11-30T14:00:21Z",
+  "generated_utc": "2026-12-01T05:55:16Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
       {
+        "title": "What Happens Next?",
+        "url": "https://realitycheck.radio/what-happens-next/",
+        "date_utc": "2026-12-01T03:53:33Z",
+        "summary": "by Rodney Hide New Zealand is now in untested constitutional […]"
+      },
+      {
+        "title": "JORDAN ABOU-ZEID: National Manager of Generation Liberty & Research Fellow at Institute of Public Affairs: Victoria’s Election Landslide — Can the Liberals Deliver?",
+        "url": "https://realitycheck.radio/episodes/jordan-abou-zeid-national-manager-of-generation-liberty-research-fellow-at-institute-of-public-affairs-victorias-election-landslide-can-the-liberals-deliver/",
+        "date_utc": "2026-12-01T02:25:18Z",
+        "summary": ""
+      },
+      {
+        "title": "IVOR CUMMINS: Irish Commentator: Severe EU Sanctions for Journalist Challenging Russia Narratives",
+        "url": "https://realitycheck.radio/episodes/ivor-cummins-irish-commentator-severe-eu-sanctions-for-journalist-challenging-russia-narratives/",
+        "date_utc": "2026-12-01T01:11:59Z",
+        "summary": ""
+      },
+      {
+        "title": "THE WILMS REPORT: With Tim Wilms: Victoria’s Election Shake-Up",
+        "url": "https://realitycheck.radio/episodes/the-wilms-report-with-tim-wilms-victorias-election-shake-up/",
+        "date_utc": "2026-11-30T23:36:35Z",
+        "summary": ""
+      },
+      {
+        "title": "RODNEY’S REFLECTIONS: Is New Zealand Facing Another Election?",
+        "url": "https://realitycheck.radio/episodes/rodneys-reflections-is-new-zealand-facing-another-election/",
+        "date_utc": "2026-11-30T22:57:55Z",
+        "summary": ""
+      },
+      {
+        "title": "THOMAS FAZI: Award-Winning Filmmaker & Journalist: The Brussels Empire: The EU’s Secret Coup Against Democracy",
+        "url": "https://realitycheck.radio/episodes/thomas-fazi-award-winning-filmmaker-journalist-the-brussels-empire-the-eus-secret-coup-against-democracy/",
+        "date_utc": "2026-11-30T19:27:27Z",
+        "summary": ""
+      },
+      {
         "title": "GRAEME EDGLER: NZ Constitutional & Electoral Law Expert: NZ’s Hung Parliament: What Happens Next?",
         "url": "https://realitycheck.radio/episodes/graeme-edgler-nz-constitutional-electoral-law-expert-nzs-hung-parliament-what-happens-next/",
         "date_utc": "2026-11-30T05:15:07Z",
-        "summary": "Maree Buscke speaks with constitutional and electoral law expert Graeme Edgeler about New Zealand’s hung Parliament and the challenges of forming a government. They examine possible coalition and confidence-and-supply arrangements, the parliamentary timeline, the Governor-General’s role and what would happen if negotiations fail. For more information visit ​Election2027.nz For election news that matters, [...] The post GRAEME EDGLER: NZ Constitutional & Electoral Law Expert: NZ’s Hung Parliament: What Happens Next? appeared first on Reality Check Radio ."
+        "summary": ""
       },
       {
         "title": "SIMON O’CONNOR & RODNEY HIDE: The Coalition Deadlock Examined",
         "url": "https://realitycheck.radio/episodes/simon-oconnor-rodney-hide-the-coalition-deadlock-examined/",
         "date_utc": "2026-11-30T02:40:18Z",
-        "summary": "Rodney Hide and Simon O’Connor examine the extraordinary election result and the political manoeuvering behind the struggle to form a government. They assess the pressures facing National, Winston Peters’ negotiating style, Labour’s leadership uncertainty and the positioning of the Greens and The Opportunity Party. For election news that matters, get RCR Bites FREE [...] The post SIMON O’CONNOR & RODNEY HIDE: The Coalition Deadlock Examined appeared first on Reality Check Radio ."
+        "summary": ""
       },
       {
         "title": "GUY HATCHARD: Food Safety and Natural Medicine Advocate: Highest September Death Toll on Record",
         "url": "https://realitycheck.radio/episodes/guy-hatchard-food-safety-and-natural-medicine-advocate-highest-september-death-toll-on-record/",
         "date_utc": "2026-11-30T02:28:37Z",
-        "summary": "Dr Guy Hatchard joins Paul Brennan to discuss the latest Stats NZ mortality figures, which he says show excess deaths remaining at elevated levels since 2021, alongside increases in hospital admissions, cancer and cardiac events. For more information: Stuff | Covid-19: Vaccine experts call for proof as Givealittle 'scam' page stays live Centrist [...] The post GUY HATCHARD: Food Safety and Natural Medicine Advocate: Highest September Death Toll on Record appeared first on Reality Check Radio ."
+        "summary": ""
       },
       {
         "title": "TIMOTHY ROBERTS: NSW Council for Civil Liberties President: Defence Legislation Raises Serious Civil Liberties Concerns",
         "url": "https://realitycheck.radio/episodes/timothy-roberts-nsw-council-for-civil-liberties-president-defence-legislation-raises-serious-civil-liberties-concerns/",
         "date_utc": "2026-11-29T23:40:21Z",
-        "summary": "Talking to Michael Arbon, Timothy Roberts, President of the NSW Council for Civil Liberties, warns that the Australian Government’s new defence legislation grants ministers sweeping powers to override existing laws while imposing restrictions on filming and photographing defence-related sites. For more on the NSW Council for Civil Liberties or find them on X [...] The post TIMOTHY ROBERTS: NSW Council for Civil Liberties President: Defence Legislation Raises Serious Civil Liberties Concerns appeared first on Reality Check Radio ."
+        "summary": ""
       },
       {
         "title": "MAREE’S MUSING: Kingmaker or Political Pariah?",
         "url": "https://realitycheck.radio/episodes/marees-musing-kingmaker-or-political-pariah/",
         "date_utc": "2026-11-29T21:08:38Z",
-        "summary": "Following the election deadlock, Maree Buscke examines National’s campaign failures, allegations of media influence and the challenge facing Qiulei Wong’s Opportunity Party. For election news that matters, get RCR Bites FREE every weekday The post MAREE’S MUSING: Kingmaker or Political Pariah? appeared first on Reality Check Radio ."
+        "summary": ""
+      },
+      {
+        "title": "BRYNN NEILSON: NZ Media Privatised: When Commerce Killed Balanced News Reporting",
+        "url": "https://realitycheck.radio/episodes/brynn-neilson-nz-media-privatised-when-commerce-killed-balanced-news-reporting/",
+        "date_utc": "2026-11-29T20:21:22Z",
+        "summary": ""
+      },
+      {
+        "title": "JEANNIE PATERSON: Privacy’s Hidden Cost: Are Governments Actually Protecting Your Data?",
+        "url": "https://realitycheck.radio/episodes/jeannie-paterson-privacys-hidden-cost-are-governments-actually-protecting-your-data/",
+        "date_utc": "2026-11-29T20:20:29Z",
+        "summary": ""
+      },
+      {
+        "title": "RCR WEBINAR: Results Are In!: Can Peters Ditch Qiulae Before Election Chaos Erupts?",
+        "url": "https://realitycheck.radio/episodes/rcr-webinar-results-are-in-can-peters-ditch-quilae-before-election-chaos-erupts/",
+        "date_utc": "2026-11-29T20:01:20Z",
+        "summary": ""
+      },
+      {
+        "title": "KIT KNIGHTLY: Russell Brand Trial: The Weaponised Justice System Coming For Everyone",
+        "url": "https://realitycheck.radio/episodes/kit-knightly-russell-brand-trial-the-weaponised-justice-system-coming-for-everyone/",
+        "date_utc": "2026-11-29T20:00:19Z",
+        "summary": ""
+      },
+      {
+        "title": "COLLEEN HARKIN: Victoria’s Landmark Bill: Protecting Women or Fuelling Trans Discrimination?",
+        "url": "https://realitycheck.radio/episodes/colleen-harkin-victorias-landmark-bill-protecting-women-or-fuelling-trans-discrimination/",
+        "date_utc": "2026-11-29T19:59:36Z",
+        "summary": ""
       },
       {
         "title": "Quilae Wong Is No Kingmaker",
         "url": "https://realitycheck.radio/quilae-wong-is-no-kingmaker/",
         "date_utc": "2026-11-29T03:04:32Z",
-        "summary": "by Claire Deeks Rodney Hide made a crucial point on RCR’s election results webinar yesterday. “You’re only a kingmaker if you’ve got an option.” And that’s the problem for Qiulae Wong. Opportunity has seven seats, but it can’t deliver a majority for Labour. Its bottom lines are diametrically opposed to those of NZ First and ACT. So negotiations seem fraught with issues. But there is another option. Go back to the polls. A second election could leave the centre-right considerably stronger, and Opportunity out of Parliament altogether. The VoteSmart educational campaign we ran through RCR helped hundreds of thousands of New Zealanders understand something that had largely escaped mainstream discussion: how our two votes work under MMP, and this election’s extraordinary opportunity for strategic vote-splitting. We printed a million flyers, put up dozens of billboards and ran 21 full-page newspaper ads. We built multiple websites, reached more than a million people on social media and produced hundreds of hours of election interviews, commentary and analysis. And thousands of New Zealanders gave their time, money and considerable shoe leather to the cause. The legacy media did their ab"
+        "summary": "by Claire Deeks Rodney Hide made a crucial point on […]"
       },
       {
         "title": "What public service leaders model",
         "url": "https://realitycheck.radio/what-public-service-leaders-model/",
         "date_utc": "2026-11-28T23:09:44Z",
-        "summary": "by Dr Benno Blaschke ‘Culture eats strategy for breakfast,’ so the saying goes. In our new report, No Minister, we map the culture of New Zealand’s public service – the shared beliefs and norms of officials. We surveyed 718 public servants through Curia Market Research. We sorted surveyed officials by how they viewed ministers and democracy. Under the ‘Westminster bargain’, officials keep their jobs when the government changes. In return, they wholeheartedly and enthusiastically support successive governments, whatever their political persuasion. A full 83% of surveyed officials who trusted ministers’ judgement agreed that officials should put in their best effort to implement a lawful policy they think is misguided. Of those who distrusted ministers but still accepted that they have a democratic mandate to make decisions, 53% agreed. Among those who distrusted ministers’ judgement and rejected ministers’ democratic mandate, only 25% agreed to put in effort. These results call into question whether the public service is politically neutral. We asked what officials should do when they are convinced a minister is wrong. Majorities backed both open and covert interventions, including "
+        "summary": "by Dr Benno Blaschke ‘Culture eats strategy for breakfast,’ so […]"
       },
       {
         "title": "Putting the National Interest First",
         "url": "https://realitycheck.radio/putting-the-national-interest-first/",
         "date_utc": "2026-11-27T23:03:26Z",
-        "summary": "by Dr Muriel Newman COP31, the United Nations’ annual climate change pilgrimage, has ended in chaos. The 93,000 delegates who jetted into the Turkish resort city of Antalya to save the planet from man-made global warming could not agree, and the summit collapsed after major fossil-fuel producers and users refused to sign any deal calling for a phase-out of coal, oil, or gas. Our caretaker Climate Minister Simon Watts, who attended to reaffirm New Zealand’s commitment to the Paris Agreement, promoted our expansion of renewable energy, our Emissions Trading Scheme, our low-methane livestock research, and our Pacific Island climate resilience funding. He also signalled the imminent release of a unified National Flood Map to assist homeowners, banks, insurance companies, councils, infrastructure planners, and emergency services to make better informed decisions. This comes directly on the back of Westpac’s recent move to tighten mortgage criteria for homes deemed at high risk of flooding, landslips, or coastal erosion. Under growing regulatory pressure from the Reserve Bank, long-term hazard assessments are being embedded into lending decisions, reducing loan amounts, and shortening mo"
+        "summary": "by Dr Muriel Newman COP31, the United Nations’ annual climate […]"
       },
       {
         "title": "RCR WEBINAR: Politics: The Results Are In!",
         "url": "https://realitycheck.radio/episodes/rcr-webinar-politics-the-results-are-in/",
         "date_utc": "2026-11-27T05:30:17Z",
         "summary": "Maree Buscke is joined by former ACT leader Rodney Hide, former National leader Don Brash and Simon O’Connor to analyse the final election results and the resulting hung Parliament. They examine the implications for coalition negotiations, arguing that The Opportunity Party has less leverage than its numbers suggest, given its policy differences with ACT [...] The post RCR WEBINAR: Politics: The Results Are In! appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "KIT KNIGHTLY: Editor OffGuardian UK: Russell Brand and the Erosion of Justice",
-        "url": "https://realitycheck.radio/episodes/kit-knightly-editor-offguardian-uk-russell-brand-and-the-erosion-of-justice/",
-        "date_utc": "2026-11-27T04:18:32Z",
-        "summary": "Paul Brennan talks with Kit Knightley, editor of OffGuardian, about the Russell Brand case and what it reveals about changes to the British justice system. They examine concerns over the presumption of innocence, fair trials and expanding state powers, before turning to AI-powered cyberattacks, digital vulnerability and the possibility that growing security threats [...] The post KIT KNIGHTLY: Editor OffGuardian UK: Russell Brand and the Erosion of Justice appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "DEREK GOOD & MONIQUE MCKAY: Founder of Giving Machines & Chair of Feed the Need: Giving Machines Bring Direct Christmas Giving",
-        "url": "https://realitycheck.radio/episodes/derek-good-monique-mckay-founder-of-giving-machines-chair-of-feed-the-need-giving-machines-bring-direct-christmas-giving/",
-        "date_utc": "2026-11-27T03:47:07Z",
-        "summary": "Giving Machines are returning to New Zealand this Christmas, offering Kiwis a hands-on way to support 32 local charities, with 100% of donations going directly to the chosen cause. Joining Simon O'Connor, Derek Good explains how the initiative works and where people can find the machines, while Feed the Need’s Monique McKay discusses [...] The post DEREK GOOD & MONIQUE MCKAY: Founder of Giving Machines & Chair of Feed the Need: Giving Machines Bring Direct Christmas Giving appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "SIMON COURT: ACT Party MP: Coalition Negotiations Begin as ACT Sets Its Priorities",
-        "url": "https://realitycheck.radio/episodes/simon-court-act-party-mp-coalition-negotiations-begin-as-act-sets-its-priorities/",
-        "date_utc": "2026-11-27T02:45:42Z",
-        "summary": "ACT MP Simon Court joins Maree Buscke to discuss the final election results and the challenges facing coalition negotiations, expressing confidence that ACT, National and NZ First can reach an agreement with Opportunity. He identifies potential areas of common ground, including resource management reform and environmental policy, while outlining ACT’s priorities for the [...] The post SIMON COURT: ACT Party MP: Coalition Negotiations Begin as ACT Sets Its Priorities appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "GREENWASHED: COP31: Climate Conference Spending Under Scrutiny",
-        "url": "https://realitycheck.radio/episodes/greenwashed-cop31-climate-conference-spending-under-scrutiny/",
-        "date_utc": "2026-11-27T02:26:02Z",
-        "summary": "Jaspreet Boparai and Don Nicolson discuss the costs and outcomes of COP31 in Turkey, questioning the value of taxpayer-funded delegations, luxury travel and extensive spending on the annual climate conference. For more information: Australian Indian Radio | 93 Officials & a $2.6M Bill: Australia’s COP31 Delegation Sparks Heated Debate The post GREENWASHED: COP31: Climate Conference Spending Under Scrutiny appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "National’s failure began in Opposition",
-        "url": "https://realitycheck.radio/nationals-failure-began-in-opposition/",
-        "date_utc": "2026-11-27T01:12:32Z",
-        "summary": "by Richard Prebble If, on the final count, National cannot form a government, it won’t be because of MMP. National did not win enough votes. Under Labour, government expenditure had increased by almost $1.2 billion a week, debt had nearly tripled, and public service numbers had increased by a third. Luxon and Willis in opposition fundamentally misread the scale of the crisis and their solution was to campaign promising tax cuts. In government, the tax cuts were never fully funded. Spending, borrowing and the size of the public service are now greater than when Labour left office. The Reserve Bank forecasts inflation above 4% by Christmas. Real GDP per person has fallen. The coalition did not lack announcements. What it lacked was urgency. Nicola Willis was determined not to be a one-term Finance Minister like Ruth Richardson. Her reluctance to undertake urgent reform means she has become what she feared, but unlike Richardson, with little to show for it. National needs more than a new leader. It needs an intellectually honest examination of why, three years after being elected to fix the cost of living, it remains the voters’ number one concern. Originally published on I’ve Been Th"
-      },
-      {
-        "title": "Few Leave on Their Own Terms",
-        "url": "https://realitycheck.radio/few-leave-on-their-own-terms/",
-        "date_utc": "2026-11-26T23:00:28Z",
-        "summary": "by Simon O’Connor I’ve said over many years that very few MPs leave Parliament the way they’d hope, and even fewer leave at a time of their own choosing. Arguably none really do, because MPs are always weighing up the circumstances around them and making decisions accordingly. Most Members of Parliament leave because they lose their electorate seat, or their list ranking is too low to bring them back. Some can see the writing on the wall and jump before they’re pushed, and I’d put Jacinda Ardern’s departure in that category. Plenty of others go because of a scandal. Across every political party, over many years, we can all think of those MPs who had to leave for a variety of inappropriate behaviour. The list is too long to enter here. It happens right across the political spectrum, from moral failings to financial impropriety, and more in between! A few examples might suffice. We all remember NZ First and Winston Peters going with Labour and forming government in 2017, and yet, three years later, with only 2.7% of the vote, the entire caucus was out of Parliament. In 2023 Labour’s Nanaia Mahuta, a former Foreign Minister, lost her Hauraki-Waikato seat, and as she wasn’t on the list"
-      },
-      {
-        "title": "Riding Shotgun – ep 71: When Journalism Lost Its Way We All Did",
-        "url": "https://realitycheck.radio/riding-shotgun-ep-71-when-journalism-lost-its-way-we-all-did/",
-        "date_utc": "2026-11-26T20:01:23Z",
-        "summary": "by Rachel Stewart By the time you see this, the result of the election will likely be known. We may be settled and clear about that part of it, or we may even be heading back to the ballot box. Who knows? But here’s what I do know. Despite the outcome, the variables, and the endless talking heads, we are kind of screwed. Because we’re living in a time where democracy is a veneer, and the results are just shuffling the deck chairs on that iceberg-bound ship. Too negative? Well, maybe. But realistic. Having predicted before the election that if the results weren’t crystal clear, we would have cries of “vote rigging” and “voter suppression”, I take no pleasure in being right. Well, maybe a little bit. But what have we become? I think it’s better to be me. See the veneer of democracy for what it is rather than go all in and lose your freaking mind. The left bloc has certainly shown that they’re prone to bouts of hysteria. It’s a symptom of a much deeper malaise. And that is that trust in not only the body politic has broken but, even more than that, we’ve also lost trust in ourselves. What do I mean by this? I can only give you my rough reckons based on nothing other than intuition and"
-      },
-      {
-        "title": "GREENWASHED: Farmlands Shareholders Challenge AgriZero Investment",
-        "url": "https://realitycheck.radio/episodes/greenwashed-farmlands-shareholders-challenge-agrizero-investment/",
-        "date_utc": "2026-11-26T19:49:54Z",
-        "summary": "Jaspreet Boparai and Don Nicolson discuss a heated Farmlands AGM where shareholders challenged the cooperative’s $1 million investment in AgriZero, a partnership targeting agricultural emissions. They examine the resolutions put forward by farmer Paige Wills, concerns over shareholder consultation and the commercial justification for the investment. For more information: Farmers Weekly | Farmlands [...] The post GREENWASHED: Farmlands Shareholders Challenge AgriZero Investment appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "THE FOURTH ESTATE: Brynn Neilson, founder of NZ Media World: MSM Bias and the Rise of the Fifth Estate",
-        "url": "https://realitycheck.radio/episodes/the-fourth-estate-brynn-neilson-founder-of-nz-media-world-msm-bias-and-the-rise-of-the-fifth-estate/",
-        "date_utc": "2026-11-26T05:03:14Z",
-        "summary": ""
-      },
-      {
-        "title": "What Now?",
-        "url": "https://realitycheck.radio/what-now/",
-        "date_utc": "2026-11-26T03:07:07Z",
-        "summary": "by Nathan Smith We’ll have to wait to see if […]"
-      },
-      {
-        "title": "HRVOJE MORIC: Geopolitical Journalist & Podcaster: Cyber Attacks – The Gateway to Digital Control?",
-        "url": "https://realitycheck.radio/episodes/hrvoje-moric-geopolitical-journalist-podcaster-cyber-attacks-the-gateway-to-digital-control/",
-        "date_utc": "2026-11-26T01:40:23Z",
-        "summary": ""
       }
     ],
     "youtube": [
+      {
+        "title": "\"So, in Europe, the EU can condemn you without a trial.\" - Freddie Ponton",
+        "url": "https://www.youtube.com/watch?v=JbCxFwAbAww",
+        "date_utc": "2026-12-01T05:15:44Z",
+        "summary": "\"So, in Europe, the EU can condemn you without a trial.\" - Freddie Ponton - Global Affairs Associate Editor 21st Century Wire The EU has sanctioned Irish RT correspondent Chay Bowes over alleged Russian information manipulation, prompting Freddie Ponton to raise serious concerns about press freedom. Should a journalist accused of spreading propaganda face financial sanctions before their case has ever been tested in a courtroom? 🎥 Watch here: https://rcr.media/episodes/freddie-ponton-associate-editor-21st-century-wire-israels-surveillance-of-australia-nz-protesters-revealed #RCRMedia"
+      },
+      {
+        "title": "With children, because we are distributing through schools, we hear absolutely heartbreaking...",
+        "url": "https://www.youtube.com/shorts/2SggMJpPN6k",
+        "date_utc": "2026-11-30T19:03:10Z",
+        "summary": "\"With children, because we are distributing through schools, we hear absolutely heartbreaking stories.\" - Monique McKay, Chair of Feed the Need Monique McKay reveals the heartbreaking reality behind the food parcels being delivered to struggling New Zealand families. While Christmas shopping centres are overflowing with presents, how many children are simply hoping there's enough food at home this summer? 🎥 Watch here: https://rcr.media/episodes/derek-good-monique-mckay-founder-of-giving-machines-chair-of-feed-the-need-giving-machines-bring-direct-christmas-giving #RCRMedia"
+      },
+      {
+        "title": "\"ACT's policy has always been that we shouldn't have Māori seats.\" - Paul Henry, ACT MP",
+        "url": "https://www.youtube.com/watch?v=qbAgslHHQpQ",
+        "date_utc": "2026-11-30T18:31:13Z",
+        "summary": "\"ACT's policy has always been that we shouldn't have Māori seats.\" - Paul Henry, ACT MP Paul Henry argues that MMP already provides substantial Māori representation, while acknowledging that abolishing dedicated electorates could hurt National. Isn't the real test of a political principle whether you're prepared to defend it even when it costs your side votes? 🎥 Watch here: https://rcr.media/episodes/paul-henry-act-mp-act-pushing-for-a-genuine-three-party-coalition #RCRMedia"
+      },
+      {
+        "title": "\"So they cover any operating costs, even the credit card fees.\" - Derek Good",
+        "url": "https://www.youtube.com/shorts/s3lULai9Aok",
+        "date_utc": "2026-11-30T18:02:42Z",
+        "summary": "\"So they cover any operating costs, even the credit card fees.\" - Derek Good, Founder of Giving Machines Derek Good explains how the Church of Jesus Christ of Latter-day Saints sponsors Giving Machines, allowing 100% of donations to reach participating charities. If Giving Machines can get every dollar to charity, could this become the gold standard for transparent Christmas giving? 🎥 Watch here: https://rcr.media/episodes/derek-good-monique-mckay-founder-of-giving-machines-chair-of-feed-the-need-giving-machines-bring-direct-christmas-giving #RCRMedia"
+      },
       {
         "title": "SIMON O’CONNOR & RODNEY HIDE: The Coalition Deadlock Examined",
         "url": "https://www.youtube.com/watch?v=OEzpXNzk3q0",
@@ -190,35 +214,53 @@
         "url": "https://www.youtube.com/watch?v=c2tiqQYmLZY",
         "date_utc": "2026-11-29T18:30:54Z",
         "summary": "\"Many names from New Zealand was actually basically stored, watched, tracked, monitored.\" Freddie Ponton - Global Affairs Associate Editor 21st Century Wire @21stCenturyWireTV Freddie Ponton questions why an Israeli government ministry would track the activities of pro-Palestine protesters in New Zealand. Should foreign governments be permitted to maintain files on New Zealand political activists simply because they disagree with their protests? 🎥 Watch here: https://rcr.media/episodes/freddie-ponton-associate-editor-21st-century-wire-israels-surveillance-of-australia-nz-protesters-revealed #RCRMedia"
-      },
-      {
-        "title": "I was choking on my cornies when I listened to national radio and heard people saying...",
-        "url": "https://www.youtube.com/shorts/4DLqeSMqgL4",
-        "date_utc": "2026-11-29T18:01:23Z",
-        "summary": "\"I was choking on my cornies when I listened to national radio and heard people saying: 'Oh, what we could do is have it like Germany, where someone wins a constituency, and because it's more than the party's vote, we tell them to stay home, that they're not an MP'.\" - Nick Smith, Nelson Mayor & Former National MP Nick Smith blasts the idea of denying electorate winners a seat in Parliament simply to make the numbers more proportional. Have MMP reformers spent so long crunching numbers in their ivory towers that they've forgotten the whole point of an election is to let people choose who represents them? 🎥 Watch here: https://rcr.media/episodes/nick-smith-nelson-mayor-the-case-for-protecting-electorate-mps #RCRMedia"
-      },
-      {
-        "title": "🇦🇺 Our hope is that Victoria changes the Equal Opportunity Act, we reinstate biological reality...",
-        "url": "https://www.youtube.com/shorts/K6ZBxjGBxYY",
-        "date_utc": "2026-11-29T07:30:47Z",
-        "summary": "🇦🇺 \"Our hope is that Victoria changes the Equal Opportunity Act, we reinstate biological reality, and that women have standing, and then other states will follow suit.\" - Colleen Harkin, One Nation Victorian Deputy Leader 🇦🇺 Colleen Harkin outlines One Nation's push to change Victoria's gender laws, hoping it will spark similar reforms across Australia. Could Victoria become the first domino in a nationwide rethink of how Australian law protects women-only spaces? 🎥 Watch here: https://rcr.media/episodes/colleen-harkin-one-nation-victorian-deputy-leader-targeting-victorias-gender-laws #RCRMedia"
-      },
-      {
-        "title": "If you thought you were signing up for, I don't know, a streaming service, and all of a sudden...",
-        "url": "https://www.youtube.com/shorts/h-XKYmpw5Fc",
-        "date_utc": "2026-11-29T07:00:56Z",
-        "summary": "🇦🇺 \"If you thought you were signing up for, I don't know, a streaming service, and all of a sudden the cost of your insurance premiums has gone up because your watching preferences have been shared with an insurer.\" - Professor Jeannie Paterson, University of Melbourne Law Professor 🇦🇺 Professor Jeannie Paterson raises a hypothetical but disturbing possibility: personal information collected by one service being used by completely different businesses. Should an algorithm be allowed to decide you're a financial or health risk based on what you watch, buy or browse in private? 🎥 Watch here: https://rcr.media/episodes/jeannie-paterson-university-of-melbourne-law-professor-ais-growing-power-ethical-challenges #RCRMedia"
-      },
-      {
-        "title": "\"We need to kind of bring back some sort of strong archetypal masculine energy that says 'enough!'.\"",
-        "url": "https://www.youtube.com/shorts/ceyVoMZMR8s",
-        "date_utc": "2026-11-29T06:30:39Z",
-        "summary": "\"We need to kind of bring back some sort of strong archetypal masculine energy that says 'enough!'.\" - Rachel Stewart Rachel Stewart calls for stronger leadership and social responsibility as pornography becomes more accessible, extreme and technologically sophisticated. Have we become so afraid of drawing moral boundaries that we've forgotten adults have a responsibility to protect the next generation? Rachel Stewart and Maree Buscke examine how pornography has evolved from hidden magazines to an instantly accessible, multi-billion-dollar online industry, and the growing impact on children, relationships and intimacy. 🎥 Watch here: https://rcr.media/episodes/both-barrels-with-maree-buscke-rachel-stewart-the-cost-to-youth-with-pornographys-digital-explosion #RCRMedia #BothBarrels"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "More Judicial Activism - Appeals Court Use Treaty To Attack Stanford's Education Reforms,",
+        "url": "https://www.youtube.com/watch?v=Ro3LyabvDUs",
+        "date_utc": "2026-12-01T04:39:00Z",
+        "summary": "More judicial activism - Appeals Court use Treaty to attack Stanford's education reforms, (with Gary Judd KC)"
+      },
+      {
+        "title": "More Judicial Activism - Appeals Court Use Treaty To Attack Stanford's Education Reforms,",
+        "url": "https://www.youtube.com/watch?v=G0LrdpQhJcI",
+        "date_utc": "2026-12-01T04:28:51Z",
+        "summary": "More judicial activism - Appeals Court use Treaty to attack Stanford's education reforms, (with Gary Judd KC)"
+      },
+      {
+        "title": "Cotality's Nick Goodall On Why Nz's Housing Market Is Amongst Worst In Western World.",
+        "url": "https://www.youtube.com/watch?v=gAFY4_bh5JM",
+        "date_utc": "2026-12-01T04:04:31Z",
+        "summary": "Cotality's Nick Goodall on why NZ's housing market is amongst worst in western world."
+      },
+      {
+        "title": "Tuku Morgan Wants Winston Peters To Consider Labour Coalition",
+        "url": "https://www.youtube.com/watch?v=JuyxZSM0KrA",
+        "date_utc": "2026-12-01T00:49:14Z",
+        "summary": "Tuku Morgan Wants Winston Peters to Consider Labour Coalition"
+      },
+      {
+        "title": "Richard Prebble Unloads On Christopher Luxon",
+        "url": "https://www.youtube.com/watch?v=C-qFGbqYBdk",
+        "date_utc": "2026-11-30T23:29:51Z",
+        "summary": "Richard Prebble Unloads On Christopher luxon"
+      },
+      {
+        "title": "Tim Costley On Future Of Fire Emergency Nz After Ceo And Deputy Departure",
+        "url": "https://www.youtube.com/watch?v=iYTkdJqqFTU",
+        "date_utc": "2026-11-30T21:48:57Z",
+        "summary": "Tim Costley on Future of Fire Emergency NZ After CEO and Deputy Departure"
+      },
+      {
+        "title": "Don Brash Speculates On Winston Peters Coalition Moves",
+        "url": "https://www.youtube.com/watch?v=erTDx8-NF70",
+        "date_utc": "2026-11-30T21:43:52Z",
+        "summary": "Don Brash Speculates on Winston Peters Coalition Moves"
+      },
       {
         "title": "Former Ab Coach Laurie Mains Reviews The Nations Cup And The All Blacks' Season.",
         "url": "https://www.youtube.com/watch?v=Dv4BX70xDdY",
@@ -266,121 +308,79 @@
         "url": "https://www.youtube.com/watch?v=YTylbcIKtaI",
         "date_utc": "2026-11-29T23:41:30Z",
         "summary": ""
-      },
-      {
-        "title": "So Who Won The 2026 Election? The Winners, Losers & Future Predictions",
-        "url": "https://www.youtube.com/watch?v=3_XrEnVfIHo",
-        "date_utc": "2026-11-27T19:55:10Z",
-        "summary": "Ashley Church - So who won 2026's general election? The winners, losers and future predictions."
-      },
-      {
-        "title": "Catherine Cooke On The Campaign To Get A Breast Cancer Drug Funded & More",
-        "url": "https://www.youtube.com/watch?v=S1uPlwvzm1k",
-        "date_utc": "2026-11-27T18:53:01Z",
-        "summary": "Catherine Cooke, Breast Cancer advocate - The campaign to get a breast cancer drug funded, human-rights complaints against Pharmac and her work supporting families affected by eating disorders."
-      },
-      {
-        "title": "The MSM & Their Lies - The Freedom Movement Was Right!",
-        "url": "https://www.youtube.com/watch?v=80R1D1wcnwE",
-        "date_utc": "2026-11-27T07:48:38Z",
-        "summary": "The MSM and their lies - the freedom movement was right!"
-      },
-      {
-        "title": "The Past, Present & Future Of Car Ownership With Transport Legend Allan Dick",
-        "url": "https://www.youtube.com/watch?v=X_yKqUvECu0",
-        "date_utc": "2026-11-27T06:56:45Z",
-        "summary": "The past, present and future of car ownership with transport legend Allan Dick"
-      },
-      {
-        "title": "You're Giving $820K Of Taxpayer Money To A Radical Marxist Trans Activist - Why?",
-        "url": "https://www.youtube.com/watch?v=dRGT67KhtV0",
-        "date_utc": "2026-11-27T06:18:30Z",
-        "summary": "You're giving $820K of taxpayer money to a radical Marxist trans activist - why?"
-      },
-      {
-        "title": "Jaqui Lane On An Australia That Has Its Own Problems.",
-        "url": "https://www.youtube.com/watch?v=PrE5JZ1S1xc",
-        "date_utc": "2026-11-27T03:24:54Z",
-        "summary": "Jaqui Lane on an Australia that has its own problems."
-      },
-      {
-        "title": "Top Pollster David Farrar Says This Election May Not Be Over, Even Yet.",
-        "url": "https://www.youtube.com/watch?v=A1Hmpa4n67s",
-        "date_utc": "2026-11-27T03:18:15Z",
-        "summary": "Top pollster David Farrar says this election may not be over, even yet."
       }
     ],
     "opinions": [
       {
+        "title": "More Judicial Activism- Appeals Court Use Treaty To Attack Stanford's Education Reforms, (With Gary Judd Kc)",
+        "url": "https://www.theplatform.kiwi/p/more-judicial-activism-appeals-court",
+        "date_utc": "2026-12-01T04:36:13Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Cotality's Nick Goodall On Why Nz's Housing Market Is Amongst Worst In Western World.",
+        "url": "https://www.theplatform.kiwi/p/cotalitys-nick-goodall-on-why-nzs",
+        "date_utc": "2026-12-01T03:52:59Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Leah Panapa - 1 Dec 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-1-dec-2026",
+        "date_utc": "2026-12-01T03:11:53Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Tuku Morgan Wants Winston Peters To Consider Labour Coalition",
+        "url": "https://www.theplatform.kiwi/p/tuku-morgan-wants-winston-peters",
+        "date_utc": "2026-12-01T00:35:39Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Michael Laws - 1 Dec 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-1-dec-2026",
+        "date_utc": "2026-12-01T00:29:18Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket - 1 Dec 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-1-dec-2026",
+        "date_utc": "2026-12-01T00:22:27Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket - 01 November 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-01-november-2026",
+        "date_utc": "2026-11-30T23:43:22Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Richard Prebble Unloads On Christopher luxon",
+        "url": "https://www.theplatform.kiwi/p/richard-prebble-unloads-on-christopher",
+        "date_utc": "2026-11-30T23:35:08Z",
+        "summary": ""
+      },
+      {
+        "title": "Richard Prebble On Why Chris Luxon Is The Downfall Of The National Party",
+        "url": "https://www.theplatform.kiwi/p/richard-prebble-on-why-chris-luxon",
+        "date_utc": "2026-11-30T23:28:44Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Don Brash Speculates On Winston Peters Coalition Moves",
+        "url": "https://www.theplatform.kiwi/p/don-brash-speculates-on-winston-peters",
+        "date_utc": "2026-11-30T21:48:03Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Tim Costley On Future Of Fire Emergency Nz After Ceo And Deputy Departure",
+        "url": "https://www.theplatform.kiwi/p/tim-costley-on-future-of-fire-emergency",
+        "date_utc": "2026-11-30T21:47:00Z",
+        "summary": "Read more"
+      },
+      {
         "title": "Former Ab Coach Laurie Mains Reviews The Nations Cup And The All Blacks' Season.",
         "url": "https://www.theplatform.kiwi/p/former-ab-coach-laurie-mains-reviews",
         "date_utc": "2026-11-30T06:11:48Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "A University Professor Faced Disciplinary Action For Stating An Obvious Truth (Audio only)",
-        "url": "https://www.theplatform.kiwi/p/a-university-professor-faced-disciplinary",
-        "date_utc": "2026-11-30T02:09:09Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Michael Laws - 30 November 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-30-november-2026",
-        "date_utc": "2026-11-30T01:20:26Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Taxpayers Union's Jordan Williams On The Opportunity Party, The Local Government Disaster",
-        "url": "https://www.theplatform.kiwi/p/taxpayers-unions-jordan-williams-b72",
-        "date_utc": "2026-11-30T01:06:01Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Will The Nats Waste 820,000 List Votes Again In A New Election?",
-        "url": "https://www.theplatform.kiwi/p/will-the-nats-waste-820000-list-votes",
-        "date_utc": "2026-11-30T00:56:57Z",
-        "summary": ""
-      },
-      {
-        "title": "Chris Trotter On What’s To Come After Final Election Results",
-        "url": "https://www.theplatform.kiwi/p/chris-trotter-on-whats-to-come-after",
-        "date_utc": "2026-11-30T00:45:41Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Sam Uffindell On Marty Grenfell’s $150K+ Resignation Payout",
-        "url": "https://www.theplatform.kiwi/p/sam-uffindell-on-marty-grenfells",
-        "date_utc": "2026-11-29T23:55:29Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Graeme Edgeler Tells You Everything You Need to Know About Forming A Government",
-        "url": "https://www.theplatform.kiwi/p/graeme-edgeler-tells-you-everything",
-        "date_utc": "2026-11-29T23:44:30Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Sean Plunket Explains Why We Are Going To Have Another Election",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-explains-why-we-are",
-        "date_utc": "2026-11-29T23:36:16Z",
-        "summary": ""
-      },
-      {
-        "title": "Sean Plunket - 30 November 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-30-november-2026",
-        "date_utc": "2026-11-29T22:39:41Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "So Who Won The 2026 Election? The Winners, Losers & Future Predictions",
-        "url": "https://www.theplatform.kiwi/p/so-who-won-the-2026-election-the",
-        "date_utc": "2026-11-27T19:20:50Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Catherine Cooke On The Campaign To Get A Breast Cancer Drug Funded & More",
-        "url": "https://www.theplatform.kiwi/p/catherine-cooke-on-the-campaign-to",
-        "date_utc": "2026-11-27T18:27:19Z",
         "summary": "Read more"
       }
     ]
@@ -396,19 +396,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-26T03:07:07Z"
+      "newest_utc": "2026-12-01T03:53:33Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-26T05:03:14Z"
+      "newest_utc": "2026-12-01T02:25:18Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-30T05:15:07Z"
+      "newest_utc": "2026-12-01T02:25:18Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -420,19 +420,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-30T13:04:05Z"
+      "newest_utc": "2026-12-01T05:15:44Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-11-30T06:12:44Z"
+      "newest_utc": "2026-12-01T04:39:00Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-11-30T06:11:48Z"
+      "newest_utc": "2026-12-01T04:36:13Z"
     }
   }
 }
