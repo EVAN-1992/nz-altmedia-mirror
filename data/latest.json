@@ -1,8 +1,50 @@
 {
-  "generated_utc": "2026-12-03T02:42:30Z",
+  "generated_utc": "2026-12-04T04:35:21Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "MICHAEL ARBON: NSW Moves to Digitally Identify Newborns",
+        "url": "https://realitycheck.radio/episodes/michael-arbon-nsw-moves-to-digitally-identify-newborns/",
+        "date_utc": "2026-12-04T02:11:17Z",
+        "summary": ""
+      },
+      {
+        "title": "The Blame Game",
+        "url": "https://realitycheck.radio/the-blame-game/",
+        "date_utc": "2026-12-03T23:59:34Z",
+        "summary": "by Simon O’Connor Since the final count came in, there […]"
+      },
+      {
+        "title": "CAMERON LUXTON: ACT Party MP: Priorities for New Parliament as Coalition Talks Continue",
+        "url": "https://realitycheck.radio/episodes/cameron-luxton-act-party-mp-priorities-for-new-parliament-as-coalition-talks-continue/",
+        "date_utc": "2026-12-03T23:14:37Z",
+        "summary": ""
+      },
+      {
+        "title": "DAVINA SMOLDERS: Far North District Councillor: Council Code Of Conduct Weaponisation",
+        "url": "https://realitycheck.radio/episodes/davina-smolders-far-north-district-councillor-council-code-of-conduct-weaponisation/",
+        "date_utc": "2026-12-03T23:11:05Z",
+        "summary": ""
+      },
+      {
+        "title": "KERRY VOSSELER: New Plymouth District Councillor: The $3.8 Million Cycleway Blunder",
+        "url": "https://realitycheck.radio/episodes/kerry-vosseler-new-plymouth-district-councillor-the-3-8-million-cycleway-blunder/",
+        "date_utc": "2026-12-03T23:08:02Z",
+        "summary": ""
+      },
+      {
+        "title": "CHANTE BETHAM: Founder Of ‘Cos I Matter NZ’: Navigating Aged-Care Systems",
+        "url": "https://realitycheck.radio/episodes/chante-betham-founder-of-cos-i-matter-nz-navigating-aged-care-systems/",
+        "date_utc": "2026-12-03T19:23:56Z",
+        "summary": ""
+      },
+      {
+        "title": "A POLITICAL AGENDA: With Glenn Inwood & Rachel Stewart: Coalition Deadlock — Is Another Election Inevitable?",
+        "url": "https://realitycheck.radio/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable/",
+        "date_utc": "2026-12-03T07:07:00Z",
+        "summary": ""
+      },
       {
         "title": "RODNEY’S REFLECTIONS: Two Ticks Blue Would Have Lost It",
         "url": "https://realitycheck.radio/episodes/rodneys-reflections-two-ticks-blue-would-have-lost-it/",
@@ -76,311 +118,269 @@
         "summary": ""
       },
       {
-        "title": "TIMOTHY ROBERTS: NZ Minister Power Grab: Is the Rule of Law Under Threat?",
-        "url": "https://realitycheck.radio/episodes/timothy-roberts-nz-minister-power-grab-is-the-rule-of-law-under-threat/",
-        "date_utc": "2026-12-02T20:11:55Z",
-        "summary": ""
-      },
-      {
-        "title": "RODNEY HIDE & SIMON O’CONNOR: NZ Politics: Opportunity’s Icarus Moment — Flying Too Close to the Sun?",
-        "url": "https://realitycheck.radio/episodes/simon-oconnor-nz-politics-opportunitys-icarus-moment-flying-too-close-to-the-sun/",
-        "date_utc": "2026-12-02T20:11:40Z",
-        "summary": ""
-      },
-      {
         "title": "Two ticks blue would have lost it",
         "url": "https://realitycheck.radio/two-ticks-blue-would-have-lost-it/",
         "date_utc": "2026-12-02T06:59:46Z",
         "summary": "by Rodney Hide Christopher Luxon is caretaker Prime Minister, in […]"
-      },
-      {
-        "title": "A poisonous business",
-        "url": "https://realitycheck.radio/a-poisonous-business/",
-        "date_utc": "2026-12-02T03:28:07Z",
-        "summary": "by Keri Molloy Widespread use of toxic chemicals in New […]"
-      },
-      {
-        "title": "BRYNN NEILSON: Founder of NZ Media World: TOP & Greens Got Most Favourable Media Coverage",
-        "url": "https://realitycheck.radio/episodes/brynn-neilson-founder-of-nz-media-world-top-greens-got-most-favourable-media-coverage/",
-        "date_utc": "2026-12-02T03:04:55Z",
-        "summary": ""
-      },
-      {
-        "title": "Constitutional advice",
-        "url": "https://realitycheck.radio/constitutional-advice/",
-        "date_utc": "2026-12-02T01:55:22Z",
-        "summary": "by Richard Prebble Luxon must reallocate the portfolios of the […]"
-      },
-      {
-        "title": "MONEY TALKS: With Louis Boulanger: Low Interest Rates & Rising Debt Distorting Economy",
-        "url": "https://realitycheck.radio/episodes/money-talks-with-louis-boulanger-low-interest-rates-rising-debt-distorting-economy/",
-        "date_utc": "2026-12-01T23:01:07Z",
-        "summary": ""
-      },
-      {
-        "title": "Pay equity means equal worth, but to whom?",
-        "url": "https://realitycheck.radio/pay-equity-means-equal-worth-but-to-whom/",
-        "date_utc": "2026-12-01T21:52:19Z",
-        "summary": "by Dr Bryce Wilkinson Last week, a High Court judge […]"
       }
     ],
     "youtube": [
+      {
+        "title": "\"My goodness, this could be a terrible government.\" - David Farrar",
+        "url": "https://www.youtube.com/shorts/vSJDEalk3m8",
+        "date_utc": "2026-12-03T20:02:14Z",
+        "summary": "\"My goodness, this could be a terrible government.\" - David Farrar, Curia Market Research Founder & Political Blogger, imagining Opportunity's concerns. David Farrar argues that Opportunity may have avoided a difficult situation by not having to choose a fragile Labour-led coalition dependent on Te Pāti Māori. Could the threat of one MP bringing everything crashing down make coalition power more trouble than it's worth? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
+      },
+      {
+        "title": "We don't raise a group of disinterested expert scientists who can make independent, qualified...",
+        "url": "https://www.youtube.com/shorts/MtrWgR6pWLA",
+        "date_utc": "2026-12-03T19:02:20Z",
+        "summary": "\"We don't raise a group of disinterested expert scientists who can make independent, qualified assessments of these products because there is no career pathway.\" - Professor Jack Heinemann, University of Canterbury, School of Biological Sciences Professor Heinemann questions whether New Zealand's science system encourages enough genuinely independent scrutiny of emerging gene technologies. If scientists are rewarded for developing new technologies, who is being rewarded for questioning whether they're safe in the first place? 🎥 Watch here: https://rcr.media/episodes/jack-heinemann-university-of-canterbury-professor-school-of-biological-sciences-what-risk-do-experimental-rna-pesticides-pose #RCRMedia"
+      },
+      {
+        "title": "\"So basically, up to five years in prison and a half a million euro for assisting in any way.\"",
+        "url": "https://www.youtube.com/shorts/xOB_M7Cczhs",
+        "date_utc": "2026-12-03T18:02:22Z",
+        "summary": "\"So basically, up to five years in prison and a half a million euro for assisting in any way.\" - Ivor Cummins, Irish Commentator @IvorCumminsScience Cummins warns about the penalties associated with breaching EU sanctions, raising concerns about their impact on people trying to help those affected. Should helping someone under sanctions ever expose an ordinary person to criminal prosecution, particularly when basic necessities are involved? 🎥 Watch here: https://rcr.media/episodes/ivor-cummins-irish-commentator-severe-eu-sanctions-for-journalist-challenging-russia-narratives #RCRMedia"
+      },
+      {
+        "title": "RIDING SHOTGUN: With Rachel Stewart: The Glasses Are Not Rose-Coloured",
+        "url": "https://www.youtube.com/watch?v=eEWAhUS3GmE",
+        "date_utc": "2026-12-03T13:08:49Z",
+        "summary": "Rachel Stewart examines the growing controversy surrounding AI-powered smart glasses, questioning whether they are clever technology or a serious threat to privacy. She highlights cases of non-consensual filming and the potential for recordings to be misused, arguing that these devices undermine trust, human connection and our ability to simply be present with one another. Discover more from Rachel on Substack and X"
+      },
+      {
+        "title": "A POLITICAL AGENDA: Coalition Deadlock — Is Another Election Inevitable?",
+        "url": "https://www.youtube.com/watch?v=Et0cC2q7f-k",
+        "date_utc": "2026-12-03T13:04:12Z",
+        "summary": "Maree Buscke is joined by Glenn Inwood and Rachel Stewart to examine the hung Parliament and increasingly difficult coalition negotiations. They question whether National can reach a workable agreement with TOP, argue that Winston Peters holds the negotiating advantage and suggest another election may be the only path to stability. For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "DAVID FARRAR: Could Our Election Deadlock Change the Way We Vote Forever?",
+        "url": "https://www.youtube.com/watch?v=1CDmBDgDCsE",
+        "date_utc": "2026-12-03T13:03:16Z",
+        "summary": "Maree Buscke speaks with political pollster David Farrar about the uncertain coalition negotiations and the possibility of another election. They examine the strategic voting that reshaped the election result, the growing influence of minor parties, National’s electorate overhang and whether New Zealand is moving away from two-party dominance. For more from David Farrar visit KiwiBlog or Curia For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "WEDNESDAY WEBINAR: Lifestyle: Summer Planting with Wally",
+        "url": "https://www.youtube.com/watch?v=Wo4eIU2J_WM",
+        "date_utc": "2026-12-03T13:02:52Z",
+        "summary": "Wally Richards joins Rodney Hide to share practical summer gardening advice, covering what to plant, growing tomatoes and propagating new plants from laterals. He explains how to improve tomato fruit setting, identify and control bronze beetles, prevent vegetables bolting, and deal with garden pests. The discussion also explores homemade liquid fertiliser using animal manure, natural plant nutrition, and tips for keeping gardens healthy and productive through summer. For more information: Check out Wally’s amazing Gardening and Health Products Wally’s Books Garden News NZ To join Wally’s Weekly Garden Newsletter, email Wally at wallyjr@gardenews.co.nz"
+      },
+      {
+        "title": "RODNEY’S REFLECTIONS: Two Ticks Blue Would Have Lost It",
+        "url": "https://www.youtube.com/watch?v=l1E4M7b7bj4",
+        "date_utc": "2026-12-03T13:02:36Z",
+        "summary": "Rodney Hide argues that strategic voting saved National from a self-inflicted election defeat, potentially preventing a left-wing majority. He credits Voices for Freedom, Don Brash and RCR supporters with changing the result, while criticising National for refusing to acknowledge their contribution. For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "JACK HEINEMANN: What Risk do Experimental RNA Pesticides Pose?",
+        "url": "https://www.youtube.com/watch?v=QH1yn7aAbMA",
+        "date_utc": "2026-12-03T13:02:29Z",
+        "summary": "Maree Buscke speaks with Professor Jack Heinemann of the University of Canterbury about experimental pesticides using double-stranded RNA and the potential risks to ecosystems, biodiversity and New Zealand’s agricultural reputation. He questions whether current risk assessments adequately consider effects beyond human consumption, including food-chain impacts and raises concerns about gene technology legislation, organic certification and the ability to protect export markets. For everything you need to Say No to Gene Technology"
+      },
+      {
+        "title": "\"Inflation is good for debtors.\" - Louis Boulanger, Investment Strategist",
+        "url": "https://www.youtube.com/shorts/vlCd5r3QYDM",
+        "date_utc": "2026-12-03T06:30:36Z",
+        "summary": "\"Inflation is good for debtors.\" - Louis Boulanger, Investment Strategist Louis Boulanger explains why inflation can benefit those who owe money, including governments carrying enormous debts. Could governments have a financial incentive to tolerate more inflation than they're willing to admit? 🎥 Watch here: https://rcr.media/episodes/money-talks-with-louis-boulanger-low-interest-rates-rising-debt-distorting-economy #RCRMedia #MoneyTalks"
+      },
+      {
+        "title": "\"Boom, that recording is now a revenge tool.\" - Rachel Stewart",
+        "url": "https://www.youtube.com/shorts/vaYRIrnJ-1Y",
+        "date_utc": "2026-12-03T06:00:28Z",
+        "summary": "\"Boom, that recording is now a revenge tool.\" - Rachel Stewart What if a private conversation with a friend was secretly recorded and later used against you? Would you speak as freely if you knew anyone wearing smart glasses could be recording every word? 🎥 Watch here: https://rcr.media/episodes/riding-shotgun-with-rachel-stewart-the-glasses-are-not-rose-coloured #RCRMedia #RidingShotgun"
+      },
+      {
+        "title": "Did National talk itself out of government?",
+        "url": "https://www.youtube.com/watch?v=jFRu4E1YeO0",
+        "date_utc": "2026-12-03T05:41:13Z",
+        "summary": "Rodney Hide reveals what would have happened if National voters had followed Christopher Luxon and John Key’s advice to give both votes to National. The numbers tell a very different story – and Rodney says strategic voting helped save National from a self-inflicted defeat. Who really changed the election result? Rodney gives credit where he says it's due. For political analysis that goes beyond the 6pm news, head to https://RCR.Media"
+      },
+      {
+        "title": "\"These things that they do to destroy people's lives are temporary and not criminal in nature.\"",
+        "url": "https://www.youtube.com/shorts/TgdSnyptfTk",
+        "date_utc": "2026-12-03T05:30:54Z",
+        "summary": "\"These things that they do to destroy people's lives are temporary and not criminal in nature.\" - Ivor Cummins, Irish Commentator, reading and commenting on the EU's legal position. @IvorCumminsScience Cummins questions the justification for sanctions that can severely disrupt someone's finances without a criminal conviction. If a sanction can devastate someone's livelihood, should it face safeguards as strong as those required for criminal punishment? 🎥 Watch here: https://rcr.media/episodes/ivor-cummins-irish-commentator-severe-eu-sanctions-for-journalist-challenging-russia-narratives #RCRMedia"
+      },
+      {
+        "title": "RCR Wednesday Webinars - Lifestyle",
+        "url": "https://www.youtube.com/watch?v=vdVWr5FBB4w",
+        "date_utc": "2026-12-03T03:05:17Z",
+        "summary": "Join RCR host Rodney Hide and gardening guru Wally Richards for a special webinar packed with practical gardening tips, advice and tricks from Wally’s years of experience. 🌿 Summer planting tips 🌻 Feeding your plants, including the best manures, real blood and bone 🌱 Wally’s amazing Liquid Sunshine and Fulvic 🥕 Getting your winter veggies planted 🎄 Living plant gift ideas for Christmas"
+      },
       {
         "title": "\"We were able to show that the deaths rose in lockstep with the vaccine rollout.\" - Dr Guy Hatchard",
         "url": "https://www.youtube.com/shorts/8WDmM4YGn14",
         "date_utc": "2026-12-02T19:02:09Z",
         "summary": "\"We were able to show that the deaths rose in lockstep with the vaccine rollout.\" - Dr Guy Hatchard, Food Safety and Natural Medicine Advocate Dr Guy Hatchard says his time-series analysis uncovered a striking statistical relationship between New Zealand's vaccine rollout and rising deaths. With thousands of excess deaths recorded, shouldn't New Zealanders be demanding a thorough, transparent investigation into what caused them? 🎥 Watch here: https://rcr.media/episodes/guy-hatchard-food-safety-and-natural-medicine-advocate-highest-september-death-toll-on-record #RCRMedia"
-      },
-      {
-        "title": "\"Then you RCR guys come along, and you rob them of victory.\" - Rodney Hide, Former ACT Leader",
-        "url": "https://www.youtube.com/shorts/HP83yRo33CM",
-        "date_utc": "2026-12-02T18:02:55Z",
-        "summary": "\"Then you RCR guys come along, and you rob them of victory.\" - Rodney Hide, Former ACT Leader, quoting an unnamed political strategist According to a theory shared by Rodney Hide, Opportunity was positioned to attract National voters and help the centre-left, until strategic voting complicated the electoral equation. Did RCR's VoteSmart campaign turn what was supposed to be Labour's winning strategy into the political upset nobody saw coming? 🎥 Watch here: https://rcr.media/episodes/simon-oconnor-rodney-hide-the-coalition-deadlock-examined #RCRMedia"
-      },
-      {
-        "title": "PATRICK COOGAN: Novelist & Retired Educator: Fighting to Preserve Our Humanity",
-        "url": "https://www.youtube.com/watch?v=dZ-Pbf58uIY",
-        "date_utc": "2026-12-02T13:03:50Z",
-        "summary": "Talking with Natalie Cutler-Welsh, author Patrick Coogan discusses his novel The Floods of 2030 , a dystopian story exploring digital surveillance, social credit systems and the erosion of individual freedom. Drawing on his own experiences of living self-sufficiently in the Far North, he reflects on the importance of reconnecting with nature, reducing debt, building greater independence and finding spiritual meaning in uncertain times. To purchase thefloodsof2030"
-      },
-      {
-        "title": "MONEY TALKS: With Louis Boulanger: Low Interest Rates & Rising Debt Distorting Economy",
-        "url": "https://www.youtube.com/watch?v=6aqYbsNYDlg",
-        "date_utc": "2026-12-02T13:02:49Z",
-        "summary": "Maree Buscke speaks with investment strategist Louis Boulanger about growing instability in global financial markets, mounting US debt and the influence of central banks. They examine the case for sound money, gold’s role in preserving purchasing power and Judy Shelton’s proposals to reintroduce gold-backed Treasury bonds. DISCLAIMER: The views and information shared on this show are for educational and informational purposes only. They do not constitute personalised financial, investment, tax, or legal advice. Listeners should seek guidance from a licensed financial professional who can provide advice based on their individual situation. Discover more from Louis at LBNow"
-      },
-      {
-        "title": "BRYNN NEILSON: Founder of NZ Media World: TOP & Greens Got Most Favourable Media Coverage",
-        "url": "https://www.youtube.com/watch?v=YZ5XR4zm5ak",
-        "date_utc": "2026-12-02T13:02:40Z",
-        "summary": "Maree Buscke speaks with Brynn Neilson of New Zealand Media World about his analysis of RNZ and TVNZ election coverage, which found significant differences in the volume and tone of reporting across political parties. They examine media framing, selective interviews, loaded language and the influence of newsroom culture. For more on NZ Media World"
-      },
-      {
-        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Media Bias and a Potential Second Election",
-        "url": "https://www.youtube.com/watch?v=JkZbWUqNvPQ",
-        "date_utc": "2026-12-02T13:01:58Z",
-        "summary": "Maree Buscke and Rachel Stewart dissect New Zealand’s hung Parliament, questioning whether Christopher Luxon can negotiate a workable coalition and whether Winston Peters will ultimately push for another election. They look at the potential political realignments, leadership challenges within Labour, alleged media bias in the election campaign and the controversy surrounding strategic voting. For more information: Graham Edgeler | NZ’s Hung Parliament: What Happens Next? The Fourth Estate with Brynn Neilson | MSM Bias & the Rise of the Fifth Estate Discover more from Rachel on Substack and X"
-      },
-      {
-        "title": "There will be some places, with the overhang situation that's happened, where some parties might...",
-        "url": "https://www.youtube.com/shorts/L4es08mpZ-k",
-        "date_utc": "2026-12-02T07:30:37Z",
-        "summary": "\"There will be some places, with the overhang situation that's happened, where some parties might just choose not to run a candidate or something.\" - Graeme Edgeler, NZ Constitutional & Electoral Law Expert Graeme Edgeler explains how parties could change their candidate strategies entirely if New Zealand returns to the polls. Could another election see parties deliberately leaving some electorates uncontested by their own candidates? 🎥 Watch here: https://rcr.media/episodes/graeme-edgler-nz-constitutional-electoral-law-expert-nzs-hung-parliament-what-happens-next #RCRMedia"
-      },
-      {
-        "title": "The idea of giving one person the power to almost secretly and with limited transparency...",
-        "url": "https://www.youtube.com/shorts/10YXAJP9P80",
-        "date_utc": "2026-12-02T07:00:47Z",
-        "summary": "🇦🇺 \"The idea of giving one person the power to almost secretly and with limited transparency make declarations about what laws is overridden or what's not, or what laws are being made, it's incredibly, incredibly dangerous.\" - Timothy Roberts, President of NSW Council for Civil Liberties 🇦🇺 Timothy Roberts warns that Australia's new defence legislation gives ministers sweeping powers to override existing laws in the name of national security. If one minister can decide which laws apply and which don't, how far have we travelled from democracy towards rule by decree? 🎥 Watch here: https://rcr.media/episodes/timothy-roberts-nsw-council-for-civil-liberties-president-defence-legislation-raises-serious-civil-liberties-concerns #RCRMedia"
-      },
-      {
-        "title": "\"In 2021, the level of excess deaths rose, and it's continued.\" - Dr Guy Hatchard",
-        "url": "https://www.youtube.com/shorts/Fr9EFvV33oQ",
-        "date_utc": "2026-12-02T06:30:34Z",
-        "summary": "\"In 2021, the level of excess deaths rose, and it's continued.\" - Dr Guy Hatchard, Food Safety and Natural Medicine Advocate Dr Guy Hatchard describes what he believes is a sustained health tsunami, with thousands of excess deaths and serious health events raising deeply troubling questions. How many more alarming mortality figures will it take before our health authorities and politicians deliver a full, transparent investigation into what's driving them? 🎥 Watch here: https://rcr.media/episodes/guy-hatchard-food-safety-and-natural-medicine-advocate-highest-september-death-toll-on-record #RCRMedia"
-      },
-      {
-        "title": "\"I could make no progress. We're going to have an election\". - Rodney Hide, Former ACT Leader",
-        "url": "https://www.youtube.com/shorts/241cmOnbTG0",
-        "date_utc": "2026-12-02T06:00:29Z",
-        "summary": "\"I could make no progress. We're going to have an election\". - Rodney Hide, Former ACT Leader, imagining Luxon's announcement Rodney Hide thinks Luxon should set a firm deadline for coalition negotiations and be prepared to return to the voters if talks fail. Would you rather see another election in the new year or a fragile four-party government held together with Christmas wrapping paper and political promises? 🎄 🎥 Watch here: https://rcr.media/episodes/simon-oconnor-rodney-hide-the-coalition-deadlock-examined #RCRMedia"
-      },
-      {
-        "title": "\"Well, I think it is an Icarus moment for Opportunity.\" - Simon O’Connor, Former National MP",
-        "url": "https://www.youtube.com/watch?v=yLn76EGjFKM",
-        "date_utc": "2026-12-02T05:15:41Z",
-        "summary": "\"Well, I think it is an Icarus moment for Opportunity.\" - Simon O’Connor, Former National MP Simon O’Connor warns that Opportunity's newfound 'kingmaker' attention could quickly turn into a political disaster as seasoned negotiators watch every word. Has Opportunity mistaken its five minutes in the spotlight for actual political power, and is it about to discover just how quickly those wings can melt? 😂 🎥 Watch here: https://rcr.media/episodes/simon-oconnor-rodney-hide-the-coalition-deadlock-examined #RCRMedia"
-      },
-      {
-        "title": "\"If we sat around the table with Opportunity, we could probably find some common ground.\"",
-        "url": "https://www.youtube.com/watch?v=Cl5UMatn88U",
-        "date_utc": "2026-12-01T19:02:54Z",
-        "summary": "\"If we sat around the table with Opportunity, we could probably find some common ground.\" - Simon Court, ACT Party MP Simon Court identifies environmental policy, particularly reducing harm from destructive fishing practices, as a potential breakthrough in negotiations with Opportunity. Could fishing policy really be the unlikely issue that reels Opportunity into a centre-right coalition, or will this deal be the one that gets away? 🎥 Watch here: https://rcr.media/episodes/simon-court-act-party-mp-coalition-negotiations-begin-as-act-sets-its-priorities #RCRMedia"
-      },
-      {
-        "title": "\"I think we should do a webinar and take a live feed chat about how this is panning out.\"",
-        "url": "https://www.youtube.com/shorts/7xD0HT105sk",
-        "date_utc": "2026-12-01T18:03:12Z",
-        "summary": "\"I think we should do a webinar and take a live feed chat about how this is panning out.\" - Rodney Hide, Former ACT Party Leader “The State of our Nation - Your Questions, Our Answers” 🔥 RCR LIVE ZOOM Q&A Rodney Hide and Simon O'Connor want to hear directly from YOU about coalition negotiations, political manoeuvring and the possibility of another election. If you had two political veterans in the hot seat, what question would you fire at them first? 📩 Email: inbox@realitycheck.radio to send in your questions. 🎥 Sign up for the webinar: https://us06web.zoom.us/webinar/register/9417889942808/WN__JfLbXLVQB2sL40bHHuBKg #RCRMedia"
-      },
-      {
-        "title": "JORDAN ABOU-ZEID: Victoria’s Election Landslide — Can the Liberals Deliver?",
-        "url": "https://www.youtube.com/watch?v=I5FMSn_bjIc",
-        "date_utc": "2026-12-01T13:04:07Z",
-        "summary": "Michael Arbon speaks with Jordan Abou-Zeid of Generation Liberty and the Institute of Public Affairs about Victoria’s dramatic election result and the collapse of Labor. They examine the Liberals’ mandate, One Nation’s growing influence, the changing political landscape and the implications for federal politics. Discover more on Jordan Abou-Zeid Find Michael on Facebook and X"
-      },
-      {
-        "title": "THOMAS FAZI: The EU’s Secret Coup Against Democracy",
-        "url": "https://www.youtube.com/watch?v=vVphXsLdIC8",
-        "date_utc": "2026-12-01T13:03:42Z",
-        "summary": "Talking with Paul Brennan, Italian journalist and political analyst Thomas Fazi discusses his new book, The Brussels Empire , arguing that the European Union has evolved into an increasingly authoritarian, undemocratic power structure. He traces the centralisation of economic and political power from the EU’s early foundations through the euro, financial crisis and pandemic, examining the influence of the United States, the erosion of national sovereignty, censorship and sanctions against critics and the growing risk of confrontation with Russia. For more information: Visit Thomas Fazi’s website or find him on Substack and X For his UnHerd column or Compact column Upcoming book: The Brussels Empire: The EU’s Silent Coup Against Democracy (German version only for now)"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
       {
-        "title": "E-Scooters Are A Menace, Says Safety Campaigner Stacy Mowbray",
-        "url": "https://www.youtube.com/watch?v=Vy397eG3z7g",
-        "date_utc": "2026-12-03T01:22:53Z",
-        "summary": "E-scooters are a menace, says safety campaigner Stacy Mowbray"
+        "title": "Roaming Horses, Roaming Dogs... What's Up With Animal Control In Opotiki?",
+        "url": "https://www.youtube.com/watch?v=Rxa7TfuXgUk",
+        "date_utc": "2026-12-04T04:20:32Z",
+        "summary": "David Moore, Mayor of Opotiki on animal control in Opotiki."
       },
       {
-        "title": "Greg O’connor On Whether Labour Needs A New Leader",
-        "url": "https://www.youtube.com/watch?v=meWQpBMu2Fc",
-        "date_utc": "2026-12-02T23:30:46Z",
-        "summary": "Greg O’Connor on Whether Labour Needs a New Leader"
+        "title": "Food Security Isn't Just An Issue For The Left",
+        "url": "https://www.youtube.com/watch?v=t4q25kSoXlk",
+        "date_utc": "2026-12-04T03:47:17Z",
+        "summary": "Food security isn't just an issue for the Left. Dr Matt Boyd says it's bigger than that."
       },
       {
-        "title": "Davina Smolders Faces Workplace Bullying In District Council Hearing",
-        "url": "https://www.youtube.com/watch?v=lpb0-IPnb4U",
-        "date_utc": "2026-12-02T23:20:40Z",
-        "summary": "Davina Smolders Faces Workplace Bullying in District Council Hearing"
+        "title": "Pollster David Farrar On The Weird World That Is This Current Coalition Stasis.",
+        "url": "https://www.youtube.com/watch?v=ZvQ8Oqq_Lzw",
+        "date_utc": "2026-12-04T03:23:34Z",
+        "summary": "Pollster David Farrar on the weird world that is this current coalition stasis."
       },
       {
-        "title": "Shark Scientist, Adventurer & Tv Host On How El Nino Conditions Could Mean More Shark Sightings",
-        "url": "https://www.youtube.com/watch?v=HDCnGvdVKTc",
-        "date_utc": "2026-12-02T22:42:23Z",
-        "summary": "Riley Elliot - shark scientist, adventurer & TV host On how El Nino conditions could mean more shark sightings at our coastal swimming spots this Summer. The Platform live on YouTube — only $34.99/month! Join now → https://www.youtube.com/@theplatformnz/join Support The Platform by joining Platform Plus: https://theplatform.kiwi Download The Platform Live player app for free: App Store: https://apps.apple.com/us/app/the-platform-live/id6793756100 Google Play: https://play.google.com/store/apps/details?id=kiwi.theplatform.the_platform_live Call 0800 DEBATE or text us at 5050 (Standard SMS text charges will apply) Listen to The Platform's straight-talking, free-thinking hosts every weekday. Sean Plunket: 7am - 10am Michael Laws: 10am - 1pm Leah Panapa: 1pm - 4pm #ThePlatformNZ"
+        "title": "Opportunity Don't Know What They're Talking About On Bottom Trawling.",
+        "url": "https://www.youtube.com/watch?v=d6mB4xzZqCM",
+        "date_utc": "2026-12-04T01:39:04Z",
+        "summary": "Opportunity don't know what they're talking about on bottom trawling. Seafood NZ's Lisa Futschek explains."
       },
       {
-        "title": "Carolyn Young - Ceo Of Retail Nz",
-        "url": "https://www.youtube.com/watch?v=GFqwvd-lJKg",
-        "date_utc": "2026-12-02T18:14:11Z",
-        "summary": "Retailers want the next Government to prioritise fixing the economy"
+        "title": "Get Rid Of The Ancestor Spiritual Cult From Public Life: The Mt Maunganui Madness",
+        "url": "https://www.youtube.com/watch?v=kKiOp8vKcHc",
+        "date_utc": "2026-12-04T00:13:43Z",
+        "summary": "Get rid of the ancestor spiritual cult from public life: the Mt Maunganui madness"
       },
       {
-        "title": "Elliot Ikilei - Hobsons Pledge - Re Thoughts And Feelings On Election 2026",
-        "url": "https://www.youtube.com/watch?v=J09kauyz2qQ",
-        "date_utc": "2026-12-02T10:49:26Z",
-        "summary": "Elliot Ikilei - Hobsons Pledge - re Thoughts and feelings on Election 2026 and where to from here with the results?"
+        "title": "Free Speech Fridays #185 – Alistair Boyce & Mark Champion",
+        "url": "https://www.youtube.com/watch?v=UcIt00MO3Ro",
+        "date_utc": "2026-12-03T23:58:38Z",
+        "summary": "Free Speech Fridays with Alistair Boyce & Mark Champion is brought to you by the Free Speech Union. This week Sean Plunket and the panel discuss Coalition talks, whether Winston Peters would go with the Left, Davina Smolders Court Hearing, John Wayne Airport Controversy and more."
       },
       {
-        "title": "Australian Correspondent Jaqui Lane On The Labour Party Wipe-Out In Victoria",
-        "url": "https://www.youtube.com/watch?v=VNr0FLbhZSw",
-        "date_utc": "2026-12-02T03:55:40Z",
-        "summary": "Australian correspondent Jaqui Lane on the Labour party wipe-out in Victoria and the consequences nationally."
+        "title": "Harry Mowbray On Vote Splitting In Possible New Election",
+        "url": "https://www.youtube.com/watch?v=CfE4d7ckzxE",
+        "date_utc": "2026-12-03T23:34:12Z",
+        "summary": ""
       },
       {
-        "title": "Is Nelson City Headed For A Civic/Civil War? Mayor Nick Smith Gives His View.",
-        "url": "https://www.youtube.com/watch?v=SS9vbA6ng_c",
-        "date_utc": "2026-12-02T03:42:37Z",
-        "summary": "Is Nelson City headed for a civic/civil war? Mayor Nick Smith gives his view."
+        "title": "The Housing Downturn Deepens, Copper Theft And Rent-Arrears Cases",
+        "url": "https://www.youtube.com/watch?v=Gt5y8tTOC4M",
+        "date_utc": "2026-12-03T23:34:08Z",
+        "summary": "Property Investors Federation Spokesperson Matt Ball Discusses The Housing Downturn Deepening, Copper Theft Hitting Rentals, And Rent-Arrears Cases"
       },
       {
-        "title": "Is The Labour Party Heading For Meltdown? Democracy Project's Dr Bryce Edwards Opines.",
-        "url": "https://www.youtube.com/watch?v=C361gCB50mQ",
-        "date_utc": "2026-12-02T01:40:10Z",
-        "summary": "Is the Labour Party heading for meltdown? Democracy Project's Dr Bryce Edwards opines."
+        "title": "The Curious Case Of Local Government Connections To Paul Eagle’s Forgery Charges",
+        "url": "https://www.youtube.com/watch?v=egYXTLpslZk",
+        "date_utc": "2026-12-03T22:45:12Z",
+        "summary": ""
       },
       {
-        "title": "Why Do We Keep Selecting Student Doctors Based Upon Their Ethnicity And Culture?",
-        "url": "https://www.youtube.com/watch?v=6HtYUKyRG9s",
-        "date_utc": "2026-12-02T01:11:54Z",
-        "summary": "Why do we keep selecting student doctors based upon their ethnicity and culture?"
+        "title": "Unveiling The Four Bills To Protect New Zealanders’ Digital Freedoms",
+        "url": "https://www.youtube.com/watch?v=9mAOde291ws",
+        "date_utc": "2026-12-03T22:41:29Z",
+        "summary": "Arian Tashakkori, Head of Operations and Donor Relationships at PILLAR Discusses Unveiling the four Bills to protect New Zealanders’ digital freedoms."
       },
       {
-        "title": "Chris Lynch Calls Out End Of Human Race Prediction",
-        "url": "https://www.youtube.com/watch?v=wBWP6fZYR6E",
-        "date_utc": "2026-12-01T23:45:00Z",
-        "summary": "Chris Lynch Calls Out End of Human Race Prediction"
+        "title": "Shane Jones Defends Bottom Trawling Despite Call For Ban",
+        "url": "https://www.youtube.com/watch?v=pkNR1RF0dYo",
+        "date_utc": "2026-12-03T22:19:16Z",
+        "summary": ""
       },
       {
-        "title": "Maurice Williamson Crunches The Final Election Numbers",
-        "url": "https://www.youtube.com/watch?v=87nzYizuRfo",
-        "date_utc": "2026-12-01T23:16:55Z",
-        "summary": "Maurice Williamson Crunches the Final Election Numbers"
+        "title": "Thousands Of Dollars In Embezzlement, And A Former Employee Discharged Without Conviction",
+        "url": "https://www.youtube.com/watch?v=e25ACoXfcho",
+        "date_utc": "2026-12-03T12:36:12Z",
+        "summary": "Liam O'Neill - founder & CEO of Hobby Lords explains the thousands of dollars in embezzlement, but a former employee gets discharged without conviction because he wants to be a lawyer"
       },
       {
-        "title": "John Banks On Media Stirring Up Coalition Speculation",
-        "url": "https://www.youtube.com/watch?v=dXv0O2aBBiY",
-        "date_utc": "2026-12-01T22:38:28Z",
-        "summary": "John Banks On Media Stirring Up Coalition Speculation"
+        "title": "The Kapiti Aero Club Launching Legal Proceedings To Keep Kapiti Coast Airport Open",
+        "url": "https://www.youtube.com/watch?v=Ajkvry7-JxM",
+        "date_utc": "2026-12-03T12:09:22Z",
+        "summary": "Kapiti Aero Club spokesman Peter Merwood explains the Kapiti Aero Club launching legal proceedings to keep Kapiti Coast Airport open"
       },
       {
-        "title": "You Think Parliament Is Mad? Check Out The Latest Dramas In Local Government. (Audio Only))",
-        "url": "https://www.youtube.com/watch?v=X8ucHqnz11Q",
-        "date_utc": "2026-12-01T06:26:57Z",
-        "summary": "You think Parliament is mad? Check out the latest dramas in local government."
+        "title": "Water Safety New Zealand CEO On Warnings Issued To Kiwis After 15 People Were Rescued From Water",
+        "url": "https://www.youtube.com/watch?v=65k_vWTkxg0",
+        "date_utc": "2026-12-03T11:27:40Z",
+        "summary": "Water Safety New Zealand chief executive Glen Scanlon On Warnings issued to Kiwis after 15 people were rescued from water"
       },
       {
-        "title": "Cr Andrew Simms On The Latest Developments With South Dunedin.",
-        "url": "https://www.youtube.com/watch?v=dKKd5NsKIU0",
-        "date_utc": "2026-12-01T06:24:24Z",
-        "summary": "Cr Andrew Simms on the latest developments with South Dunedin."
+        "title": "Legend John Wayne Has His Name Removed",
+        "url": "https://www.youtube.com/watch?v=MJRn7SKlr5g",
+        "date_utc": "2026-12-03T03:53:46Z",
+        "summary": "Legend John Wayne has his name removed - Orange County's Don Wagner on why that's wrong."
       }
     ],
     "opinions": [
       {
-        "title": "Chloe Swarbrick's Weird Reasoning That The Election Has Been Stolen",
-        "url": "https://www.theplatform.kiwi/p/chloe-swarbricks-weird-reasoning",
-        "date_utc": "2026-12-03T02:40:22Z",
+        "title": "A NZ Mother's Battle Over Sex Education Opt-Out Rights & The Ombudsman's Opinion",
+        "url": "https://www.theplatform.kiwi/p/a-nz-mothers-battle-over-sex-education",
+        "date_utc": "2026-12-04T04:33:33Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Roaming Horses, Roaming Dogs... What's Up With Animal Control In Opotiki?",
+        "url": "https://www.theplatform.kiwi/p/roaming-horses-roaming-dogs-whats",
+        "date_utc": "2026-12-04T04:10:20Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Food Security Isn't Just An Issue For The Left",
+        "url": "https://www.theplatform.kiwi/p/food-security-isnt-just-an-issue",
+        "date_utc": "2026-12-04T03:46:23Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Leah Panapa - 4 December 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-4-december-2026",
+        "date_utc": "2026-12-04T03:31:17Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Pollster David Farrar On The Weird World That Is This Current Coalition Stasis.",
+        "url": "https://www.theplatform.kiwi/p/pollster-david-farrar-on-the-weird",
+        "date_utc": "2026-12-04T03:23:17Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Opportunity Don't Know What They're Talking About On Bottom Trawling.",
+        "url": "https://www.theplatform.kiwi/p/opportunity-dont-know-what-theyre",
+        "date_utc": "2026-12-04T01:37:38Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Get Rid Of The Ancestor Spiritual Cult From Public Life: The Mt Maunganui Madness",
+        "url": "https://www.theplatform.kiwi/p/get-rid-of-the-ancestor-spiritual",
+        "date_utc": "2026-12-04T00:15:02Z",
         "summary": ""
       },
       {
-        "title": "The Elderly Need A Plan, And Stop The Ageism - Hannah Mcqueen",
-        "url": "https://www.theplatform.kiwi/p/the-elderly-need-a-plan-and-stop",
-        "date_utc": "2026-12-03T02:24:21Z",
+        "title": "Ten Years After NZ Media Amplified His Human Extinction Prediction, Academic Admits He Was Wrong.",
+        "url": "https://www.theplatform.kiwi/p/ten-years-after-nz-media-amplified",
+        "date_utc": "2026-12-03T23:57:30Z",
+        "summary": "An American academic who warned humanity would be extinct by 2026 has admitted his prediction was wrong, blaming research by other academics despite repeatedly presenting the forecast as his own. University of Arizona professor emeritus Guy McPherson toured New Zealand in November 2016, telling audiences humanity had just 10 years left and that it was too late to prevent its extinction. His claims received widespread coverage across mainstream New Zealand media, including Stuff, Radio New Zealand and now defunct Newshub. Stuff published an article headlined “Climate change specialist predicts human extinction in 10 years”, while Radio New Zealand ran an item titled “Climate change academic gives us 10 years.” Appearing on Paul Henry’s television programme, McPherson said: “I can’t imagine there will be a human on the planet in 10 years.” University of Arizona professor emeritus Guy McPherson In the last week of November 2026, a decade to the very month after McPherson made his claims, chrislynchmedia.com asked him whether he accepted his prediction had been wrong. He replied: “Yes.” “Since I left campus life in 2009, I have relied on the work of other scholars. In this case, I was "
+      },
+      {
+        "title": "Free Speech Fridays #185 – Alistair Boyce & Mark Champion",
+        "url": "https://www.theplatform.kiwi/p/free-speech-fridays-185-alistair",
+        "date_utc": "2026-12-03T23:44:58Z",
+        "summary": "Free Speech Fridays with Alistair Boyce & Mark Champion is brought to you by the Free Speech Union. Read more"
+      },
+      {
+        "title": "The Housing Downturn Deepens, Copper Theft And Rent-Arrears Cases",
+        "url": "https://www.theplatform.kiwi/p/the-housing-downturn-deepens-copper",
+        "date_utc": "2026-12-03T23:39:55Z",
         "summary": "Read more"
       },
       {
-        "title": "E-Scooters Are A Menace, Says Safety Campaigner Stacy Mowbray",
-        "url": "https://www.theplatform.kiwi/p/e-scooters-are-a-menace-says-safety",
-        "date_utc": "2026-12-03T01:54:06Z",
+        "title": "Harry Mowbray On Vote Splitting In Possible New Election",
+        "url": "https://www.theplatform.kiwi/p/harry-mowbray-on-vote-splitting-in",
+        "date_utc": "2026-12-03T23:18:34Z",
         "summary": "Read more"
       },
       {
-        "title": "Michael Laws - 3 December 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-3-december-2026",
-        "date_utc": "2026-12-03T00:39:36Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Mike Butterick On Election Recount In Wairarapa",
-        "url": "https://www.theplatform.kiwi/p/mike-butterick-on-election-recount",
-        "date_utc": "2026-12-02T23:29:45Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Greg O’connor On Whether Labour Needs A New Leader",
-        "url": "https://www.theplatform.kiwi/p/greg-oconnor-on-whether-labour-needs",
-        "date_utc": "2026-12-02T23:23:04Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Davina Smolders Faces Workplace Bullying In District Council Hearing",
-        "url": "https://www.theplatform.kiwi/p/davina-smolders-faces-workplace-bullying",
-        "date_utc": "2026-12-02T23:17:16Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Shark Scientist, Adventurer & Tv Host On How El Nino Conditions Could Mean More Shark Sightings",
-        "url": "https://www.theplatform.kiwi/p/shark-scientist-adventurer-and-tv",
-        "date_utc": "2026-12-02T21:49:09Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Sean Plunket - 3 December 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-3-december-2026",
-        "date_utc": "2026-12-02T21:45:38Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Carolyn Young - Retailers want the next Government to prioritise fixing the economy",
-        "url": "https://www.theplatform.kiwi/p/carolyn-young-ceo-of-retail-nz",
-        "date_utc": "2026-12-02T12:48:24Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Elliot Ikilei - Hobsons Pledge - Re Thoughts And Feelings On Election 2026",
-        "url": "https://www.theplatform.kiwi/p/elliot-ikilei-hobsons-pledge-re-thoughts",
-        "date_utc": "2026-12-02T11:29:12Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Leah Panapa - 2 December 2026",
-        "url": "https://www.theplatform.kiwi/p/leah-panapa-2-december-2026",
-        "date_utc": "2026-12-02T05:05:06Z",
+        "title": "Unveiling The Four Bills To Protect New Zealanders’ Digital Freedoms",
+        "url": "https://www.theplatform.kiwi/p/unveiling-the-four-bills-to-protect",
+        "date_utc": "2026-12-03T22:44:00Z",
         "summary": "Read more"
       }
     ]
@@ -396,43 +396,43 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T00:57:28Z"
+      "newest_utc": "2026-12-03T23:59:34Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T00:59:13Z"
+      "newest_utc": "2026-12-04T02:11:17Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T00:59:13Z"
+      "newest_utc": "2026-12-04T02:11:17Z"
     },
     "rcr article rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T00:57:28Z"
+      "newest_utc": "2026-12-03T23:59:34Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-02T19:02:09Z"
+      "newest_utc": "2026-12-03T20:02:14Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T01:22:53Z"
+      "newest_utc": "2026-12-04T04:20:32Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-03T02:40:22Z"
+      "newest_utc": "2026-12-04T04:33:33Z"
     }
   }
 }
