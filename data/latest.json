@@ -1,8 +1,14 @@
 {
-  "generated_utc": "2026-12-04T15:05:43Z",
+  "generated_utc": "2026-12-04T22:37:12Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "The Long Road to Implementing New Zealand’s Most Unpopular New Tax",
+        "url": "https://realitycheck.radio/the-long-road-to-implementing-new-zealands-most-unpopular-new-tax/",
+        "date_utc": "2026-12-04T22:08:07Z",
+        "summary": "by John McDonald Auckland Council is moving toward implementing a […]"
+      },
       {
         "title": "RCR Webinar: Politics: The State of Our Nation – Your Questions, Our Answers",
         "url": "https://realitycheck.radio/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers/",
@@ -116,15 +122,33 @@
         "url": "https://realitycheck.radio/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever/",
         "date_utc": "2026-12-03T00:37:05Z",
         "summary": "Maree Buscke speaks with political pollster David Farrar about the uncertain coalition negotiations and the possibility of another election. They examine the strategic voting that reshaped the election result, the growing influence of minor parties, National's electorate overhang and whether New Zealand is moving away from two-party dominance. For more from David Farrar [...] The post DAVID FARRAR: Curia Market Research Founder & Political Blogger: Could Our Election Deadlock Change the Way We Vote Forever? appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "JACK HEINEMANN: University of Canterbury Professor, School of Biological Sciences: What Risk do Experimental RNA Pesticides Pose?",
-        "url": "https://realitycheck.radio/episodes/jack-heinemann-university-of-canterbury-professor-school-of-biological-sciences-what-risk-do-experimental-rna-pesticides-pose/",
-        "date_utc": "2026-12-02T23:50:55Z",
-        "summary": "Maree Buscke speaks with Professor Jack Heinemann of the University of Canterbury about experimental pesticides using double-stranded RNA and the potential risks to ecosystems, biodiversity and New Zealand’s agricultural reputation. He questions whether current risk assessments adequately consider effects beyond human consumption, including food-chain impacts and raises concerns about gene technology legislation, organic [...] The post JACK HEINEMANN: University of Canterbury Professor, School of Biological Sciences: What Risk do Experimental RNA Pesticides Pose? appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
+      {
+        "title": "I just want to know before Christmas that they're not just dithering around, and Chris Luxon's...",
+        "url": "https://www.youtube.com/shorts/dUL5V_nkjH8",
+        "date_utc": "2026-12-04T20:01:46Z",
+        "summary": "\"I just want to know before Christmas that they're not just dithering around, and Chris Luxon's just trying to be the nice guy.\" - Rachel Stewart Rachel Stewart questions whether Luxon's approach is delivering progress or simply prolonging the deadlock. Would you rather have a fresh election date locked in before Christmas, or let negotiations continue into 2027? 🎥 Watch here: https://rcr.media/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable #RCRMedia #APoliticalAgenda"
+      },
+      {
+        "title": "People were going: 'Oh my God, it's going to be three parties. How is this ever going to work?'...",
+        "url": "https://www.youtube.com/shorts/Ic-VR06WDhA",
+        "date_utc": "2026-12-04T19:02:00Z",
+        "summary": "\"People were going: 'Oh my God, it's going to be three parties. How is this ever going to work?' And it worked.\" - Cameron Luxton, ACT Party MP Cameron Luxton points to the previous three-party government as evidence that a four-party agreement isn't necessarily impossible. If three parties could make it work, could four surprise everyone, or is this one political partner too many? 🎥 Watch here: https://rcr.media/episodes/cameron-luxton-act-party-mp-priorities-for-new-parliament-as-coalition-talks-continue #RCRMedia"
+      },
+      {
+        "title": "Both sides, but for very different reasons, are perhaps unusually keen to spend $180 million to...",
+        "url": "https://www.youtube.com/shorts/0t32NRMfepY",
+        "date_utc": "2026-12-04T18:31:23Z",
+        "summary": "\"Both sides, but for very different reasons, are perhaps unusually keen to spend $180 million to go again.\" - David Farrar, Curia Market Research Founder & Political Blogger David Farrar warns that both sides of politics see an opportunity to improve their fortunes with another election. Would you support spending another $180 million to give voters a fresh choice, or expect politicians to negotiate a deal first? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
+      },
+      {
+        "title": "\"Every single one says it's closest to the Greens or Te Pātī Māori or Labour.\" - David Farrar",
+        "url": "https://www.youtube.com/shorts/s4sOVgIgfm4",
+        "date_utc": "2026-12-04T18:02:57Z",
+        "summary": "\"Every single one says it's closest to the Greens or Te Pātī Māori or Labour.\" - David Farrar, Curia Market Research Founder & Political Blogger David Farrar says his policy comparison places Opportunity much closer to the political left than to ACT, NZ First or National. If Opportunity's policies align more closely with the left, how much compromise would it take to support a National-led government? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
+      },
       {
         "title": "RCR Webinar: Politics: The State of Our Nation – Your Questions, Our Answers",
         "url": "https://www.youtube.com/watch?v=OB-wnZYnoco",
@@ -190,30 +214,6 @@
         "url": "https://www.youtube.com/shorts/6p4-JFaRF4Y",
         "date_utc": "2026-12-04T05:45:39Z",
         "summary": "\"My goodness, this could be a terrible government.\" - David Farrar, Curia Market Research Founder & Political Blogger, imagining Opportunity's concerns. David Farrar argues that Opportunity may have avoided a difficult situation by not having to choose a fragile Labour-led coalition dependent on Te Pāti Māori. Could the threat of one MP bringing everything crashing down make coalition power more trouble than it's worth? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
-      },
-      {
-        "title": "\"But the fumes coming off this gel-like stuff, to the bird's eye, looks like flames.\"",
-        "url": "https://www.youtube.com/shorts/mVtY2iSgdJA",
-        "date_utc": "2026-12-04T05:00:34Z",
-        "summary": "\"But the fumes coming off this gel-like stuff, to the bird's eye, looks like flames.\" - Wally Richards, Gardening Expert Wally reveals an unusual bird deterrent designed to keep pigeons away, which he says also worked brilliantly on his nashi pear tree! Would you try a bird deterrent that supposedly makes your fruit trees look like they're on fire? 🎥 Watch here: https://rcr.media/episodes/wednesday-webinar-lifestyle-summer-planting-with-wally #RCRMedia #GardeningWithWally #WednesdayWebinar"
-      },
-      {
-        "title": "\"My goodness, this could be a terrible government.\" - David Farrar",
-        "url": "https://www.youtube.com/shorts/vSJDEalk3m8",
-        "date_utc": "2026-12-03T20:02:14Z",
-        "summary": "\"My goodness, this could be a terrible government.\" - David Farrar, Curia Market Research Founder & Political Blogger, imagining Opportunity's concerns. David Farrar argues that Opportunity may have avoided a difficult situation by not having to choose a fragile Labour-led coalition dependent on Te Pāti Māori. Could the threat of one MP bringing everything crashing down make coalition power more trouble than it's worth? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
-      },
-      {
-        "title": "We don't raise a group of disinterested expert scientists who can make independent, qualified...",
-        "url": "https://www.youtube.com/shorts/MtrWgR6pWLA",
-        "date_utc": "2026-12-03T19:02:20Z",
-        "summary": "\"We don't raise a group of disinterested expert scientists who can make independent, qualified assessments of these products because there is no career pathway.\" - Professor Jack Heinemann, University of Canterbury, School of Biological Sciences Professor Heinemann questions whether New Zealand's science system encourages enough genuinely independent scrutiny of emerging gene technologies. If scientists are rewarded for developing new technologies, who is being rewarded for questioning whether they're safe in the first place? 🎥 Watch here: https://rcr.media/episodes/jack-heinemann-university-of-canterbury-professor-school-of-biological-sciences-what-risk-do-experimental-rna-pesticides-pose #RCRMedia"
-      },
-      {
-        "title": "\"So basically, up to five years in prison and a half a million euro for assisting in any way.\"",
-        "url": "https://www.youtube.com/shorts/xOB_M7Cczhs",
-        "date_utc": "2026-12-03T18:02:22Z",
-        "summary": "\"So basically, up to five years in prison and a half a million euro for assisting in any way.\" - Ivor Cummins, Irish Commentator @IvorCumminsScience Cummins warns about the penalties associated with breaching EU sanctions, raising concerns about their impact on people trying to help those affected. Should helping someone under sanctions ever expose an ordinary person to criminal prosecution, particularly when basic necessities are involved? 🎥 Watch here: https://rcr.media/episodes/ivor-cummins-irish-commentator-severe-eu-sanctions-for-journalist-challenging-russia-narratives #RCRMedia"
       }
     ]
   },
@@ -396,7 +396,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T23:59:34Z"
+      "newest_utc": "2026-12-04T22:08:07Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
@@ -414,13 +414,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-03T23:59:34Z"
+      "newest_utc": "2026-12-04T22:08:07Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T13:04:36Z"
+      "newest_utc": "2026-12-04T20:01:46Z"
     },
     "platform youtube": {
       "ok": true,
