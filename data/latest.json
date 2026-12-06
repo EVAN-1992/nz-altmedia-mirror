@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T00:17:59Z",
+  "generated_utc": "2026-12-06T07:50:56Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,24 @@
     ],
     "youtube": [
       {
+        "title": "TOP with just 6% of the party vote got more favourable coverage at 47 minutes than National...",
+        "url": "https://www.youtube.com/shorts/eILBsna9WJc",
+        "date_utc": "2026-12-06T07:00:43Z",
+        "summary": "\"TOP with just 6% of the party vote got more favourable coverage at 47 minutes than National, ACT and NZ First combined.\" - Brynn Neilson, Founder of NZ Media World Brynn Neilson's analysis raises questions about how New Zealand's publicly funded broadcasters covered political parties during the election. Should RNZ and TVNZ be required to publish detailed breakdowns of their election coverage so voters can judge how balanced it really was? 🎥 Watch here: https://rcr.media/episodes/brynn-neilson-founder-of-nz-media-world-top-greens-got-most-favourable-media-coverage #RCRMedia"
+      },
+      {
+        "title": "But go into the election with a very strong policy on how you're going to fix the economy...",
+        "url": "https://www.youtube.com/shorts/vFmo8Jek5BI",
+        "date_utc": "2026-12-06T06:30:41Z",
+        "summary": "\"But go into the election with a very strong policy on how you're going to fix the economy, and how you're going to get oil and gas back going, how you're going to start getting into minerals, and how you're going to start making us wealthy. And if you can all agree on that and go into that with a collective campaign in a re-election, you could basically see that the coalition would get back in.\" - Glenn Inwood If New Zealand heads back to the polls, could a united plan to rebuild the economy be the key to breaking the political deadlock? 🎥 Watch here: https://rcr.media/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable #RCRMedia #APoliticalAgenda"
+      },
+      {
+        "title": "\"You're having an affair, and we're not going to stay married to you.\" - Rachel Stewart",
+        "url": "https://www.youtube.com/shorts/J51woBX_RfE",
+        "date_utc": "2026-12-06T06:08:17Z",
+        "summary": "\"You're having an affair, and we're not going to stay married to you.\" - Rachel Stewart The Both Barrels hosts compare coalition negotiations to a political marriage on the rocks, with Winston Peters and David Seymour potentially walking away. Is Luxon risking the partners he needs by trying too hard to win over Opportunity? Rachel Stewart and Maree Buscke discuss on this episode of Both Barrels. 🎥 Watch here: https://rcr.media/episodes/both-barrels-with-maree-buscke-rachel-stewart-media-bias-and-a-potential-second-election #RCRMedia #BothBarrels"
+      },
+      {
         "title": "\"There has been no trial, no court has found them guilty of anything.\" - Thomas Fazi",
         "url": "https://www.youtube.com/watch?v=5iM4Fk3ifRE",
         "date_utc": "2026-12-05T20:01:23Z",
@@ -196,24 +214,6 @@
         "url": "https://www.youtube.com/watch?v=e5DRk4xrBKc",
         "date_utc": "2026-12-04T13:02:30Z",
         "summary": "Paul Brennan recounts the health emergency that struck him during the Wanaka event on the RCR Road Trippin’ Tour, and the helicopter transfer to Dunedin Hospital that followed. Now home and recovering, he pays tribute to the RCR team who recognised something was wrong and stepped in to help, along with the medical staff who cared for him in Dunedin."
-      },
-      {
-        "title": "CAMERON LUXTON: ACT Party MP: Priorities for New Parliament as Coalition Talks Continue",
-        "url": "https://www.youtube.com/watch?v=NlyLqb4eozM",
-        "date_utc": "2026-12-04T13:02:29Z",
-        "summary": "Simon O’Connor speaks with returning ACT list MP Cameron Luxton about coalition negotiations, government spending and accountability, and the next stage of RMA reform. They also discuss Farmlands’ investment in AgriZero, voluntary nature-based credits and concerns about government involvement in farming. Luxton finishes by reassuring visitors that Mount Maunganui remains open for business despite the closure of the mountain itself. For election news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "KERRY VOSSELER: New Plymouth District Councillor: The $3.8 Million Cycleway Blunder",
-        "url": "https://www.youtube.com/watch?v=9K_geZ0PQzQ",
-        "date_utc": "2026-12-04T13:01:59Z",
-        "summary": "Maree Buscke speaks with New Plymouth Councillor Kerry Vosseler about the decision to remove the controversial Devon Street cycleway separators, known as the “Tim Tams”. Concerns include road safety, restricted parking, emergency vehicle access and poor design. With removal estimated to cost up to $300,000, Vosseler explains how resident opposition, local investigation and pressure on council helped overturn the original decision. For local news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "DAVINA SMOLDERS: Far North District Councillor: Council Code Of Conduct Weaponisation",
-        "url": "https://www.youtube.com/watch?v=GUSTAHMuUrU",
-        "date_utc": "2026-12-04T13:01:59Z",
-        "summary": "Speaking with Maree Buscke, Far North Councillor Davina Smolders discusses seven remaining code of conduct allegations brought against her, which she believes are being weaponised to silence her criticism of council decisions. She questions the cost to ratepayers, calls for government intervention and a Crown Manager and outlines her proposed LOGIC model for local government. For local news that matters, get RCR Bites FREE every weekday"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-05T20:01:23Z"
+      "newest_utc": "2026-12-06T07:00:43Z"
     },
     "platform youtube": {
       "ok": true,
