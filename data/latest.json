@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-12-05T18:12:01Z",
+  "generated_utc": "2026-12-06T00:17:59Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "A Lame Duck Government",
+        "url": "https://realitycheck.radio/a-lame-duck-government/",
+        "date_utc": "2026-12-05T22:03:01Z",
+        "summary": "by Dr Muriel Newman No matter how the politicians or […]"
+      },
+      {
+        "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: From Conflict to Conversation",
+        "url": "https://realitycheck.radio/episodes/under-the-hood-with-graham-hoody-hood-from-conflict-to-conversation/",
+        "date_utc": "2026-12-05T13:24:00Z",
+        "summary": ""
+      },
       {
         "title": "DAVID FARRAR: $180 Million Grudge Match: The Dangerous Game of the Do-Over",
         "url": "https://realitycheck.radio/episodes/david-farrar-180-million-grudge-match-the-dangerous-game-of-the-do-over/",
@@ -94,12 +106,6 @@
         "summary": ""
       },
       {
-        "title": "LOUIS BOULANGER: Inflation’s Dirty Secret: Why Central Banks Are Letting Debt Win",
-        "url": "https://realitycheck.radio/episodes/louis-boulanger-inflations-dirty-secret-why-central-banks-are-letting-debt-win/",
-        "date_utc": "2026-12-04T04:45:54Z",
-        "summary": ""
-      },
-      {
         "title": "MICHAEL ARBON: NSW Moves to Digitally Identify Newborns",
         "url": "https://realitycheck.radio/episodes/michael-arbon-nsw-moves-to-digitally-identify-newborns/",
         "date_utc": "2026-12-04T02:11:17Z",
@@ -116,15 +122,21 @@
         "url": "https://realitycheck.radio/episodes/cameron-luxton-act-party-mp-priorities-for-new-parliament-as-coalition-talks-continue/",
         "date_utc": "2026-12-03T23:14:37Z",
         "summary": "Simon O’Connor speaks with returning ACT list MP Cameron Luxton about coalition negotiations, government spending and accountability, and the next stage of RMA reform. They also discuss Farmlands’ investment in AgriZero, voluntary nature-based credits and concerns about government involvement in farming. Luxton finishes by reassuring visitors that Mount Maunganui remains open for business [...] The post CAMERON LUXTON: ACT Party MP: Priorities for New Parliament as Coalition Talks Continue appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "DAVINA SMOLDERS: Far North District Councillor: Council Code Of Conduct Weaponisation",
-        "url": "https://realitycheck.radio/episodes/davina-smolders-far-north-district-councillor-council-code-of-conduct-weaponisation/",
-        "date_utc": "2026-12-03T23:11:05Z",
-        "summary": "Speaking with Maree Buscke, Far North Councillor Davina Smolders discusses seven remaining code of conduct allegations brought against her, which she believes are being weaponised to silence her criticism of council decisions. She questions the cost to ratepayers, calls for government intervention and a Crown Manager and outlines her proposed LOGIC model for [...] The post DAVINA SMOLDERS: Far North District Councillor: Council Code Of Conduct Weaponisation appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
+      {
+        "title": "\"There has been no trial, no court has found them guilty of anything.\" - Thomas Fazi",
+        "url": "https://www.youtube.com/watch?v=5iM4Fk3ifRE",
+        "date_utc": "2026-12-05T20:01:23Z",
+        "summary": "\"There has been no trial, no court has found them guilty of anything.\" - Thomas Fazi, Award-Winning Filmmaker & Journalist Thomas Fazi warns that EU sanctions can freeze assets and severely restrict people's lives without a criminal conviction. If the EU can impose devastating financial restrictions without a criminal trial, who protects citizens from the power of Brussels? 🎥 Watch here: https://rcr.media/episodes/thomas-fazi-award-winning-filmmaker-journalist-the-brussels-empire-the-eus-secret-coup-against-democracy #RCRMedia"
+      },
+      {
+        "title": "\"Yo, bro, give us a call, come and talk to us over here.\" - Rachel Stewart",
+        "url": "https://www.youtube.com/shorts/rIXzt2_O8XA",
+        "date_utc": "2026-12-05T19:01:20Z",
+        "summary": "\"Yo, bro, give us a call, come and talk to us over here.\" - Rachel Stewart, mocking a perceived invitation to Winston Peters by the left. Rachel Stewart questions the apparent change in tone from political figures who previously criticised NZ First. After months of political attacks, how seriously should Winston take a sudden invitation to cooperate? 🎥 Watch here: https://rcr.media/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable #RCRMedia #APoliticalAgenda"
+      },
       {
         "title": "\"They're all gone, totally gone. The Opportunity Party would block everything.\" - Rodney Hide",
         "url": "https://www.youtube.com/shorts/gb0_JX2I0tE",
@@ -202,18 +214,6 @@
         "url": "https://www.youtube.com/watch?v=GUSTAHMuUrU",
         "date_utc": "2026-12-04T13:01:59Z",
         "summary": "Speaking with Maree Buscke, Far North Councillor Davina Smolders discusses seven remaining code of conduct allegations brought against her, which she believes are being weaponised to silence her criticism of council decisions. She questions the cost to ratepayers, calls for government intervention and a Crown Manager and outlines her proposed LOGIC model for local government. For local news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "MICHAEL ARBON: NSW Moves to Digitally Identify Newborns",
-        "url": "https://www.youtube.com/shorts/KhbPu_IBBJ4",
-        "date_utc": "2026-12-04T13:01:52Z",
-        "summary": "Michael Arbon examines NSW’s introduction of digital birth certificates for children, described as the biggest identification ‘upgrade’ in 170 years. But what about the risks? Discover more from Michael on Facebook and X"
-      },
-      {
-        "title": "CHANTE BETHAM: Founder Of ‘Cos I Matter NZ’: Navigating Aged-Care Systems",
-        "url": "https://www.youtube.com/watch?v=nq_Qw_BRbcs",
-        "date_utc": "2026-12-04T13:01:31Z",
-        "summary": "Chante Betham’s fight to secure proper care for her father, former boxing champion Monty Betham Sr, has exposed concerns about how aged-care providers recognise and respect enduring powers of attorney (EPOAs). Speaking with Simon O’Connor, she describes her experience navigating the health and aged-care systems, the lack of oversight and accountability, and her petition calling for stronger protections for families and vulnerable people as legislation comes up for reform. For more information: To sign the Parliamentary Petition Read the Stuff article | ‘Soul Destroying’ – Family of Boxing Legend Monty Betham Snr slam rest home care Visit the Cos I Matter website or find them on Facebook"
       }
     ]
   },
@@ -396,31 +396,31 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T22:08:07Z"
+      "newest_utc": "2026-12-05T22:03:01Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T23:46:33Z"
+      "newest_utc": "2026-12-05T13:24:00Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T05:39:31Z"
+      "newest_utc": "2026-12-05T13:24:00Z"
     },
     "rcr article rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T22:08:07Z"
+      "newest_utc": "2026-12-05T22:03:01Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-05T18:01:12Z"
+      "newest_utc": "2026-12-05T20:01:23Z"
     },
     "platform youtube": {
       "ok": true,
