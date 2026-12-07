@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T18:00:12Z",
+  "generated_utc": "2026-12-07T00:24:36Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,18 @@
     ],
     "youtube": [
       {
+        "title": "Their vote, their party vote, would have to go down to something like 6% in order for them to...",
+        "url": "https://www.youtube.com/shorts/BAHRyPA5LhU",
+        "date_utc": "2026-12-06T19:01:45Z",
+        "summary": "\"Their vote, their party vote, would have to go down to something like 6% in order for them to beat National.\" - Rodney Hide, Former ACT Party Leader Rodney Hide argues that Labour lacks the electorate seats needed to exploit strategic voting in the same way as National. If tactical voting only delivers a significant advantage under certain seat arrangements, does that expose a major weakness in our MMP system? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "And everything about the Opportunity Party is opposed to NZ First and ACT's agenda...",
+        "url": "https://www.youtube.com/shorts/vJNB9_OBTm4",
+        "date_utc": "2026-12-06T18:01:45Z",
+        "summary": "\"And everything about the Opportunity Party is opposed to NZ First and ACT's agenda. So, that's why I say it can't work.\" - Rodney Hide, Former ACT Party Leader Rodney Hide believes the differences between TOP and the existing coalition partners are simply too great to overcome. Is a four-party coalition genuinely achievable, or would forcing these parties together produce a government that couldn't govern? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers #RCRMedia #WednesdayWebinar"
+      },
+      {
         "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: From Conflict to Conversation",
         "url": "https://www.youtube.com/watch?v=OYQZFhnFHq0",
         "date_utc": "2026-12-06T13:00:59Z",
@@ -202,23 +214,29 @@
         "url": "https://www.youtube.com/shorts/0t32NRMfepY",
         "date_utc": "2026-12-04T18:31:23Z",
         "summary": "\"Both sides, but for very different reasons, are perhaps unusually keen to spend $180 million to go again.\" - David Farrar, Curia Market Research Founder & Political Blogger David Farrar warns that both sides of politics see an opportunity to improve their fortunes with another election. Would you support spending another $180 million to give voters a fresh choice, or expect politicians to negotiate a deal first? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
-      },
-      {
-        "title": "\"Every single one says it's closest to the Greens or Te Pātī Māori or Labour.\" - David Farrar",
-        "url": "https://www.youtube.com/shorts/s4sOVgIgfm4",
-        "date_utc": "2026-12-04T18:02:57Z",
-        "summary": "\"Every single one says it's closest to the Greens or Te Pātī Māori or Labour.\" - David Farrar, Curia Market Research Founder & Political Blogger David Farrar says his policy comparison places Opportunity much closer to the political left than to ACT, NZ First or National. If Opportunity's policies align more closely with the left, how much compromise would it take to support a National-led government? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
-      },
-      {
-        "title": "RCR Webinar: Politics: The State of Our Nation – Your Questions, Our Answers",
-        "url": "https://www.youtube.com/watch?v=OB-wnZYnoco",
-        "date_utc": "2026-12-04T13:04:36Z",
-        "summary": "Simon O’Connor and Rodney Hide examine New Zealand’s political deadlock, focusing on the likelihood of another election, coalition negotiations and the consequences of strategic voting. They explore the Governor-General’s constitutional role, potential leadership changes within National and Labour, the challenges of a four-party government and the influence of smaller parties."
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Bill Sanders On Central Otago Reaction To Santana Mine Fast-Track Approval",
+        "url": "https://www.youtube.com/watch?v=Hk3nQiN_BBM",
+        "date_utc": "2026-12-06T23:12:00Z",
+        "summary": ""
+      },
+      {
+        "title": "Jordan Williams On Whether Kiwis Want Another Election",
+        "url": "https://www.youtube.com/watch?v=gsVzGWAxYKo",
+        "date_utc": "2026-12-06T22:31:28Z",
+        "summary": ""
+      },
+      {
+        "title": "Damian Spring On Santana Gold Mine Fast-Track Approval",
+        "url": "https://www.youtube.com/watch?v=P-TvhmtNKdI",
+        "date_utc": "2026-12-06T21:54:01Z",
+        "summary": ""
+      },
       {
         "title": "It’s Been 25 Years This Month Since The Release Of The First Lord Of The Rings Movie",
         "url": "https://www.youtube.com/watch?v=q5R4jUugXY8",
@@ -290,27 +308,33 @@
         "url": "https://www.youtube.com/watch?v=9mAOde291ws",
         "date_utc": "2026-12-03T22:41:29Z",
         "summary": "Arian Tashakkori, Head of Operations and Donor Relationships at PILLAR Discusses Unveiling the four Bills to protect New Zealanders’ digital freedoms."
-      },
-      {
-        "title": "Shane Jones Defends Bottom Trawling Despite Call For Ban",
-        "url": "https://www.youtube.com/watch?v=pkNR1RF0dYo",
-        "date_utc": "2026-12-03T22:19:16Z",
-        "summary": ""
-      },
-      {
-        "title": "Thousands Of Dollars In Embezzlement & A Former Employee Discharged Without Conviction",
-        "url": "https://www.youtube.com/watch?v=e25ACoXfcho",
-        "date_utc": "2026-12-03T12:36:12Z",
-        "summary": "Liam O'Neill - founder & CEO of Hobby Lords explains the thousands of dollars in embezzlement, but a former employee gets discharged without conviction because he wants to be a lawyer"
-      },
-      {
-        "title": "The Kapiti Aero Club Launching Legal Proceedings To Keep Kapiti Coast Airport Open",
-        "url": "https://www.youtube.com/watch?v=Ajkvry7-JxM",
-        "date_utc": "2026-12-03T12:09:22Z",
-        "summary": "Kapiti Aero Club spokesman Peter Merwood explains the Kapiti Aero Club launching legal proceedings to keep Kapiti Coast Airport open"
       }
     ],
     "opinions": [
+      {
+        "title": "Bill Sanders On Central Otago Reaction To Santana Mine Fast-Track Approval",
+        "url": "https://www.theplatform.kiwi/p/bill-sanders-on-central-otago-reaction",
+        "date_utc": "2026-12-06T23:10:30Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Jordan Williams On Whether Kiwis Want Another Election",
+        "url": "https://www.theplatform.kiwi/p/jordan-williams-on-whether-kiwis",
+        "date_utc": "2026-12-06T22:05:08Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Damian Spring On Santana Gold Mine Fast-Track Approval",
+        "url": "https://www.theplatform.kiwi/p/damian-spring-on-santana-gold-mine",
+        "date_utc": "2026-12-06T21:37:33Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket - 7 December 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-7-december-2026",
+        "date_utc": "2026-12-06T21:14:06Z",
+        "summary": "Read more"
+      },
       {
         "title": "Michael Laws - 4 November 2026",
         "url": "https://www.theplatform.kiwi/p/michael-laws-4-november-2026",
@@ -358,30 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/opportunity-dont-know-what-theyre",
         "date_utc": "2026-12-04T01:37:38Z",
         "summary": "Read more"
-      },
-      {
-        "title": "Get Rid Of The Ancestor Spiritual Cult From Public Life: The Mt Maunganui Madness",
-        "url": "https://www.theplatform.kiwi/p/get-rid-of-the-ancestor-spiritual",
-        "date_utc": "2026-12-04T00:15:02Z",
-        "summary": ""
-      },
-      {
-        "title": "Ten Years After NZ Media Amplified His Human Extinction Prediction, Academic Admits He Was Wrong.",
-        "url": "https://www.theplatform.kiwi/p/ten-years-after-nz-media-amplified",
-        "date_utc": "2026-12-03T23:57:30Z",
-        "summary": "An American academic who warned humanity would be extinct by 2026 has admitted his prediction was wrong, blaming research by other academics despite repeatedly presenting the forecast as his own. University of Arizona professor emeritus Guy McPherson toured New Zealand in November 2016, telling audiences humanity had just 10 years left and that it was too late to prevent its extinction. His claims received widespread coverage across mainstream New Zealand media, including Stuff, Radio New Zealand and now defunct Newshub. Stuff published an article headlined “Climate change specialist predicts human extinction in 10 years”, while Radio New Zealand ran an item titled “Climate change academic gives us 10 years.” Appearing on Paul Henry’s television programme, McPherson said: “I can’t imagine there will be a human on the planet in 10 years.” University of Arizona professor emeritus Guy McPherson In the last week of November 2026, a decade to the very month after McPherson made his claims, chrislynchmedia.com asked him whether he accepted his prediction had been wrong. He replied: “Yes.” “Since I left campus life in 2009, I have relied on the work of other scholars. In this case, I was "
-      },
-      {
-        "title": "Free Speech Fridays #185 – Alistair Boyce & Mark Champion",
-        "url": "https://www.theplatform.kiwi/p/free-speech-fridays-185-alistair",
-        "date_utc": "2026-12-03T23:44:58Z",
-        "summary": "Free Speech Fridays with Alistair Boyce & Mark Champion is brought to you by the Free Speech Union. Read more"
-      },
-      {
-        "title": "The Housing Downturn Deepens, Copper Theft And Rent-Arrears Cases",
-        "url": "https://www.theplatform.kiwi/p/the-housing-downturn-deepens-copper",
-        "date_utc": "2026-12-03T23:39:55Z",
-        "summary": "Read more"
       }
     ]
   },
@@ -420,19 +420,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-06T13:00:59Z"
+      "newest_utc": "2026-12-06T19:01:45Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-04T05:32:51Z"
+      "newest_utc": "2026-12-06T23:12:00Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-04T22:47:38Z"
+      "newest_utc": "2026-12-06T23:10:30Z"
     }
   }
 }
