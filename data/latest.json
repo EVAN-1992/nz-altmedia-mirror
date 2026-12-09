@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-12-08T18:49:30Z",
+  "generated_utc": "2026-12-09T05:56:01Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "MONEY TALKS: With Farzin Irani: Get Ready for the Economic Storm Ahead",
+        "url": "https://realitycheck.radio/episodes/money-talks-with-farzin-irani-get-ready-for-the-economic-storm-ahead/",
+        "date_utc": "2026-12-09T00:57:20Z",
+        "summary": ""
+      },
+      {
+        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Smart Glasses the Next Threat to Our Privacy?",
+        "url": "https://realitycheck.radio/episodes/both-barrels-with-maree-buscke-rachel-stewart-are-smart-glasses-the-next-threat-to-our-privacy/",
+        "date_utc": "2026-12-08T23:33:20Z",
+        "summary": ""
+      },
       {
         "title": "RCR WEBINAR – THE STATE OF OUR NATION: NZ Vote Split: Can the Greens Ever Truly Challenge National?",
         "url": "https://realitycheck.radio/episodes/rcr-webinar-the-state-of-the-nation-nz-vote-split-can-the-greens-ever-truly-challenge-national/",
@@ -82,18 +94,6 @@
         "summary": ""
       },
       {
-        "title": "IVOR CUMMINS: Civil Unrest Rising: Are Peaceful Protests Enough to Stop the Tide?",
-        "url": "https://realitycheck.radio/episodes/ivor-cummins-civil-unrest-rising-are-peaceful-protests-enough-to-stop-the-tide/",
-        "date_utc": "2026-12-08T04:05:42Z",
-        "summary": ""
-      },
-      {
-        "title": "GRAEME EDGLER: NZ Coalition Math: Can 65 Seats Seal the Deal?",
-        "url": "https://realitycheck.radio/episodes/graeme-edgler-nz-coalition-math-can-65-seats-seal-the-deal/",
-        "date_utc": "2026-12-08T04:05:29Z",
-        "summary": ""
-      },
-      {
         "title": "DAME ELIZABETH RATA: Professor of Education at Auckland University: Are We Losing the Skills That Count?",
         "url": "https://realitycheck.radio/episodes/dame-elizabeth-rata-professor-of-education-at-auckland-university-are-we-losing-the-skills-that-count/",
         "date_utc": "2026-12-07T23:11:38Z",
@@ -124,271 +124,89 @@
         "summary": "In this episode of Under the Hood, Graham Hood examines growing political instability, social division and the collapse of civil debate. He argues that rebuilding society starts with stronger communities, moral leadership and personal responsibility. Discover more from Hoody at Club Grubbery or find him on Facebook and X The post UNDER THE HOOD: With Graham ‘Hoody’ Hood: From Conflict to Conversation appeared first on Reality Check Radio ."
       }
     ],
-    "youtube": [
-      {
-        "title": "It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and...",
-        "url": "https://www.youtube.com/shorts/u8TeNrbmIos",
-        "date_utc": "2026-12-08T18:02:30Z",
-        "summary": "\"It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and undermined attempts to mine our minerals estate\" - Shane Jones, NZ First Deputy Leader Shane Jones celebrates the Santana gold mine's provisional fast-track approval as a major breakthrough against decades of obstacles to mineral development. Is this the beginning of New Zealand finally unlocking its mineral wealth, or will opposition to mining continue to hold the country back? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
-      },
-      {
-        "title": "DAME ELIZABETH RATA: Are We Losing the Skills That Count?",
-        "url": "https://www.youtube.com/watch?v=7jL8gS6f510",
-        "date_utc": "2026-12-08T13:01:52Z",
-        "summary": "Professor Dame Elizabeth Rata discusses her YouTube series exploring New Zealand’s educational history and the importance of restoring traditional skills such as knitting, sewing and handwriting. She argues that practical crafts, a knowledge-rich curriculum and memory-building exercises are essential to children’s development. For more information check out Dame Elizabeth Rata’s Education Series on YouTube Watch e pisode 10: Science 1877 – 1899 or visit Dame Elizabeth’s website"
-      },
-      {
-        "title": "SHANE JONES: NZ First Deputy Leader: Santana Mine Approval a ‘Breakthrough’ for Economic Development",
-        "url": "https://www.youtube.com/watch?v=UrUBHMg37ik",
-        "date_utc": "2026-12-08T13:00:51Z",
-        "summary": "Shane Jones celebrates provisional Fast Track approval for the Santana gold mine in Central Otago, arguing it will boost jobs, investment and regional development. He addresses concerns over housing, infrastructure, environmental opposition and iwi involvement, while defending mining reform. Discover more from Shane Jones or find him on Facebook and X"
-      },
-      {
-        "title": "Councils all over New Zealand are getting weaponised by these code of conducts if they need...",
-        "url": "https://www.youtube.com/shorts/C2fLNpaKP-s",
-        "date_utc": "2026-12-08T07:01:07Z",
-        "summary": "\"Councils all over New Zealand are getting weaponised by these code of conducts if they need somebody to sit down and be quiet.\" - Davina Smolders, Far North District Councillor Davina Smolders says she's faced more than 30 code of conduct complaints, with seven remaining, and believes the system is being used to silence dissenting councillors. Are council codes of conduct protecting standards, or becoming weapons against elected representatives who refuse to stay quiet? 🎥 Watch here: https://rcr.media/episodes/davina-smolders-far-north-district-councillor-council-code-of-conduct-weaponisation #RCRMedia"
-      },
-      {
-        "title": "There was a carrot of $3.8 million dangled before the New Plymouth District Council. And for some...",
-        "url": "https://www.youtube.com/shorts/qgNCbTaJ57Q",
-        "date_utc": "2026-12-08T06:30:56Z",
-        "summary": "\"There was a carrot of $3.8 million dangled before the New Plymouth District Council. And for some councillors, it proved too hard to resist.\" - Kerry Vosseler, New Plymouth District Councillor New Plymouth Councillor Kerry Vosseler questions the decision behind New Plymouth's controversial Devon Street cycleway separators, nicknamed the \"Tim Tams\". Did councillors get so distracted by $3.8 million in funding that they overlooked what the design would actually do to residents? 🎥 Watch here: https://rcr.media/episodes/kerry-vosseler-new-plymouth-district-councillor-the-3-8-million-cycleway-blunder #RCRMedia"
-      },
-      {
-        "title": "Even Santa Claus needs to be confident that the revenue, the capital, the hard work and the...",
-        "url": "https://www.youtube.com/shorts/2gZHdLEzcF0",
-        "date_utc": "2026-12-08T06:00:26Z",
-        "summary": "\"Even Santa Claus needs to be confident that the revenue, the capital, the hard work and the productivity underlying the production of presents needs to continue, or the presents will dry out.\" - Shane Jones, NZ First Deputy Leader With coalition negotiations still hanging in the air, Shane Jones reminds everyone that Santa can't deliver endless promises without an economy to pay for them! Will Luxon manage to wrap up a coalition agreement before Christmas, or is Santa bringing New Zealand another election? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
-      },
-      {
-        "title": "Had he not fought so hard for the electorate, he might be a list MP now, but he would be in...",
-        "url": "https://www.youtube.com/shorts/Wfqll3NCzDI",
-        "date_utc": "2026-12-08T05:30:28Z",
-        "summary": "\"Had he not fought so hard for the electorate, he might be a list MP now, but he would be in government.\" - Rodney Hide, Former ACT Party Leader Rodney Hide highlights the extraordinary irony that David Seymour's victory in Epsom may have cost the centre-right a crucial seat. Could one electorate result have made the difference between a centre-right government and the current coalition deadlock? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers #RCRMedia #WednesdayWebinar"
-      },
-      {
-        "title": "Yeah, no, we don't agree with that. So, you go ahead and form yourself a government. Good luck to...",
-        "url": "https://www.youtube.com/shorts/5ZjKlAmxLPE",
-        "date_utc": "2026-12-08T05:00:41Z",
-        "summary": "\"Yeah, no, we don't agree with that. So, you go ahead and form yourself a government. Good luck to you. I wish you all the best.\" - Glenn Inwood, imagining NZ First's response. Glenn Inwood warns that any agreement Luxon reaches with TOP could be rejected by Winston Peters if NZ First's priorities haven't been addressed first. What's the point of negotiating a deal with Opportunity if Winston can turn around and reject the whole thing? 🎥 Watch here: https://rcr.media/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable #RCRMedia #APoliticalAgenda"
-      },
-      {
-        "title": "When you're trying to raise concerns, you've also got that organisation who's looking after your...",
-        "url": "https://www.youtube.com/shorts/bUX0bUgqUlM",
-        "date_utc": "2026-12-08T04:45:44Z",
-        "summary": "\"When you're trying to raise concerns, you've also got that organisation who's looking after your loved one.\" - Chanté Betham, Founder of ‘Cos I Matter NZ’ Chanté highlights the difficult power imbalance families may face when challenging the organisation responsible for a parent's care. How can families speak freely about suspected poor care when they fear damaging their relationship with the very people their loved one depends on? 🎥 Watch here: https://rcr.media/episodes/chante-betham-founder-of-cos-i-matter-nz-navigating-aged-care-systems #RCRMedia"
-      },
-      {
-        "title": "\"No, a lot of people would change their votes.\" - Rodney Hide, Former ACT Party Leader",
-        "url": "https://www.youtube.com/shorts/BnZlMBhQBUQ",
-        "date_utc": "2026-12-07T19:02:08Z",
-        "summary": "\"No, a lot of people would change their votes.\" - Rodney Hide, Former ACT Party Leader Rodney Hide rejects the idea that another election would simply recreate the current political deadlock, pointing to tactical voting, candidate arrangements and TOP's uncertain support. Would you vote exactly the same way in another election, or has the coalition deadlock changed how you'd use your party and electorate votes? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers #RCRMedia #WednesdayWebinar"
-      },
-      {
-        "title": "\"But if it's voluntary, then that should be encouraged.\" - Cameron Luxton, ACT Party MP",
-        "url": "https://www.youtube.com/shorts/CeWXEOniND8",
-        "date_utc": "2026-12-07T18:02:36Z",
-        "summary": "\"But if it's voluntary, then that should be encouraged.\" - Cameron Luxton, ACT Party MP ACT supports allowing landowners to trade nature-based credits without government mandates, but questions remain about the future of environmental market schemes. What safeguards would you want before trusting that a voluntary environmental credit scheme will stay voluntary? 🎥 Watch here: https://rcr.media/episodes/cameron-luxton-act-party-mp-priorities-for-new-parliament-as-coalition-talks-continue #RCRMedia"
-      },
-      {
-        "title": "SAXON DAVIDSON: Why Australia Penalises Pensioners Who Want to Work",
-        "url": "https://www.youtube.com/watch?v=N2EjCegkGbk",
-        "date_utc": "2026-12-07T13:00:57Z",
-        "summary": "Australia has more than 325,000 job vacancies, despite record immigration, yet its tax and welfare settings are discouraging pensioners, veterans and students from working. Talking with Michael Arbon, Saxon Davidson of the Institute of Public Affairs argues that Australia should follow New Zealand’s pension tax model, removing punitive income clawbacks and making work pay. He also challenges the effectiveness of skilled migration, arguing that meaningful economic reform must start with better incentives to work and create jobs.​ For further information visit the IPA website or read How New Zealand solved its worker shortage crisis Discover more from Michael on Facebook and X"
-      },
-      {
-        "title": "🇦🇺 \"So, they flowed about 80% to the Coalition.\" - Tim Wilms from The Unshackled 🇦🇺",
-        "url": "https://www.youtube.com/shorts/yQ7S2obWrss",
-        "date_utc": "2026-12-07T07:00:39Z",
-        "summary": "🇦🇺 \"So, they flowed about 80% to the Coalition.\" - Tim Wilms from The Unshackled 🇦🇺 Tim Wilms describes how One Nation preferences helped the Coalition secure its Victorian election victory, while the reverse preference flow was considerably weaker. Did One Nation supporters effectively help deliver a Coalition landslide while their own party struggled to convert votes into seats? 🎥 Watch here: https://rcr.media/episodes/the-wilms-report-with-tim-wilms-victorias-election-shake-up #RCRMedia"
-      },
-      {
-        "title": "I can get artificial intelligence to go and read through all of my transcripts archives and...",
-        "url": "https://www.youtube.com/watch?v=bNJ9xLM6bAA",
-        "date_utc": "2026-12-07T06:00:38Z",
-        "summary": "\"I can get artificial intelligence to go and read through all of my transcripts archives and identify what's favourable and unfavourable.\" - Brynn Neilson, Founder of NZ Media World Brynn Neilson explains how AI-powered sentiment analysis can examine the political tone of news reporting. If AI can reveal patterns of positive and negative coverage, should every major broadcaster be subjected to an independent political bias audit? 🎥 Watch here: https://rcr.media/episodes/brynn-neilson-founder-of-nz-media-world-top-greens-got-most-favourable-media-coverage #RCRMedia"
-      },
-      {
-        "title": "People are soon to become totally manipulated by means of the systems of digital surveillance...",
-        "url": "https://www.youtube.com/shorts/U8HLco_wcyI",
-        "date_utc": "2026-12-07T05:30:59Z",
-        "summary": "\"People are soon to become totally manipulated by means of the systems of digital surveillance, Central Bank Digital Currencies and social credit systems in a way that has never been possible before.\" - Patrick Coogan, Novelist & Retired Educator In his dystopian novel The Floods of 2030, Coogan imagines a world where technology becomes the ultimate instrument of control. Are we building a future of extraordinary freedom, or handing over the keys to our own digital prison? 🎥 Watch here: https://rcr.media/episodes/patrick-coogan-novelist-retired-educator-fighting-to-preserve-our-humanity #RCRMedia"
-      }
-    ]
+    "youtube": []
   },
   "the_platform_nz": {
-    "youtube": [
-      {
-        "title": "Elliot Ikilei Is Back! Hobson's Pledge Spokesman Explains Why",
-        "url": "https://www.youtube.com/watch?v=r83UW2xP9uY",
-        "date_utc": "2026-12-08T04:52:09Z",
-        "summary": "Elliot Ikilei is back! Hobson's Pledge spokesman explains why"
-      },
-      {
-        "title": "New Christchurch Stadium Has Already Won An International Award, So How's The Venue Is Going So Far?",
-        "url": "https://www.youtube.com/watch?v=cIu9KATG0Z4",
-        "date_utc": "2026-12-08T04:36:26Z",
-        "summary": "Caroline Harvie-Teare, Venues Otautahi Chief Executive - The new stadium in Christchurch has already won an International award, so how's the venue is going so far?"
-      },
-      {
-        "title": "There's A New $250 Penalty For Rockpool Rule-Breakers",
-        "url": "https://www.youtube.com/watch?v=QTzejmlLvkk",
-        "date_utc": "2026-12-08T04:23:07Z",
-        "summary": "Luella Bartlett from Protect Piha Rockpools - There's a new $250 penalty for rockpool rule-breakers."
-      },
-      {
-        "title": "Australia’s Online Safety Law Fuels Gender Debate & Hospital Train Surgeons In Gender-Affirming Care",
-        "url": "https://www.youtube.com/watch?v=6Jeby--P_PI",
-        "date_utc": "2026-12-08T04:20:09Z",
-        "summary": "Bob McCoskrie, Director of Family First NZ on Australia's online safety law sparking a debate about traditional gender roles, and the hospital that's teaching emerging surgeons' gender-affirming procedures."
-      },
-      {
-        "title": "We Are Running Out Of Gas - What Next (And Marsden Point)",
-        "url": "https://www.youtube.com/watch?v=J6aBRs66xjA",
-        "date_utc": "2026-12-08T03:29:18Z",
-        "summary": "We are running out of gas - what next (and Marsden Point) with Freeman Media's Gavin Evans"
-      },
-      {
-        "title": "Parliamentary Travel & Perks - The Rort Is Now Inevitable",
-        "url": "https://www.youtube.com/watch?v=WzBR7lGAxV4",
-        "date_utc": "2026-12-08T03:15:34Z",
-        "summary": "Parliamentary travel & perks - the rort is now inevitable"
-      },
-      {
-        "title": "More Soft, Woke Judges Wronging More Victims",
-        "url": "https://www.youtube.com/watch?v=6iHzoZV0e_Q",
-        "date_utc": "2026-12-08T02:54:02Z",
-        "summary": "More soft, woke judges wronging more victims - sensible Sentencing Trust's Louise Parsons"
-      },
-      {
-        "title": "Cameron Bagrie On Importance Of Finance Minister Portfolio",
-        "url": "https://www.youtube.com/watch?v=eqiJT9zTZcQ",
-        "date_utc": "2026-12-07T23:30:31Z",
-        "summary": ""
-      },
-      {
-        "title": "Chris Trotter On Chris Luxon Misstepping Again",
-        "url": "https://www.youtube.com/watch?v=dlj5uU_a7LQ",
-        "date_utc": "2026-12-07T22:44:12Z",
-        "summary": ""
-      },
-      {
-        "title": "Sean Plunket On Latest MP Travel Benefit Sucking Money Out of Taxpayers",
-        "url": "https://www.youtube.com/watch?v=PDzDPLi8mgY",
-        "date_utc": "2026-12-07T22:07:12Z",
-        "summary": ""
-      },
-      {
-        "title": "Two MPs Push To Restore Chateau Tongariro As Officials Weigh Options for Derelict Site",
-        "url": "https://www.youtube.com/watch?v=6z8JFeZQR70",
-        "date_utc": "2026-12-07T04:50:45Z",
-        "summary": "Carl Bates, MP for Whanganui - Two MP's are gunning for Chateau Tongariro to be restored as officials work through options for the derelict site."
-      },
-      {
-        "title": "Do You Actually Save Money On A Time-Of-Use Power Plan?",
-        "url": "https://www.youtube.com/watch?v=PuqSDAtHWpg",
-        "date_utc": "2026-12-07T04:32:02Z",
-        "summary": "Paul Fuge, Powerswitch GM - Do you actually save money on a time-of-use power plan?"
-      },
-      {
-        "title": "Christine Rankin On Coalition Talks, Chris Hipkins, MMP, RNZ’s Budget Deficit, School Attendance",
-        "url": "https://www.youtube.com/watch?v=jBUaENf0tb0",
-        "date_utc": "2026-12-07T04:22:15Z",
-        "summary": ""
-      },
-      {
-        "title": "Hugh Barlow Wraps The Formula 1 Season & Liam Lawson's Year",
-        "url": "https://www.youtube.com/watch?v=sNLZdX5eUhU",
-        "date_utc": "2026-12-07T03:34:49Z",
-        "summary": "Hugh Barlow wraps the Formula 1 season and Liam Lawson's year"
-      },
-      {
-        "title": "Freedom Campers Vs Queenstown Council - NZMCA's James Imlach",
-        "url": "https://www.youtube.com/watch?v=-ccUuD_1R7w",
-        "date_utc": "2026-12-07T01:03:00Z",
-        "summary": "Freedom campers vs Queenstown council - NZMCA's James Imlach"
-      }
-    ],
+    "youtube": [],
     "opinions": [
       {
-        "title": "Elliot Ikilei Is Back! Hobson's Pledge Spokesman Explains Why",
-        "url": "https://www.theplatform.kiwi/p/elliot-ikilei-is-back-hobsons-pledge",
-        "date_utc": "2026-12-08T04:47:12Z",
+        "title": "Health NZ Underspends $430m On Primary Care As Hospitals Run $853m Deficit",
+        "url": "https://www.theplatform.kiwi/p/health-nz-underspends-430m-on-primary",
+        "date_utc": "2026-12-09T04:35:37Z",
         "summary": "Read more"
       },
       {
-        "title": "New Christchurch Stadium Has Already Won An International Award, So How's The Venue Is Going So Far?",
-        "url": "https://www.theplatform.kiwi/p/new-christchurch-stadium-has-already",
-        "date_utc": "2026-12-08T04:26:13Z",
+        "title": "Nine Of Out Ten Kiwis Still Donating To Charity Despite Cost Of Living Pressures",
+        "url": "https://www.theplatform.kiwi/p/nine-of-out-ten-kiwis-still-donating",
+        "date_utc": "2026-12-09T03:55:33Z",
         "summary": "Read more"
       },
       {
-        "title": ". We Are Running Out Of Gas - What Next",
-        "url": "https://www.theplatform.kiwi/p/we-are-running-out-of-gas-what-next",
-        "date_utc": "2026-12-08T04:21:21Z",
+        "title": "Group & Petition Call For Stronger Restrictions On Vape Flavours Targeting NZ Young People",
+        "url": "https://www.theplatform.kiwi/p/group-and-petition-call-for-stronger",
+        "date_utc": "2026-12-09T03:39:43Z",
         "summary": "Read more"
       },
       {
-        "title": "There's A New $250 Penalty For Rockpool Rule-Breakers",
-        "url": "https://www.theplatform.kiwi/p/theres-a-new-250-penalty-for-rockpool",
-        "date_utc": "2026-12-08T04:15:18Z",
+        "title": "Leah Panapa - 9 December 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-9-december-2026",
+        "date_utc": "2026-12-09T03:18:20Z",
         "summary": "Read more"
       },
       {
-        "title": "Australia’s Online Safety Law Fuels Gender Debate & Hospital Train Surgeons In Gender-Affirming Care",
-        "url": "https://www.theplatform.kiwi/p/australias-online-safety-law-fuels",
-        "date_utc": "2026-12-08T04:02:45Z",
+        "title": "Michael Laws - 08 December 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-08-december-2026",
+        "date_utc": "2026-12-09T01:37:23Z",
         "summary": "Read more"
       },
       {
-        "title": "Leah Panapa - 8 December 2026",
-        "url": "https://www.theplatform.kiwi/p/leah-panapa-8-december-2026",
-        "date_utc": "2026-12-08T03:39:38Z",
+        "title": "ACT's Climate Spokesman, On Missing The 2030/2050 Emissions Targets.",
+        "url": "https://www.theplatform.kiwi/p/acts-climate-spokesman-on-missing",
+        "date_utc": "2026-12-09T01:26:26Z",
         "summary": "Read more"
       },
       {
-        "title": "Parliamentary Travel & Perks - The Rort Is Now Inevitable",
-        "url": "https://www.theplatform.kiwi/p/parliamentary-travel-and-perks-the",
-        "date_utc": "2026-12-08T03:12:47Z",
+        "title": "Ngati Kahugnunu Chair Bayden Barber On Maori Sovereignty And Blocking Waimarama Beach",
+        "url": "https://www.theplatform.kiwi/p/ngati-kahugnunu-chair-bayden-barber",
+        "date_utc": "2026-12-09T01:15:03Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Are We Making Bad Laws? Regulatory Standards Chair On The Treaty Principles Bill And Rates Capping.",
+        "url": "https://www.theplatform.kiwi/p/are-we-making-bad-laws-regulatory",
+        "date_utc": "2026-12-09T01:07:50Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Maori Leaders Are 'Kaitiaki' Of The Environment\" - Yeah, Right.",
+        "url": "https://www.theplatform.kiwi/p/maori-leaders-are-kaitiaki-of-the",
+        "date_utc": "2026-12-09T01:05:01Z",
         "summary": ""
       },
       {
-        "title": "More Soft, Woke Judges Wronging More Victims",
-        "url": "https://www.theplatform.kiwi/p/more-soft-woke-judges-wronging-more",
-        "date_utc": "2026-12-08T02:55:19Z",
+        "title": "Michael Laws - 9 December 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-9-december-2026",
+        "date_utc": "2026-12-09T00:51:45Z",
         "summary": "Read more"
       },
       {
-        "title": "Cameron Bagrie On Importance Of Finance Minister Portfolio",
-        "url": "https://www.theplatform.kiwi/p/cameron-bagrie-on-importance-of-finance",
-        "date_utc": "2026-12-07T23:07:14Z",
-        "summary": "Read more"
+        "title": "It’s a Wrap! – Your Money Matters",
+        "url": "https://www.theplatform.kiwi/p/its-a-wrap-your-money-matters",
+        "date_utc": "2026-12-08T23:37:20Z",
+        "summary": "Make smart decisions for your financial future with Samuel Rees-Thomas and Dieter Timmerman from Harness Financial. Find out more at - www.harnessfinancial.co.nz"
       },
       {
-        "title": "Chris Trotter On Chris Luxon Misstepping Again",
-        "url": "https://www.theplatform.kiwi/p/chris-trotter-on-chris-luxon-misstepping",
-        "date_utc": "2026-12-07T22:24:26Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Sean Plunket On Latest MP Travel Benefit Sucking Money Out Of Taxpayers",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-on-latest-mp-travel",
-        "date_utc": "2026-12-07T22:04:59Z",
-        "summary": ""
-      },
-      {
-        "title": "Sean Plunket - 8 December 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-8-december-2026",
-        "date_utc": "2026-12-07T21:21:08Z",
+        "title": "Kate Turska Updates On Ongoing Conflict In Ukraine",
+        "url": "https://www.theplatform.kiwi/p/kate-turska-updates-on-ongoing-conflict",
+        "date_utc": "2026-12-08T23:00:12Z",
         "summary": "Read more"
       }
     ]
   },
   "counts": {
     "rcr_items": 20,
-    "rcr_youtube": 15,
-    "platform_youtube": 15,
+    "rcr_youtube": 0,
+    "platform_youtube": 0,
     "platform_opinions": 12
   },
   "sources": {
@@ -402,13 +220,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-08T04:09:33Z"
+      "newest_utc": "2026-12-09T00:57:20Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-07T23:11:38Z"
+      "newest_utc": "2026-12-09T00:57:20Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -417,22 +235,22 @@
       "newest_utc": "2026-12-05T22:03:01Z"
     },
     "rcr youtube": {
-      "ok": true,
-      "error": null,
-      "items": 15,
-      "newest_utc": "2026-12-08T18:02:30Z"
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "items": 0,
+      "newest_utc": null
     },
     "platform youtube": {
-      "ok": true,
-      "error": null,
-      "items": 15,
-      "newest_utc": "2026-12-08T04:52:09Z"
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "items": 0,
+      "newest_utc": null
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-08T04:47:12Z"
+      "newest_utc": "2026-12-09T04:35:37Z"
     }
   }
 }
