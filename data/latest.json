@@ -1,8 +1,14 @@
 {
-  "generated_utc": "2026-12-09T05:56:01Z",
+  "generated_utc": "2026-12-09T21:24:41Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "RIDING SHOTGUN: With Rachel Stewart: Local Anaesthesia",
+        "url": "https://realitycheck.radio/episodes/riding-shotgun-with-rachel-stewart-local-anaesthesia/",
+        "date_utc": "2026-12-09T20:24:48Z",
+        "summary": ""
+      },
       {
         "title": "MONEY TALKS: With Farzin Irani: Get Ready for the Economic Storm Ahead",
         "url": "https://realitycheck.radio/episodes/money-talks-with-farzin-irani-get-ready-for-the-economic-storm-ahead/",
@@ -88,12 +94,6 @@
         "summary": ""
       },
       {
-        "title": "TIM WILMS: Australia’s Seat Scramble: Could The Greens Become The Official Opposition?",
-        "url": "https://realitycheck.radio/episodes/tim-wilms-australias-seat-scramble-could-the-greens-become-the-official-opposition/",
-        "date_utc": "2026-12-08T04:06:17Z",
-        "summary": ""
-      },
-      {
         "title": "DAME ELIZABETH RATA: Professor of Education at Auckland University: Are We Losing the Skills That Count?",
         "url": "https://realitycheck.radio/episodes/dame-elizabeth-rata-professor-of-education-at-auckland-university-are-we-losing-the-skills-that-count/",
         "date_utc": "2026-12-07T23:11:38Z",
@@ -124,11 +124,199 @@
         "summary": "In this episode of Under the Hood, Graham Hood examines growing political instability, social division and the collapse of civil debate. He argues that rebuilding society starts with stronger communities, moral leadership and personal responsibility. Discover more from Hoody at Club Grubbery or find him on Facebook and X The post UNDER THE HOOD: With Graham ‘Hoody’ Hood: From Conflict to Conversation appeared first on Reality Check Radio ."
       }
     ],
-    "youtube": []
+    "youtube": [
+      {
+        "title": "MONEY TALKS: With Farzin Irani: Get Ready for the Economic Storm Ahead",
+        "url": "https://www.youtube.com/watch?v=3GgCmmCOMyY",
+        "date_utc": "2026-12-09T13:02:27Z",
+        "summary": "Maree Buscke is joined by Farzin Irani to examine New Zealand’s economic vulnerability, warning of a weakening dollar, rising interest rates, mounting household debt and potential stagflation. They discuss US banking instability, falling property valuations and the risks of an AI investment bubble, including exposure through KiwiSaver. Farzin predicts increasing economic hardship over the next six years, urging people to look beyond traditional investments and consider the bigger picture when protecting their wealth. DISCLAIMER: The views and information shared on this show are for educational and informational purposes only. They do not constitute personalised financial, investment, tax, or legal advice. Listeners should seek guidance from a licensed financial professional who can provide advice based on their individual situation. For more information visit Farzin’s website – Sovereignty.capital – with free resources to help people prepare for the future including a free wealth diagnostic tool Sign up for Farzin’s Weekly Newsletter or find him on Facebook and LinkTr.ee"
+      },
+      {
+        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Smart Glasses the Next Threat to Our Privacy?",
+        "url": "https://www.youtube.com/watch?v=EsY5Phitb5g",
+        "date_utc": "2026-12-09T13:01:57Z",
+        "summary": "Maree Buscke and Rachel Stewart discuss the growing dangers of affordable recording glasses, including covert filming and the potential for privacy violations. They explore how AI-generated misinformation and rapid technological advances are outpacing legislation, while raising concerns about declining critical thinking, the impact of smartphones on education and the erosion of trust in everyday relationships. For further information: Watch Riding Shotgun on RCR | The Glasses Are Not Rose-Coloured Winston Marshall | Humans Are Getting DUMBER And This Is Why – Neuroscientist Explains Maree Buscke with Professor Dame Elizabeth Rata | Are We Losing the Skills That Count? Discover more from Rachel on Substack and X"
+      },
+      {
+        "title": "🇦🇺 \"But we live in a climate where even if your opposition does have something good to say, you've",
+        "url": "https://www.youtube.com/shorts/aFIkBbbzplo",
+        "date_utc": "2026-12-09T07:00:57Z",
+        "summary": "🇦🇺 \"But we live in a climate where even if your opposition does have something good to say, you've got to bag it.\" - Graham “Hoody” Hood - Former Qantas Pilot, Club Grubbery Founder @Club-Grubbery and new RCR Australia-based host. 🇦🇺 Hoody questions why politicians seem more interested in scoring points than recognising good ideas, regardless of which side proposes them. Has party loyalty become more important than actually finding the best solutions for New Zealand? 🎥 Watch here: https://rcr.media/episodes/under-the-hood-with-graham-hoody-hood-from-conflict-to-conversation #RCRMedia #UnderTheHood"
+      },
+      {
+        "title": "They're all a part of an ecosystem of other people around the South Island who are as keen as...",
+        "url": "https://www.youtube.com/shorts/gCORtdOdXJs",
+        "date_utc": "2026-12-09T06:01:07Z",
+        "summary": "\"They're all a part of an ecosystem of other people around the South Island who are as keen as mustard to go there and work.\" - Shane Jones, NZ First Deputy Leader With around 350 potential jobs averaging $140,000 a year, the Santana gold mine could offer a major boost to Central Otago, but questions remain about where the workers will come from. Would a $140,000 mining salary tempt you to pack your bags and head to Central Otago? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
+      },
+      {
+        "title": "The industry is really hard up against it because they can't turn to the normal way chemical risk...",
+        "url": "https://www.youtube.com/watch?v=uajJ5rGDRT8",
+        "date_utc": "2026-12-09T04:45:41Z",
+        "summary": "\"The industry is really hard up against it because they can't turn to the normal way chemical risk assessment and risk mitigation is applied to such agents.\" - Professor Jack Heinemann, University of Canterbury, School of Biological Sciences Professor Jack Heinemann warns that experimental RNA pesticides could create difficult questions for organic certification, traceability and consumer confidence. Is New Zealand risking its premium agricultural reputation by considering technologies that may be difficult to detect in the finished product? 🎥 Watch here: https://rcr.media/episodes/jack-heinemann-university-of-canterbury-professor-school-of-biological-sciences-what-risk-do-experimental-rna-pesticides-pose #RCRMedia"
+      },
+      {
+        "title": "\"They may not get those voters back from NZ First and ACT.\" - David Farrar, Curia Market Research",
+        "url": "https://www.youtube.com/watch?v=lMrkg6iZ650",
+        "date_utc": "2026-12-08T19:02:50Z",
+        "summary": "\"They may not get those voters back from NZ First and ACT.\" - David Farrar, Curia Market Research Founder & Political Blogger Farrar warns that once voters become accustomed to supporting a different party, tactical voting can develop into a permanent political shift. Could ACT and NZ First eventually become stronger at National's expense, even while helping it govern? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
+      },
+      {
+        "title": "It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and...",
+        "url": "https://www.youtube.com/shorts/u8TeNrbmIos",
+        "date_utc": "2026-12-08T18:02:30Z",
+        "summary": "\"It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and undermined attempts to mine our minerals estate\" - Shane Jones, NZ First Deputy Leader Shane Jones celebrates the Santana gold mine's provisional fast-track approval as a major breakthrough against decades of obstacles to mineral development. Is this the beginning of New Zealand finally unlocking its mineral wealth, or will opposition to mining continue to hold the country back? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
+      },
+      {
+        "title": "DAME ELIZABETH RATA: Are We Losing the Skills That Count?",
+        "url": "https://www.youtube.com/watch?v=7jL8gS6f510",
+        "date_utc": "2026-12-08T13:01:52Z",
+        "summary": "Professor Dame Elizabeth Rata discusses her YouTube series exploring New Zealand’s educational history and the importance of restoring traditional skills such as knitting, sewing and handwriting. She argues that practical crafts, a knowledge-rich curriculum and memory-building exercises are essential to children’s development. For more information check out Dame Elizabeth Rata’s Education Series on YouTube Watch e pisode 10: Science 1877 – 1899 or visit Dame Elizabeth’s website"
+      },
+      {
+        "title": "SHANE JONES: NZ First Deputy Leader: Santana Mine Approval a ‘Breakthrough’ for Economic Development",
+        "url": "https://www.youtube.com/watch?v=UrUBHMg37ik",
+        "date_utc": "2026-12-08T13:00:51Z",
+        "summary": "Shane Jones celebrates provisional Fast Track approval for the Santana gold mine in Central Otago, arguing it will boost jobs, investment and regional development. He addresses concerns over housing, infrastructure, environmental opposition and iwi involvement, while defending mining reform. Discover more from Shane Jones or find him on Facebook and X"
+      },
+      {
+        "title": "Councils all over New Zealand are getting weaponised by these code of conducts if they need...",
+        "url": "https://www.youtube.com/shorts/C2fLNpaKP-s",
+        "date_utc": "2026-12-08T07:01:07Z",
+        "summary": "\"Councils all over New Zealand are getting weaponised by these code of conducts if they need somebody to sit down and be quiet.\" - Davina Smolders, Far North District Councillor Davina Smolders says she's faced more than 30 code of conduct complaints, with seven remaining, and believes the system is being used to silence dissenting councillors. Are council codes of conduct protecting standards, or becoming weapons against elected representatives who refuse to stay quiet? 🎥 Watch here: https://rcr.media/episodes/davina-smolders-far-north-district-councillor-council-code-of-conduct-weaponisation #RCRMedia"
+      },
+      {
+        "title": "There was a carrot of $3.8 million dangled before the New Plymouth District Council. And for some...",
+        "url": "https://www.youtube.com/shorts/qgNCbTaJ57Q",
+        "date_utc": "2026-12-08T06:30:56Z",
+        "summary": "\"There was a carrot of $3.8 million dangled before the New Plymouth District Council. And for some councillors, it proved too hard to resist.\" - Kerry Vosseler, New Plymouth District Councillor New Plymouth Councillor Kerry Vosseler questions the decision behind New Plymouth's controversial Devon Street cycleway separators, nicknamed the \"Tim Tams\". Did councillors get so distracted by $3.8 million in funding that they overlooked what the design would actually do to residents? 🎥 Watch here: https://rcr.media/episodes/kerry-vosseler-new-plymouth-district-councillor-the-3-8-million-cycleway-blunder #RCRMedia"
+      },
+      {
+        "title": "Even Santa Claus needs to be confident that the revenue, the capital, the hard work and the...",
+        "url": "https://www.youtube.com/shorts/2gZHdLEzcF0",
+        "date_utc": "2026-12-08T06:00:26Z",
+        "summary": "\"Even Santa Claus needs to be confident that the revenue, the capital, the hard work and the productivity underlying the production of presents needs to continue, or the presents will dry out.\" - Shane Jones, NZ First Deputy Leader With coalition negotiations still hanging in the air, Shane Jones reminds everyone that Santa can't deliver endless promises without an economy to pay for them! Will Luxon manage to wrap up a coalition agreement before Christmas, or is Santa bringing New Zealand another election? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
+      },
+      {
+        "title": "Had he not fought so hard for the electorate, he might be a list MP now, but he would be in...",
+        "url": "https://www.youtube.com/shorts/Wfqll3NCzDI",
+        "date_utc": "2026-12-08T05:30:28Z",
+        "summary": "\"Had he not fought so hard for the electorate, he might be a list MP now, but he would be in government.\" - Rodney Hide, Former ACT Party Leader Rodney Hide highlights the extraordinary irony that David Seymour's victory in Epsom may have cost the centre-right a crucial seat. Could one electorate result have made the difference between a centre-right government and the current coalition deadlock? 🎥 Watch here: https://rcr.media/episodes/rcr-webinar-politics-the-state-of-our-nation-your-questions-our-answers #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "Yeah, no, we don't agree with that. So, you go ahead and form yourself a government. Good luck to...",
+        "url": "https://www.youtube.com/shorts/5ZjKlAmxLPE",
+        "date_utc": "2026-12-08T05:00:41Z",
+        "summary": "\"Yeah, no, we don't agree with that. So, you go ahead and form yourself a government. Good luck to you. I wish you all the best.\" - Glenn Inwood, imagining NZ First's response. Glenn Inwood warns that any agreement Luxon reaches with TOP could be rejected by Winston Peters if NZ First's priorities haven't been addressed first. What's the point of negotiating a deal with Opportunity if Winston can turn around and reject the whole thing? 🎥 Watch here: https://rcr.media/episodes/a-political-agenda-with-glenn-inwood-rachel-stewart-coalition-deadlock-is-another-election-inevitable #RCRMedia #APoliticalAgenda"
+      },
+      {
+        "title": "When you're trying to raise concerns, you've also got that organisation who's looking after your...",
+        "url": "https://www.youtube.com/shorts/bUX0bUgqUlM",
+        "date_utc": "2026-12-08T04:45:44Z",
+        "summary": "\"When you're trying to raise concerns, you've also got that organisation who's looking after your loved one.\" - Chanté Betham, Founder of ‘Cos I Matter NZ’ Chanté highlights the difficult power imbalance families may face when challenging the organisation responsible for a parent's care. How can families speak freely about suspected poor care when they fear damaging their relationship with the very people their loved one depends on? 🎥 Watch here: https://rcr.media/episodes/chante-betham-founder-of-cos-i-matter-nz-navigating-aged-care-systems #RCRMedia"
+      }
+    ]
   },
   "the_platform_nz": {
-    "youtube": [],
+    "youtube": [
+      {
+        "title": "Health NZ Underspends $430m On Primary Care As Hospitals Run $853m Deficit",
+        "url": "https://www.youtube.com/watch?v=ddqXzs1xS04",
+        "date_utc": "2026-12-09T04:55:21Z",
+        "summary": "Dr Angus Chambers, Chair of GenPro - Health NZ's latest accounts show a $430 million underspend on primary care, while hospital services ran an $853 million deficit."
+      },
+      {
+        "title": "Nine Of Out Ten Kiwis Still Donating To Charity Despite Cost Of Living Pressures",
+        "url": "https://www.youtube.com/watch?v=dVhadUafaGQ",
+        "date_utc": "2026-12-09T04:18:12Z",
+        "summary": "Eleanor Cater, Community Foundations of Aotearoa New Zealand Chief Executive - Nine of out ten Kiwis still donating to charity despite cost of living pressures."
+      },
+      {
+        "title": "Group & Petition Call For Stronger Restrictions On Vape Flavours Targeting NZ Young People",
+        "url": "https://www.youtube.com/watch?v=Yl9pNf-dFCE",
+        "date_utc": "2026-12-09T03:50:16Z",
+        "summary": "Charyl Robinson, Co-Founder and Spokesperson of Vape-Free Kids NZ - The group and petition calling for stronger restrictions on vape flavours targeting young people in NZ."
+      },
+      {
+        "title": "ACT's Climate Spokesman, On Missing The 2030/2050 Emissions Targets.",
+        "url": "https://www.youtube.com/watch?v=2tCXOM0dQ_4",
+        "date_utc": "2026-12-09T01:33:53Z",
+        "summary": "Simon Court MP, ACT's climate spokesman, on missing the 2030/2050 emissions targets."
+      },
+      {
+        "title": "Ngati Kahugnunu Chair Bayden Barber On Maori Sovereignty And Blocking Waimarama Beach",
+        "url": "https://www.youtube.com/watch?v=pwJh8JyUhJo",
+        "date_utc": "2026-12-09T01:01:31Z",
+        "summary": "Ngati Kahugnunu chair Bayden Barber on Maori sovereignty and blocking Waimarama Beach"
+      },
+      {
+        "title": "Are We Making Bad Laws? Regulatory Standards Chair On The Treaty Principles Bill And Rates Capping.",
+        "url": "https://www.youtube.com/watch?v=rFDBPZRmWpw",
+        "date_utc": "2026-12-09T00:53:30Z",
+        "summary": "Are we making bad laws? Regulatory Standards chair Paul Ridley-Smith on the Treaty Principles Bill and rates capping."
+      },
+      {
+        "title": "Maori Leaders Are 'Kaitiaki' Of The Environment\" - Yeah, Right.",
+        "url": "https://www.youtube.com/watch?v=cHsX9Sgm8rE",
+        "date_utc": "2026-12-09T00:35:49Z",
+        "summary": "Maori leaders are 'kaitiaki' of the environment\" - yeah right."
+      },
+      {
+        "title": "It’s a Wrap! – Your Money Matters",
+        "url": "https://www.youtube.com/watch?v=P5vY-AkPVvs",
+        "date_utc": "2026-12-09T00:02:38Z",
+        "summary": "Your Money Matters with Harness Financial Episode 62 - It’s a Wrap! Make smart decisions for your financial future with Samuel Rees-Thomas and Dieter Timmerman from Harness Financial. Find out more at - www.harnessfinancial.co.nz"
+      },
+      {
+        "title": "Kate Turska Updates On Ongoing Conflict In Ukraine",
+        "url": "https://www.youtube.com/watch?v=DuwNEbWtEVQ",
+        "date_utc": "2026-12-08T23:05:01Z",
+        "summary": ""
+      },
+      {
+        "title": "Penny-Marie On Concerning Case Regarding Parental Rights Around School Sex Education",
+        "url": "https://www.youtube.com/watch?v=9Yk8U7C7KVs",
+        "date_utc": "2026-12-08T22:53:35Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket Is Disappointed In Michael Laws",
+        "url": "https://www.youtube.com/watch?v=tqoz9TWeNRc",
+        "date_utc": "2026-12-08T22:46:51Z",
+        "summary": ""
+      },
+      {
+        "title": "Elliot Ikilei Is Back! Hobson's Pledge Spokesman Explains Why",
+        "url": "https://www.youtube.com/watch?v=r83UW2xP9uY",
+        "date_utc": "2026-12-08T04:52:09Z",
+        "summary": "Elliot Ikilei is back! Hobson's Pledge spokesman explains why"
+      },
+      {
+        "title": "New Christchurch Stadium Has Already Won An International Award, So How's The Venue Is Going So Far?",
+        "url": "https://www.youtube.com/watch?v=cIu9KATG0Z4",
+        "date_utc": "2026-12-08T04:36:26Z",
+        "summary": "Caroline Harvie-Teare, Venues Otautahi Chief Executive - The new stadium in Christchurch has already won an International award, so how's the venue is going so far?"
+      },
+      {
+        "title": "There's A New $250 Penalty For Rockpool Rule-Breakers",
+        "url": "https://www.youtube.com/watch?v=QTzejmlLvkk",
+        "date_utc": "2026-12-08T04:23:07Z",
+        "summary": "Luella Bartlett from Protect Piha Rockpools - There's a new $250 penalty for rockpool rule-breakers."
+      },
+      {
+        "title": "Australia’s Online Safety Law Fuels Gender Debate & Hospital Train Surgeons In Gender-Affirming Care",
+        "url": "https://www.youtube.com/watch?v=6Jeby--P_PI",
+        "date_utc": "2026-12-08T04:20:09Z",
+        "summary": "Bob McCoskrie, Director of Family First NZ on Australia's online safety law sparking a debate about traditional gender roles, and the hospital that's teaching emerging surgeons' gender-affirming procedures."
+      }
+    ],
     "opinions": [
+      {
+        "title": "Sean Plunket - 10 December 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-10-december-2026",
+        "date_utc": "2026-12-09T21:11:32Z",
+        "summary": "Read more"
+      },
       {
         "title": "Health NZ Underspends $430m On Primary Care As Hospitals Run $853m Deficit",
         "url": "https://www.theplatform.kiwi/p/health-nz-underspends-430m-on-primary",
@@ -194,19 +382,13 @@
         "url": "https://www.theplatform.kiwi/p/its-a-wrap-your-money-matters",
         "date_utc": "2026-12-08T23:37:20Z",
         "summary": "Make smart decisions for your financial future with Samuel Rees-Thomas and Dieter Timmerman from Harness Financial. Find out more at - www.harnessfinancial.co.nz"
-      },
-      {
-        "title": "Kate Turska Updates On Ongoing Conflict In Ukraine",
-        "url": "https://www.theplatform.kiwi/p/kate-turska-updates-on-ongoing-conflict",
-        "date_utc": "2026-12-08T23:00:12Z",
-        "summary": "Read more"
       }
     ]
   },
   "counts": {
     "rcr_items": 20,
-    "rcr_youtube": 0,
-    "platform_youtube": 0,
+    "rcr_youtube": 15,
+    "platform_youtube": 15,
     "platform_opinions": 12
   },
   "sources": {
@@ -220,7 +402,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-09T00:57:20Z"
+      "newest_utc": "2026-12-09T20:24:48Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
@@ -235,22 +417,22 @@
       "newest_utc": "2026-12-05T22:03:01Z"
     },
     "rcr youtube": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "items": 0,
-      "newest_utc": null
+      "ok": true,
+      "error": null,
+      "items": 15,
+      "newest_utc": "2026-12-09T13:02:27Z"
     },
     "platform youtube": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "items": 0,
-      "newest_utc": null
+      "ok": true,
+      "error": null,
+      "items": 15,
+      "newest_utc": "2026-12-09T04:55:21Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-09T04:35:37Z"
+      "newest_utc": "2026-12-09T21:11:32Z"
     }
   }
 }
