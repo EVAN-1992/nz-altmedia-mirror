@@ -1,8 +1,86 @@
 {
-  "generated_utc": "2026-12-10T14:37:30Z",
+  "generated_utc": "2026-12-11T07:41:29Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
+        "url": "https://realitycheck.radio/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis/",
+        "date_utc": "2026-12-11T00:51:53Z",
+        "summary": ""
+      },
+      {
+        "title": "OIA Response – Bleakley Vadescana field research",
+        "url": "https://realitycheck.radio/oia-response-bleakley-vadescana-field-research/",
+        "date_utc": "2026-12-10T23:20:05Z",
+        "summary": "11 December 2026 Our reference: OIA 131 Tēnā koe, Official […]"
+      },
+      {
+        "title": "SHANE JONES: Ngai Tahu’s Veto Power: Is ‘Brownmail’ Stifling NZ Development?",
+        "url": "https://realitycheck.radio/episodes/shane-jones-ngai-tahus-veto-power-is-brownmail-stifling-nz-development/",
+        "date_utc": "2026-12-10T23:09:26Z",
+        "summary": ""
+      },
+      {
+        "title": "UNDER THE HOOD: Rebuilding NZ: Why Compassionate Debate Beats Immature Politics",
+        "url": "https://realitycheck.radio/episodes/under-the-hood-rebuilding-nz-why-compassionate-debate-beats-immature-politics/",
+        "date_utc": "2026-12-10T23:09:09Z",
+        "summary": ""
+      },
+      {
+        "title": "SHANE JONES: NZ Mining Unleashed: How Legal Tactics Hobbled a Nation’s Mineral Wealth",
+        "url": "https://realitycheck.radio/episodes/shane-jones-nz-mining-unleashed-how-legal-tactics-hobbled-a-nations-mineral-wealth/",
+        "date_utc": "2026-12-10T23:08:41Z",
+        "summary": ""
+      },
+      {
+        "title": "SAXON DAVIDSON: NZ Migration Myth Busted: One Job Filled For Every 10 Migrants?",
+        "url": "https://realitycheck.radio/episodes/saxon-davidson-nz-migration-myth-busted-one-job-filled-for-every-10-migrants/",
+        "date_utc": "2026-12-10T23:08:24Z",
+        "summary": ""
+      },
+      {
+        "title": "SHANE JONES: Santa’s Reality Check: Even Gift-Giving Demands Fiscal Responsibility",
+        "url": "https://realitycheck.radio/episodes/shane-jones-santas-reality-check-even-gift-giving-demands-fiscal-responsibility/",
+        "date_utc": "2026-12-10T23:08:10Z",
+        "summary": ""
+      },
+      {
+        "title": "RCR WEBINAR – THE STATE OF OUR NATION pt 2: Did the Left Build a System That Backfired?",
+        "url": "https://realitycheck.radio/episodes/rcr-webinar-the-state-of-our-nation-pt-2-did-the-left-build-a-system-that-backfired/",
+        "date_utc": "2026-12-10T23:07:37Z",
+        "summary": ""
+      },
+      {
+        "title": "SHANE JONES: 350 Jobs, $140K Salaries: Can This Region Handle the Boom?",
+        "url": "https://realitycheck.radio/episodes/shane-jones-350-jobs-140k-salaries-can-this-region-handle-the-boom/",
+        "date_utc": "2026-12-10T23:06:23Z",
+        "summary": ""
+      },
+      {
+        "title": "SIMON’S TOP PICKS OF 2026: The Interviews That Made a Difference",
+        "url": "https://realitycheck.radio/episodes/simons-top-picks-of-2026-the-interviews-that-made-a-difference/",
+        "date_utc": "2026-12-10T23:03:45Z",
+        "summary": ""
+      },
+      {
+        "title": "COUNCIL WATCH SPECIAL: Is Your Council Hiding How it Spends Your Money?",
+        "url": "https://realitycheck.radio/episodes/council-watch-special-is-your-council-hiding-how-it-spends-your-money/",
+        "date_utc": "2026-12-10T22:55:34Z",
+        "summary": ""
+      },
+      {
+        "title": "MAREE’S TOP PICKS OF 2026: The Interviews Worth Catching Up On",
+        "url": "https://realitycheck.radio/episodes/marees-top-picks-of-2026-the-interviews-worth-catching-up-on/",
+        "date_utc": "2026-12-10T22:51:24Z",
+        "summary": ""
+      },
+      {
+        "title": "Parliament Is Away, and Nobody Noticed",
+        "url": "https://realitycheck.radio/parliament-is-away-and-nobody-noticed/",
+        "date_utc": "2026-12-10T21:36:51Z",
+        "summary": "by Simon O’Connor It’s currently a bit of a joke […]"
+      },
       {
         "title": "Riding Shotgun – ep 73: Local Anaesthesia",
         "url": "https://realitycheck.radio/riding-shotgun-ep-73-local-anaesthesia/",
@@ -16,7 +94,7 @@
         "summary": "by Nathan Smith How much would you be willing to […]"
       },
       {
-        "title": "RCR WEBINAR – POLITICS: The State of Our Nation – Same Topic, More Answers – part 2",
+        "title": "RCR WEBINAR – POLITICS: The State of Our Nation – part 2 Same Topic, More Answers",
         "url": "https://realitycheck.radio/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2/",
         "date_utc": "2026-12-09T23:56:07Z",
         "summary": ""
@@ -44,87 +122,27 @@
         "url": "https://realitycheck.radio/hatchet-men-have-a-short-life-expectancy/",
         "date_utc": "2026-12-09T04:42:52Z",
         "summary": "by Richard Prebble Companies in financial strife often bring in […]"
-      },
-      {
-        "title": "MONEY TALKS: With Farzin Irani: Get Ready for the Economic Storm Ahead",
-        "url": "https://realitycheck.radio/episodes/money-talks-with-farzin-irani-get-ready-for-the-economic-storm-ahead/",
-        "date_utc": "2026-12-09T00:57:20Z",
-        "summary": ""
-      },
-      {
-        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Smart Glasses the Next Threat to Our Privacy?",
-        "url": "https://realitycheck.radio/episodes/both-barrels-with-maree-buscke-rachel-stewart-are-smart-glasses-the-next-threat-to-our-privacy/",
-        "date_utc": "2026-12-08T23:33:20Z",
-        "summary": ""
-      },
-      {
-        "title": "The Great Feminisation",
-        "url": "https://realitycheck.radio/the-great-feminisation/",
-        "date_utc": "2026-12-08T04:50:08Z",
-        "summary": "by Rodney Hide Helen Andrews has developed a challenging thesis. […]"
-      },
-      {
-        "title": "We need another election",
-        "url": "https://realitycheck.radio/we-need-another-election/",
-        "date_utc": "2026-12-08T04:29:31Z",
-        "summary": "by Peter Williams As discussions and negotiations between political parties […]"
-      },
-      {
-        "title": "RCR WEBINAR – THE STATE OF OUR NATION: NZ Vote Split: Can the Greens Ever Truly Challenge National?",
-        "url": "https://realitycheck.radio/episodes/rcr-webinar-the-state-of-the-nation-nz-vote-split-can-the-greens-ever-truly-challenge-national/",
-        "date_utc": "2026-12-08T04:09:33Z",
-        "summary": ""
-      },
-      {
-        "title": "GUY HATCHARD: Vaccine Injury Denied: Casey Hodgkinson’s Fight for Recognition",
-        "url": "https://realitycheck.radio/episodes/guy-hatchard-vaccine-injury-denied-casey-hodgkinsons-fight-for-recognition/",
-        "date_utc": "2026-12-08T04:09:04Z",
-        "summary": ""
-      },
-      {
-        "title": "BRYNN NEILSON: AI Sentiment Analysis: Reading Between the Lines Has Never Been Easier",
-        "url": "https://realitycheck.radio/episodes/brynn-neilson-ai-sentiment-analysis-reading-between-the-lines-has-never-been-easier/",
-        "date_utc": "2026-12-08T04:08:52Z",
-        "summary": ""
-      },
-      {
-        "title": "JACK HEINEMANN: NZ Deregulation Disaster: Biological Pesticides and the Pipeline Control Problem",
-        "url": "https://realitycheck.radio/episodes/jack-heinemann-nz-deregulation-disaster-biological-pesticides-and-the-pipeline-control-problem/",
-        "date_utc": "2026-12-08T04:08:37Z",
-        "summary": ""
-      },
-      {
-        "title": "DAVID FARRAR: NZ’s Political Paradox: Tactical Voting Saving and Threatening National",
-        "url": "https://realitycheck.radio/episodes/david-farrar-nzs-political-paradox-tactical-voting-saving-and-threatening-national/",
-        "date_utc": "2026-12-08T04:08:19Z",
-        "summary": ""
-      },
-      {
-        "title": "A POLITICAL AGENDA: NZ Coalition Talks: Is New Zealand First Holding All The Cards?",
-        "url": "https://realitycheck.radio/episodes/a-political-agenda-nz-coalition-talks-is-new-zealand-first-holding-all-the-cards/",
-        "date_utc": "2026-12-08T04:07:59Z",
-        "summary": ""
-      },
-      {
-        "title": "CHANTE BETHAM: Enduring Power of Attorney: Who Controls Your Future If You Can’t?",
-        "url": "https://realitycheck.radio/episodes/chante-betham-enduring-power-of-attorney-who-controls-your-future-if-you-cant/",
-        "date_utc": "2026-12-08T04:07:34Z",
-        "summary": ""
-      },
-      {
-        "title": "DAVINA SMOLDERS: NZ Code of Conduct Crisis: Councils Weaponised While Politicians Suffer in Silence",
-        "url": "https://realitycheck.radio/episodes/davina-smolders-nz-code-of-conduct-crisis-councils-weaponised-while-politicians-suffer-in-silence/",
-        "date_utc": "2026-12-08T04:07:24Z",
-        "summary": ""
-      },
-      {
-        "title": "CAMERON LUXTON: Nature-Based Credits: Can Voluntary Markets Really Save the Planet?",
-        "url": "https://realitycheck.radio/episodes/cameron-luxton-nature-based-credits-can-voluntary-markets-really-save-the-planet/",
-        "date_utc": "2026-12-08T04:07:15Z",
-        "summary": ""
       }
     ],
     "youtube": [
+      {
+        "title": "Well, they've said that they're letting staff negotiate this. I've never heard of such a thing in...",
+        "url": "https://www.youtube.com/shorts/ONDzJpUdUHE",
+        "date_utc": "2026-12-11T07:00:44Z",
+        "summary": "\"Well, they've said that they're letting staff negotiate this. I've never heard of such a thing in my life.\" - Rodney Hide, Former ACT Party Leader Rodney Hide questions why political staff appear to be handling negotiations when the stakes are nothing less than forming New Zealand's next government. Should Luxon insist all four leaders stay in Wellington until they either reach a deal or admit they can't work together? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "\"Well, the money stops, and Wellington wouldn't survive.\" - Rodney Hide, Former ACT Party Leader",
+        "url": "https://www.youtube.com/shorts/iKrLFy7CaOQ",
+        "date_utc": "2026-12-11T06:01:04Z",
+        "summary": "\"Well, the money stops, and Wellington wouldn't survive.\" - Rodney Hide, Former ACT Party Leader Rodney Hide explains why Parliament's ability to authorise government spending could become a critical test in New Zealand's coalition deadlock. Could the Budget become the final hurdle that forces politicians to agree on a government, or sends New Zealand back to the polls? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "I do think something's gone awry with the RMA process, where there's just an acceptance that...",
+        "url": "https://www.youtube.com/shorts/5Qu6vrZFvXo",
+        "date_utc": "2026-12-11T05:30:48Z",
+        "summary": "\"I do think something's gone awry with the RMA process, where there's just an acceptance that you're better off giving these hapu applicants or hapu sort of pillion passengers a bit of dough to make them go away.\" - Shane Jones, NZ First Deputy Leader Shane Jones is taking aim at what he sees as a troubling expectation that developers should pay objectors simply to get projects moving. He warns that accepting these payments as a normal part of development risks encouraging more demands and creating an increasingly expensive precedent. Should developers stop paying to make objections disappear and instead require every demand to stand on its legal and factual merits? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
+      },
       {
         "title": "RCR WEBINAR – POLITICS: The State of Our Nation – Same Topic, More Answers – part 2",
         "url": "https://www.youtube.com/watch?v=3mGs3_IQv0c",
@@ -196,191 +214,82 @@
         "url": "https://www.youtube.com/shorts/gCORtdOdXJs",
         "date_utc": "2026-12-09T06:01:07Z",
         "summary": "\"They're all a part of an ecosystem of other people around the South Island who are as keen as mustard to go there and work.\" - Shane Jones, NZ First Deputy Leader With around 350 potential jobs averaging $140,000 a year, the Santana gold mine could offer a major boost to Central Otago, but questions remain about where the workers will come from. Would a $140,000 mining salary tempt you to pack your bags and head to Central Otago? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
-      },
-      {
-        "title": "The industry is really hard up against it because they can't turn to the normal way chemical risk...",
-        "url": "https://www.youtube.com/watch?v=uajJ5rGDRT8",
-        "date_utc": "2026-12-09T04:45:41Z",
-        "summary": "\"The industry is really hard up against it because they can't turn to the normal way chemical risk assessment and risk mitigation is applied to such agents.\" - Professor Jack Heinemann, University of Canterbury, School of Biological Sciences Professor Jack Heinemann warns that experimental RNA pesticides could create difficult questions for organic certification, traceability and consumer confidence. Is New Zealand risking its premium agricultural reputation by considering technologies that may be difficult to detect in the finished product? 🎥 Watch here: https://rcr.media/episodes/jack-heinemann-university-of-canterbury-professor-school-of-biological-sciences-what-risk-do-experimental-rna-pesticides-pose #RCRMedia"
-      },
-      {
-        "title": "\"They may not get those voters back from NZ First and ACT.\" - David Farrar, Curia Market Research",
-        "url": "https://www.youtube.com/watch?v=lMrkg6iZ650",
-        "date_utc": "2026-12-08T19:02:50Z",
-        "summary": "\"They may not get those voters back from NZ First and ACT.\" - David Farrar, Curia Market Research Founder & Political Blogger Farrar warns that once voters become accustomed to supporting a different party, tactical voting can develop into a permanent political shift. Could ACT and NZ First eventually become stronger at National's expense, even while helping it govern? 🎥 Watch here: https://rcr.media/episodes/david-farrar-curia-market-research-founder-political-blogger-could-our-election-deadlock-change-the-way-we-vote-forever #RCRMedia"
-      },
-      {
-        "title": "It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and...",
-        "url": "https://www.youtube.com/shorts/u8TeNrbmIos",
-        "date_utc": "2026-12-08T18:02:30Z",
-        "summary": "\"It is going to be disruptive. It's going to disrupt the ideological animus that has sidelined and undermined attempts to mine our minerals estate\" - Shane Jones, NZ First Deputy Leader Shane Jones celebrates the Santana gold mine's provisional fast-track approval as a major breakthrough against decades of obstacles to mineral development. Is this the beginning of New Zealand finally unlocking its mineral wealth, or will opposition to mining continue to hold the country back? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
       }
     ]
   },
   "the_platform_nz": {
-    "youtube": [
-      {
-        "title": "Our Kids Need To Get Clued Up On Civics. Dr Michael Johnstone Makes The Case.",
-        "url": "https://www.youtube.com/watch?v=pgjM9yfZXsE",
-        "date_utc": "2026-12-10T08:02:12Z",
-        "summary": "Our kids need to get clued up on civics. Dr Michael Johnstone makes the case."
-      },
-      {
-        "title": "Sneaky Councils, Parliamentary Perks & A New Election",
-        "url": "https://www.youtube.com/watch?v=E8OJA-qBp5c",
-        "date_utc": "2026-12-10T07:09:23Z",
-        "summary": "Taxpayers' Union head Jordan Williams on sneaky councils, parliamentary perks & a new election"
-      },
-      {
-        "title": "Top Male Rugby Players Live Longer But Have A Higher Dementia Risk",
-        "url": "https://www.youtube.com/watch?v=4eX_UdvydfY",
-        "date_utc": "2026-12-10T04:37:01Z",
-        "summary": "Stephanie D’Souza, Social scientist from COMPASS research centre - Top male rugby players live longer but have a higher dementia risk."
-      },
-      {
-        "title": "The Future Of Hospitality: How New Zealand Will Eat, Work & Gather By 2050",
-        "url": "https://www.youtube.com/watch?v=Jn_n7WnqIRw",
-        "date_utc": "2026-12-10T04:26:12Z",
-        "summary": "Nicola Waldren, General Manager of the Restaurant Association on the future of hospitality: how New Zealand will eat, work and gather by 2050."
-      },
-      {
-        "title": "Air NZ Shortens Safety Videos As Fares Rise And Aviation Nears Pre-Covid Levels",
-        "url": "https://www.youtube.com/watch?v=q7ri6OaO_A8",
-        "date_utc": "2026-12-10T04:24:10Z",
-        "summary": "Irene King, Aviation commentator - Air NZ FINALLY realises we hate their safety videos but they're also hiking prices, and our aviation market is nearing a return to pre-Covid levels."
-      },
-      {
-        "title": "Has Australia's Teen Social Media Ban Worked?",
-        "url": "https://www.youtube.com/watch?v=K9ktQN3qdRE",
-        "date_utc": "2026-12-10T01:56:59Z",
-        "summary": "Has Australia's teen social media ban worked? Deakin University's Dr Hannah Jarman with the latest research."
-      },
-      {
-        "title": "You Think Kaitaia Mill Bail-Out For $10M Is Iffy - Try Whakatohea Mussels!",
-        "url": "https://www.youtube.com/watch?v=aH7Ci_Un1Tg",
-        "date_utc": "2026-12-10T01:19:23Z",
-        "summary": "You think Kaitaia mill bail-out for $10m is iffy - try Whakatohea Mussels!"
-      },
-      {
-        "title": "Jamie Skiffington Wants To Break The World Sheep Shearing Record",
-        "url": "https://www.youtube.com/watch?v=9zUudkU0Edk",
-        "date_utc": "2026-12-09T23:39:26Z",
-        "summary": ""
-      },
-      {
-        "title": "Jillaine Heather Wraps Up The Year In Free Speech",
-        "url": "https://www.youtube.com/watch?v=E8AuArg2gTU",
-        "date_utc": "2026-12-09T23:25:12Z",
-        "summary": ""
-      },
-      {
-        "title": "Alex Galvin On Creating ‘The Dog Show’ Into A Feature Film",
-        "url": "https://www.youtube.com/watch?v=kR3_OB2-QRY",
-        "date_utc": "2026-12-09T22:35:10Z",
-        "summary": ""
-      },
-      {
-        "title": "Maybe The Woolworths Breakdown Isn’t As Serious As We Think?",
-        "url": "https://www.youtube.com/watch?v=5LochXD71ds",
-        "date_utc": "2026-12-09T22:12:29Z",
-        "summary": ""
-      },
-      {
-        "title": "Health NZ Underspends $430m On Primary Care As Hospitals Run $853m Deficit",
-        "url": "https://www.youtube.com/watch?v=ddqXzs1xS04",
-        "date_utc": "2026-12-09T04:55:21Z",
-        "summary": "Dr Angus Chambers, Chair of GenPro - Health NZ's latest accounts show a $430 million underspend on primary care, while hospital services ran an $853 million deficit."
-      },
-      {
-        "title": "Nine Of Out Ten Kiwis Still Donating To Charity Despite Cost Of Living Pressures",
-        "url": "https://www.youtube.com/watch?v=dVhadUafaGQ",
-        "date_utc": "2026-12-09T04:18:12Z",
-        "summary": "Eleanor Cater, Community Foundations of Aotearoa New Zealand Chief Executive - Nine of out ten Kiwis still donating to charity despite cost of living pressures."
-      },
-      {
-        "title": "Group & Petition Call For Stronger Restrictions On Vape Flavours Targeting NZ Young People",
-        "url": "https://www.youtube.com/watch?v=Yl9pNf-dFCE",
-        "date_utc": "2026-12-09T03:50:16Z",
-        "summary": "Charyl Robinson, Co-Founder and Spokesperson of Vape-Free Kids NZ - The group and petition calling for stronger restrictions on vape flavours targeting young people in NZ."
-      },
-      {
-        "title": "ACT's Climate Spokesman, On Missing The 2030/2050 Emissions Targets.",
-        "url": "https://www.youtube.com/watch?v=2tCXOM0dQ_4",
-        "date_utc": "2026-12-09T01:33:53Z",
-        "summary": "Simon Court MP, ACT's climate spokesman, on missing the 2030/2050 emissions targets."
-      }
-    ],
+    "youtube": [],
     "opinions": [
+      {
+        "title": "Leah Panapa - 11 December 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-11-december-2026",
+        "date_utc": "2026-12-11T07:02:29Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Has the Emirates deal saved NZ rugby? Former NZRU chief David Moffett opines.",
+        "url": "https://www.theplatform.kiwi/p/has-the-emirates-deal-saved-nz-rugby",
+        "date_utc": "2026-12-11T06:34:12Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "The Year In Real Estate - Cotality's Head Researcher Nick Goodall",
+        "url": "https://www.theplatform.kiwi/p/the-year-in-real-estate-cotalitys",
+        "date_utc": "2026-12-11T04:35:28Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "How AI Could Help Smaller Businesses Become More Productive & NZ Becomes A World Leader In This Space",
+        "url": "https://www.theplatform.kiwi/p/how-ai-could-help-smaller-businesses",
+        "date_utc": "2026-12-11T02:14:19Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "The Remuneration Authority Strikes Again - This Time It's Judges' Pay",
+        "url": "https://www.theplatform.kiwi/p/the-remuneration-authority-strikes",
+        "date_utc": "2026-12-11T01:25:44Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "What's Wrong With Wellington (& The Press Gallery)?",
+        "url": "https://www.theplatform.kiwi/p/whats-wrong-with-wellington-and-the",
+        "date_utc": "2026-12-11T01:22:22Z",
+        "summary": ""
+      },
+      {
+        "title": "Free Speech Fridays #186 – Paul Henry & Maurice Williamson",
+        "url": "https://www.theplatform.kiwi/p/free-speech-fridays-186-paul-henry",
+        "date_utc": "2026-12-10T23:51:44Z",
+        "summary": "Free Speech Fridays with Paul Henry & Maurice Williamson is brought to you by the Free Speech Union. Read more"
+      },
+      {
+        "title": "Tech Expert Paul Spain On Cyber Attacks Shutting Down NZ & Australian Businesses",
+        "url": "https://www.theplatform.kiwi/p/tech-expert-paul-spain-on-cyber-attacks",
+        "date_utc": "2026-12-10T23:09:22Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Dave The Bricky Goes Cooker On Sean",
+        "url": "https://www.theplatform.kiwi/p/dave-the-bricky-goes-cooker-on-sean",
+        "date_utc": "2026-12-10T22:47:38Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket Exposes The Latest Pearl Clutching By The Beltway Elite",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-exposes-the-latest-pearl",
+        "date_utc": "2026-12-10T22:15:46Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket - 11 December 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-11-december-2026",
+        "date_utc": "2026-12-10T21:18:14Z",
+        "summary": "Read more"
+      },
       {
         "title": "Our Kids Need To Get Clued Up On Civics. Dr Michael Johnstone Makes The Case.",
         "url": "https://www.theplatform.kiwi/p/our-kids-need-to-get-clued-up-on",
         "date_utc": "2026-12-10T07:57:44Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Top Male Rugby Players Live Longer But Have A Higher Dementia Risk",
-        "url": "https://www.theplatform.kiwi/p/top-male-rugby-players-live-longer",
-        "date_utc": "2026-12-10T04:23:30Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "The Future Of Hospitality: How New Zealand Will Eat, Work & Gather By 2050",
-        "url": "https://www.theplatform.kiwi/p/the-future-of-hospitality-how-new",
-        "date_utc": "2026-12-10T04:13:31Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Air NZ Shortens Safety Videos As Fares Rise And Aviation Nears Pre-Covid Levels",
-        "url": "https://www.theplatform.kiwi/p/air-nz-shortens-safety-videos-as",
-        "date_utc": "2026-12-10T04:05:35Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Leah Panapa - 10 December 2026",
-        "url": "https://www.theplatform.kiwi/p/leah-panapa-10-december-2026",
-        "date_utc": "2026-12-10T03:24:24Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Sneaky Councils, Parliamentary Perks And A New Election",
-        "url": "https://www.theplatform.kiwi/p/sneaky-councils-parliamentary-perks",
-        "date_utc": "2026-12-10T02:50:58Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Has Australia's Teen Social Media Ban Worked? Deakin University's Dr Hannah Jarman With The Latest Research.",
-        "url": "https://www.theplatform.kiwi/p/has-australias-teen-social-media",
-        "date_utc": "2026-12-10T02:14:37Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "You Think Kaitaia Mill Bail-Out For $10M Is Iffy - Try Whakatohea Mussels!",
-        "url": "https://www.theplatform.kiwi/p/you-think-kaitaia-mill-bail-out-for",
-        "date_utc": "2026-12-10T01:36:41Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Michael Laws - 10 December 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-10-december-2026",
-        "date_utc": "2026-12-10T01:21:50Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Jamie Skiffington Wants To Break The World Sheep Shearing Record",
-        "url": "https://www.theplatform.kiwi/p/jamie-skiffington-wants-to-break",
-        "date_utc": "2026-12-09T23:28:14Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Jillaine Heather Wraps Up The Year In Free Speech",
-        "url": "https://www.theplatform.kiwi/p/jillaine-heather-wraps-up-the-year",
-        "date_utc": "2026-12-09T23:02:08Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Alex Galvin On Creating ‘The Dog Show’ Into A Feature Film",
-        "url": "https://www.theplatform.kiwi/p/alex-galvin-on-creating-the-dog-show",
-        "date_utc": "2026-12-09T22:24:33Z",
         "summary": "Read more"
       }
     ]
@@ -388,7 +297,7 @@
   "counts": {
     "rcr_items": 20,
     "rcr_youtube": 15,
-    "platform_youtube": 15,
+    "platform_youtube": 0,
     "platform_opinions": 12
   },
   "sources": {
@@ -396,43 +305,43 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-10T04:29:22Z"
+      "newest_utc": "2026-12-10T23:20:05Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-09T23:56:07Z"
+      "newest_utc": "2026-12-11T00:51:53Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-09T23:56:07Z"
+      "newest_utc": "2026-12-11T00:51:53Z"
     },
     "rcr article rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-10T04:29:22Z"
+      "newest_utc": "2026-12-10T23:20:05Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-10T13:03:56Z"
+      "newest_utc": "2026-12-11T07:00:44Z"
     },
     "platform youtube": {
-      "ok": true,
-      "error": null,
-      "items": 15,
-      "newest_utc": "2026-12-10T08:02:12Z"
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "items": 0,
+      "newest_utc": null
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-10T07:57:44Z"
+      "newest_utc": "2026-12-11T07:02:29Z"
     }
   }
 }
