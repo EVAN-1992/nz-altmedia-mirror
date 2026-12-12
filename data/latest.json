@@ -1,8 +1,14 @@
 {
-  "generated_utc": "2026-12-11T07:41:29Z",
+  "generated_utc": "2026-12-12T02:37:56Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "A Bill of Rights Muddle: When doing less about discrimination becomes discrimination",
+        "url": "https://realitycheck.radio/a-bill-of-rights-muddle-when-doing-less-about-discrimination-becomes-discrimination/",
+        "date_utc": "2026-12-11T20:00:36Z",
+        "summary": "by Roger Partridge Suppose Parliament passes a law requiring shops […]"
+      },
       {
         "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
         "url": "https://realitycheck.radio/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis/",
@@ -116,15 +122,33 @@
         "url": "https://realitycheck.radio/episodes/riding-shotgun-with-rachel-stewart-local-anaesthesia/",
         "date_utc": "2026-12-09T20:24:48Z",
         "summary": ""
-      },
-      {
-        "title": "Hatchet men have a short life expectancy",
-        "url": "https://realitycheck.radio/hatchet-men-have-a-short-life-expectancy/",
-        "date_utc": "2026-12-09T04:42:52Z",
-        "summary": "by Richard Prebble Companies in financial strife often bring in […]"
       }
     ],
     "youtube": [
+      {
+        "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
+        "url": "https://www.youtube.com/watch?v=r40CN5dDwfU",
+        "date_utc": "2026-12-11T13:03:36Z",
+        "summary": "Maree Buscke is joined by Rowena Edge and Joshua Riley to examine alleged mainstream media bias during coalition negotiations, taxpayer-funded journalism and the growing collapse of public trust. They discuss the rise of alternative media, proposed under-16 social media restrictions, government control of online content and serious privacy risks surrounding mandatory age verification. For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "COUNCIL WATCH SPECIAL: Is Your Council Hiding How it Spends Your Money?",
+        "url": "https://www.youtube.com/watch?v=CPbR5Ro361E",
+        "date_utc": "2026-12-11T13:02:42Z",
+        "summary": "Maree Buscke speaks with Council Watch co-host Kathryn Ennis-Carter about a two-year investigation into Kāpiti Coast District Council’s spending and declining public accountability. Kathryn reveals significant discretionary expenditure, rising staffing costs, questionable spending priorities and decisions allegedly hidden behind trusts and confidential meetings. With 75% of council business conducted behind closed doors, she warns that ratepayers must become more involved in challenging councils and demanding transparency over how their money is spent. For more information: Visit the Concerned Ratepayers Kapiti website or find them on Facebook Check out Waikanae Watch | What’s behind KCDC’s walls of secrecy?"
+      },
+      {
+        "title": "SIMON’S TOP PICKS OF 2026: The Interviews That Made a Difference",
+        "url": "https://www.youtube.com/shorts/PNnEWXm8BPI",
+        "date_utc": "2026-12-11T13:01:11Z",
+        "summary": "Simon O’Connor reflects on his three standout RCR interviews of the year: Cynthia Hancox on the successful pushback against government homeschooling changes, Dame Elizabeth Rata on understanding New Zealand’s educational history, and Alex Penk on protecting conscience rights through legal advocacy. He highlights the power of open discussion and platforms like RCR to influence change and defend individual freedoms. In case you missed it: Cynthia Hancox | Homeschooling powers spark alarm Dame Elizabeth Rata | Rebuilding New Zealand’s education history Alex Penk | Ethos Alliance defends Conscience rights"
+      },
+      {
+        "title": "MAREE’S TOP PICKS OF 2026: The Interviews Worth Catching Up On",
+        "url": "https://www.youtube.com/shorts/iGK-shjZ8gQ",
+        "date_utc": "2026-12-11T13:00:42Z",
+        "summary": "Maree Buscke sends a Christmas thank-you to RCR listeners, supporters and Foundation Members, reflecting on a busy year of interviews and events. Looking ahead to summer, she shares her favourite 2026 content, including Both Barrels conversations with Rachel Stewart, interviews with Helen Joyce and Mia Hughes on gender ideology and a fascinating three-part series with Dr Julia Rutledge exploring essential nutrients and their impact on health. In case you missed it: Both Barrels with Rachel Stewart | Media bias and a potential second election Helen Joyce | UK Conversion Practices Bill could criminalise parenting Mia Hughes | Sexual fetish and male lactation"
+      },
       {
         "title": "Well, they've said that they're letting staff negotiate this. I've never heard of such a thing in...",
         "url": "https://www.youtube.com/shorts/ONDzJpUdUHE",
@@ -190,36 +214,109 @@
         "url": "https://www.youtube.com/watch?v=NiCZL1jphDQ",
         "date_utc": "2026-12-09T23:42:24Z",
         "summary": "Following last week's lively Q&A, RCR hosts Rodney Hide and Simon O’Connor return for another round of political discussion as they pick up where they left off. With plenty of unanswered questions still on the table, they'll revisit the coalition deadlock, explore the latest political developments and consider what might lie ahead for New Zealand."
-      },
-      {
-        "title": "MONEY TALKS: With Farzin Irani: Get Ready for the Economic Storm Ahead",
-        "url": "https://www.youtube.com/watch?v=3GgCmmCOMyY",
-        "date_utc": "2026-12-09T13:02:27Z",
-        "summary": "Maree Buscke is joined by Farzin Irani to examine New Zealand’s economic vulnerability, warning of a weakening dollar, rising interest rates, mounting household debt and potential stagflation. They discuss US banking instability, falling property valuations and the risks of an AI investment bubble, including exposure through KiwiSaver. Farzin predicts increasing economic hardship over the next six years, urging people to look beyond traditional investments and consider the bigger picture when protecting their wealth. DISCLAIMER: The views and information shared on this show are for educational and informational purposes only. They do not constitute personalised financial, investment, tax, or legal advice. Listeners should seek guidance from a licensed financial professional who can provide advice based on their individual situation. For more information visit Farzin’s website – Sovereignty.capital – with free resources to help people prepare for the future including a free wealth diagnostic tool Sign up for Farzin’s Weekly Newsletter or find him on Facebook and LinkTr.ee"
-      },
-      {
-        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Smart Glasses the Next Threat to Our Privacy?",
-        "url": "https://www.youtube.com/watch?v=EsY5Phitb5g",
-        "date_utc": "2026-12-09T13:01:57Z",
-        "summary": "Maree Buscke and Rachel Stewart discuss the growing dangers of affordable recording glasses, including covert filming and the potential for privacy violations. They explore how AI-generated misinformation and rapid technological advances are outpacing legislation, while raising concerns about declining critical thinking, the impact of smartphones on education and the erosion of trust in everyday relationships. For further information: Watch Riding Shotgun on RCR | The Glasses Are Not Rose-Coloured Winston Marshall | Humans Are Getting DUMBER And This Is Why – Neuroscientist Explains Maree Buscke with Professor Dame Elizabeth Rata | Are We Losing the Skills That Count? Discover more from Rachel on Substack and X"
-      },
-      {
-        "title": "🇦🇺 \"But we live in a climate where even if your opposition does have something good to say, you've",
-        "url": "https://www.youtube.com/shorts/aFIkBbbzplo",
-        "date_utc": "2026-12-09T07:00:57Z",
-        "summary": "🇦🇺 \"But we live in a climate where even if your opposition does have something good to say, you've got to bag it.\" - Graham “Hoody” Hood - Former Qantas Pilot, Club Grubbery Founder @Club-Grubbery and new RCR Australia-based host. 🇦🇺 Hoody questions why politicians seem more interested in scoring points than recognising good ideas, regardless of which side proposes them. Has party loyalty become more important than actually finding the best solutions for New Zealand? 🎥 Watch here: https://rcr.media/episodes/under-the-hood-with-graham-hoody-hood-from-conflict-to-conversation #RCRMedia #UnderTheHood"
-      },
-      {
-        "title": "They're all a part of an ecosystem of other people around the South Island who are as keen as...",
-        "url": "https://www.youtube.com/shorts/gCORtdOdXJs",
-        "date_utc": "2026-12-09T06:01:07Z",
-        "summary": "\"They're all a part of an ecosystem of other people around the South Island who are as keen as mustard to go there and work.\" - Shane Jones, NZ First Deputy Leader With around 350 potential jobs averaging $140,000 a year, the Santana gold mine could offer a major boost to Central Otago, but questions remain about where the workers will come from. Would a $140,000 mining salary tempt you to pack your bags and head to Central Otago? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
       }
     ]
   },
   "the_platform_nz": {
-    "youtube": [],
+    "youtube": [
+      {
+        "title": "Did The Govt’s $150m Firearms Buy-back Actually Reduce Gun Crime Or Make NZ Safer?",
+        "url": "https://www.youtube.com/watch?v=ggt9Qzb9PQQ",
+        "date_utc": "2026-12-11T19:09:55Z",
+        "summary": "Hugh Devereux-Mack, Sokesman for COLFO - The Government spent more than $150 million on firearms buy-backs, but did it actually reduce gun crime or make New Zealand safer?"
+      },
+      {
+        "title": "Has The Emirates Deal Saved Nz Rugby?",
+        "url": "https://www.youtube.com/watch?v=1Yh5eqtAgs0",
+        "date_utc": "2026-12-11T06:21:32Z",
+        "summary": "Has the Emirates deal saved NZ rugby? Former NZRU chief David Moffett opines."
+      },
+      {
+        "title": "How AI Could Help Smaller Businesses Become More Productive & NZ Become A World Leader In This Space",
+        "url": "https://www.youtube.com/watch?v=n65g7FR421M",
+        "date_utc": "2026-12-11T02:18:47Z",
+        "summary": "ACT MP Antonia Modkova on how AI could help smaller businesses become more productive, and what does New Zealand need to do to become a world leader in this space?"
+      },
+      {
+        "title": "The Year In Real Estate - Cotality's Head Researcher Nick Goodall",
+        "url": "https://www.youtube.com/watch?v=yDnySrVyxW8",
+        "date_utc": "2026-12-11T01:47:47Z",
+        "summary": "The year in real estate - Cotality's head researcher Nick Goodall"
+      },
+      {
+        "title": "What's Wrong With Wellington ( & The Press Gallery)?",
+        "url": "https://www.youtube.com/watch?v=9SMsZpvmDkY",
+        "date_utc": "2026-12-11T01:19:13Z",
+        "summary": "What's wrong with Wellington ( & the Press Gallery)?"
+      },
+      {
+        "title": "The Remuneration Authority Strikes Again - This Time It's Judges' Pay",
+        "url": "https://www.youtube.com/watch?v=RJVQtCEEuDs",
+        "date_utc": "2026-12-11T01:14:19Z",
+        "summary": "The Remuneration Authority strikes again - this time it's judges' pay"
+      },
+      {
+        "title": "Free Speech Fridays #186 – Paul Henry & Maurice Williamson",
+        "url": "https://www.youtube.com/watch?v=Ea0wJW5nrYc",
+        "date_utc": "2026-12-11T00:05:51Z",
+        "summary": "Free Speech Fridays with Paul Henry & Maurice Williamson is brought to you by the Free Speech Union. This week Sean Plunket and the panel discuss Travel perks for MPs, Woolworths cyber-attack, Luxon picking up Finance Minister portfolio, and more."
+      },
+      {
+        "title": "Tech Expert Paul Spain On Cyber Attacks Shutting Down NZ & Australian Businesses",
+        "url": "https://www.youtube.com/watch?v=AM3oKM2Ltk4",
+        "date_utc": "2026-12-10T23:35:23Z",
+        "summary": ""
+      },
+      {
+        "title": "Dave The Bricky Goes Cooker On Sean",
+        "url": "https://www.youtube.com/watch?v=Su3TNwF22fA",
+        "date_utc": "2026-12-10T23:00:04Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Plunket Exposes The Latest Pearl Clutching By The Beltway Elite",
+        "url": "https://www.youtube.com/watch?v=HXswsrRHAS0",
+        "date_utc": "2026-12-10T22:32:33Z",
+        "summary": ""
+      },
+      {
+        "title": "Our Kids Need To Get Clued Up On Civics. Dr Michael Johnstone Makes The Case.",
+        "url": "https://www.youtube.com/watch?v=pgjM9yfZXsE",
+        "date_utc": "2026-12-10T08:02:12Z",
+        "summary": "Our kids need to get clued up on civics. Dr Michael Johnstone makes the case."
+      },
+      {
+        "title": "Sneaky Councils, Parliamentary Perks & A New Election",
+        "url": "https://www.youtube.com/watch?v=E8OJA-qBp5c",
+        "date_utc": "2026-12-10T07:09:23Z",
+        "summary": "Taxpayers' Union head Jordan Williams on sneaky councils, parliamentary perks & a new election"
+      },
+      {
+        "title": "Top Male Rugby Players Live Longer But Have A Higher Dementia Risk",
+        "url": "https://www.youtube.com/watch?v=4eX_UdvydfY",
+        "date_utc": "2026-12-10T04:37:01Z",
+        "summary": "Stephanie D’Souza, Social scientist from COMPASS research centre - Top male rugby players live longer but have a higher dementia risk."
+      },
+      {
+        "title": "The Future Of Hospitality: How New Zealand Will Eat, Work & Gather By 2050",
+        "url": "https://www.youtube.com/watch?v=Jn_n7WnqIRw",
+        "date_utc": "2026-12-10T04:26:12Z",
+        "summary": "Nicola Waldren, General Manager of the Restaurant Association on the future of hospitality: how New Zealand will eat, work and gather by 2050."
+      },
+      {
+        "title": "Air NZ Shortens Safety Videos As Fares Rise And Aviation Nears Pre-Covid Levels",
+        "url": "https://www.youtube.com/watch?v=q7ri6OaO_A8",
+        "date_utc": "2026-12-10T04:24:10Z",
+        "summary": "Irene King, Aviation commentator - Air NZ FINALLY realises we hate their safety videos but they're also hiking prices, and our aviation market is nearing a return to pre-Covid levels."
+      }
+    ],
     "opinions": [
+      {
+        "title": "Did The Govt’s $150m Firearms Buy-back Actually Reduce Gun Crime Or Make NZ Safer?",
+        "url": "https://www.theplatform.kiwi/p/did-the-govts-150m-firearms-buy-back",
+        "date_utc": "2026-12-11T18:56:04Z",
+        "summary": "Read more"
+      },
       {
         "title": "Leah Panapa - 11 December 2026",
         "url": "https://www.theplatform.kiwi/p/leah-panapa-11-december-2026",
@@ -285,19 +382,13 @@
         "url": "https://www.theplatform.kiwi/p/sean-plunket-11-december-2026",
         "date_utc": "2026-12-10T21:18:14Z",
         "summary": "Read more"
-      },
-      {
-        "title": "Our Kids Need To Get Clued Up On Civics. Dr Michael Johnstone Makes The Case.",
-        "url": "https://www.theplatform.kiwi/p/our-kids-need-to-get-clued-up-on",
-        "date_utc": "2026-12-10T07:57:44Z",
-        "summary": "Read more"
       }
     ]
   },
   "counts": {
     "rcr_items": 20,
     "rcr_youtube": 15,
-    "platform_youtube": 0,
+    "platform_youtube": 15,
     "platform_opinions": 12
   },
   "sources": {
@@ -305,7 +396,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-10T23:20:05Z"
+      "newest_utc": "2026-12-11T20:00:36Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
@@ -323,25 +414,25 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-10T23:20:05Z"
+      "newest_utc": "2026-12-11T20:00:36Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T07:00:44Z"
+      "newest_utc": "2026-12-11T13:03:36Z"
     },
     "platform youtube": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "items": 0,
-      "newest_utc": null
+      "ok": true,
+      "error": null,
+      "items": 15,
+      "newest_utc": "2026-12-11T19:09:55Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-11T07:02:29Z"
+      "newest_utc": "2026-12-11T18:56:04Z"
     }
   }
 }
