@@ -1,8 +1,14 @@
 {
-  "generated_utc": "2026-12-12T02:37:56Z",
+  "generated_utc": "2026-12-12T18:34:55Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "Why New Zealand’s Decisions Belong With Its Communities",
+        "url": "https://realitycheck.radio/why-new-zealands-decisions-belong-with-its-communities/",
+        "date_utc": "2026-12-12T04:47:07Z",
+        "summary": "by Nick Clark In the new year, Cabinet will consider […]"
+      },
       {
         "title": "A Bill of Rights Muddle: When doing less about discrimination becomes discrimination",
         "url": "https://realitycheck.radio/a-bill-of-rights-muddle-when-doing-less-about-discrimination-becomes-discrimination/",
@@ -115,12 +121,6 @@
         "title": "ASHLEY CHURCH: Political Commentator: Is Luxon’s Leadership on Borrowed Time?",
         "url": "https://realitycheck.radio/episodes/ashley-church-political-commentator-is-luxons-leadership-on-borrowed-time/",
         "date_utc": "2026-12-09T23:40:04Z",
-        "summary": ""
-      },
-      {
-        "title": "RIDING SHOTGUN: With Rachel Stewart: Local Anaesthesia",
-        "url": "https://realitycheck.radio/episodes/riding-shotgun-with-rachel-stewart-local-anaesthesia/",
-        "date_utc": "2026-12-09T20:24:48Z",
         "summary": ""
       }
     ],
@@ -396,7 +396,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T20:00:36Z"
+      "newest_utc": "2026-12-12T04:47:07Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
@@ -414,7 +414,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T20:00:36Z"
+      "newest_utc": "2026-12-12T04:47:07Z"
     },
     "rcr youtube": {
       "ok": true,
