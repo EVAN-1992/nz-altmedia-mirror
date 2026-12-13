@@ -1,8 +1,14 @@
 {
-  "generated_utc": "2026-12-12T18:34:55Z",
+  "generated_utc": "2026-12-13T09:10:44Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man?",
+        "url": "https://realitycheck.radio/episodes/under-the-hood-with-graham-hoody-hood-what-defines-a-real-man/",
+        "date_utc": "2026-12-12T20:06:06Z",
+        "summary": ""
+      },
       {
         "title": "Why New Zealand’s Decisions Belong With Its Communities",
         "url": "https://realitycheck.radio/why-new-zealands-decisions-belong-with-its-communities/",
@@ -116,15 +122,33 @@
         "url": "https://realitycheck.radio/episodes/joel-rowlands-former-top-candidate-and-medically-prescribed-cannabis-user-targeting-drivers-or-punishing-patients/",
         "date_utc": "2026-12-09T23:46:19Z",
         "summary": ""
-      },
-      {
-        "title": "ASHLEY CHURCH: Political Commentator: Is Luxon’s Leadership on Borrowed Time?",
-        "url": "https://realitycheck.radio/episodes/ashley-church-political-commentator-is-luxons-leadership-on-borrowed-time/",
-        "date_utc": "2026-12-09T23:40:04Z",
-        "summary": ""
       }
     ],
     "youtube": [
+      {
+        "title": "\"And what the government has done here is totally opposite of those precautions.\" - Joshua Riley",
+        "url": "https://www.youtube.com/shorts/UPkECXt_n94",
+        "date_utc": "2026-12-13T07:00:56Z",
+        "summary": "\"And what the government has done here is totally opposite of those precautions.\" - Joshua Riley Joshua Riley says his own verification systems avoid third-party data processors to minimise privacy risks, and argues the Government's approach to social media age verification fails that test. If private developers take precautions to keep identity information in one place, why should government policy risk spreading sensitive data across multiple providers? 🎥 Watch here: https://rcr.media/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis #RCRMedia #TheFourthEstate"
+      },
+      {
+        "title": "\"All they've done so far is pinch Labour Party votes and then talk to National.\" - Rodney Hide",
+        "url": "https://www.youtube.com/shorts/huGWnUMiOKQ",
+        "date_utc": "2026-12-13T06:00:40Z",
+        "summary": "\"All they've done so far is pinch Labour Party votes and then talk to National.\" - Rodney Hide, Former ACT Party Leader Rodney Hide argues that TOP has created a political headache for Labour by attracting its voters while entertaining a potential deal with the centre-right. Will Labour voters abandon TOP at another election rather than risk helping National back into government? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "\"But I don't have any investments\". Oh, you have KiwiSaver. Where do you think those guys are...",
+        "url": "https://www.youtube.com/shorts/73DqfeqdpRg",
+        "date_utc": "2026-12-13T05:30:33Z",
+        "summary": "\"But I don't have any investments\". \"Oh, you have KiwiSaver. Where do you think those guys are investing?\" - Farzin Irani, Financial Commentator & Money Talks Guest Farzin Irani challenges the idea that global economic turmoil only matters to wealthy investors. Even people who never buy shares directly may have exposure through KiwiSaver. Do you actually know where your KiwiSaver money is invested and how vulnerable it might be to overseas market shocks? 🎥 Watch here: https://rcr.media/episodes/money-talks-with-farzin-irani-get-ready-for-the-economic-storm-ahead #RCRMedia #MoneyTalks"
+      },
+      {
+        "title": "Memory in schools, chanting the times table, chanting poetry, reciting poetry, singing songs...",
+        "url": "https://www.youtube.com/watch?v=FvGLKMELC3E",
+        "date_utc": "2026-12-13T04:45:24Z",
+        "summary": "\"Memory in schools, chanting the times table, chanting poetry, reciting poetry, singing songs. The development of memory, absolutely vital.\" - Dame Elizabeth Rata, Professor of Education at Auckland University Dame Elizabeth Rata says strengthening children's memories through repetition and recitation should remain central to education. Should every primary school bring back regular times tables, poetry recitation and memory exercises? 🎥 Watch here: https://rcr.media/episodes/dame-elizabeth-rata-professor-of-education-at-auckland-university-are-we-losing-the-skills-that-count #RCRMedia"
+      },
       {
         "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
         "url": "https://www.youtube.com/watch?v=r40CN5dDwfU",
@@ -190,30 +214,6 @@
         "url": "https://www.youtube.com/watch?v=3fLtHtxu83c",
         "date_utc": "2026-12-10T13:00:43Z",
         "summary": "Rachel Stewart examines growing frustration among New Zealand ratepayers over relentless rates increases, rising living costs and failing council services. She criticises local government priorities, wasteful spending and political virtue signalling, arguing councils should focus on the basics: clean water, functioning infrastructure and essential services. Discover more from Rachel on Substack and X"
-      },
-      {
-        "title": "A lot of people on the skilled visa are actually the family members of the said skilled migrants...",
-        "url": "https://www.youtube.com/shorts/7btKR3OP0cw",
-        "date_utc": "2026-12-10T07:00:44Z",
-        "summary": "🇦🇺 \"A lot of people on the skilled visa are actually the family members of the said skilled migrants.\" - Saxon Davidson, Research Fellow at the Institute of Public Affairs 🇦🇺 Davidson questions whether the way Australia's migration figures are presented obscures the distinction between principal skilled applicants and their dependants. Are Australians getting a clear picture of who is entering under skilled migration programmes, or are the headline numbers hiding important details? 🎥 Watch here: https://rcr.media/episodes/saxon-davidson-research-fellow-at-institute-of-public-affairs-why-australia-penalises-pensioners-who-want-to-work #RCRMedia"
-      },
-      {
-        "title": "And we literally overpowered the National Party and their messaging, which would've seen them...",
-        "url": "https://www.youtube.com/shorts/z_jzLi9RgIs",
-        "date_utc": "2026-12-10T06:01:15Z",
-        "summary": "\"And we literally overpowered the National Party and their messaging, which would've seen them out, you know... would've seen them out of government.\" - Rodney Hide, Former ACT Party Leader Rodney Hide claims RCR's strategic voting message helped reshape the centre-right's parliamentary numbers, despite National promoting a different voting approach. Did National underestimate the very voters and independent media campaigning to keep a centre-right government possible? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
-      },
-      {
-        "title": "No tribe, no entity that is a settlement body has the right to veto development, or has a...",
-        "url": "https://www.youtube.com/shorts/uy3nvI0T3aA",
-        "date_utc": "2026-12-10T05:00:49Z",
-        "summary": "\"No tribe, no entity that is a settlement body has the right to veto development, or has a God-given right to tax developments in some form of brown mail.\" - Shane Jones, NZ First Deputy Leader Shane Jones takes aim at what he describes as iwi attempts to extract payments from major developments, warning that Treaty settlements don't mean an automatic right to charge or block projects. Should Treaty settlement bodies have the power to demand payments from developers, or is Jones right to challenge what he calls 'brown mail'? 🎥 Watch here: https://rcr.media/episodes/shane-jones-nz-first-deputy-leader-santana-mine-approval-a-breakthrough-for-economic-development #RCRMedia"
-      },
-      {
-        "title": "RCR Wednesday Webinars - Politics: The State of Our Nation (Part 2)",
-        "url": "https://www.youtube.com/watch?v=NiCZL1jphDQ",
-        "date_utc": "2026-12-09T23:42:24Z",
-        "summary": "Following last week's lively Q&A, RCR hosts Rodney Hide and Simon O’Connor return for another round of political discussion as they pick up where they left off. With plenty of unanswered questions still on the table, they'll revisit the coalition deadlock, explore the latest political developments and consider what might lie ahead for New Zealand."
       }
     ]
   },
@@ -312,6 +312,12 @@
     ],
     "opinions": [
       {
+        "title": "Michael Laws - 11 December 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-11-december-2026",
+        "date_utc": "2026-12-12T22:11:13Z",
+        "summary": "Read more"
+      },
+      {
         "title": "Did The Govt’s $150m Firearms Buy-back Actually Reduce Gun Crime Or Make NZ Safer?",
         "url": "https://www.theplatform.kiwi/p/did-the-govts-150m-firearms-buy-back",
         "date_utc": "2026-12-11T18:56:04Z",
@@ -376,12 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/sean-plunket-exposes-the-latest-pearl",
         "date_utc": "2026-12-10T22:15:46Z",
         "summary": ""
-      },
-      {
-        "title": "Sean Plunket - 11 December 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-11-december-2026",
-        "date_utc": "2026-12-10T21:18:14Z",
-        "summary": "Read more"
       }
     ]
   },
@@ -402,13 +402,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T00:51:53Z"
+      "newest_utc": "2026-12-12T20:06:06Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T00:51:53Z"
+      "newest_utc": "2026-12-12T20:06:06Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T13:03:36Z"
+      "newest_utc": "2026-12-13T07:00:56Z"
     },
     "platform youtube": {
       "ok": true,
@@ -432,7 +432,7 @@
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-11T18:56:04Z"
+      "newest_utc": "2026-12-12T22:11:13Z"
     }
   }
 }
