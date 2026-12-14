@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-12-13T09:10:44Z",
+  "generated_utc": "2026-12-14T01:08:38Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "PAUL CONLON: Author & Engineer: The Privacy Risks of Loyalty Programmes",
+        "url": "https://realitycheck.radio/episodes/paul-conlon-author-engineer-the-privacy-risks-of-loyalty-programmes/",
+        "date_utc": "2026-12-13T20:11:04Z",
+        "summary": ""
+      },
+      {
+        "title": "NAOMI BROCKWELL: Ludlow Institute President & Founder: ‘The Free Internet is Disappearing’: Expert Warns of Growing Digital Authoritarianism",
+        "url": "https://realitycheck.radio/episodes/naomi-brockwell-ludlow-institute-president-founder-the-free-internet-is-disappearing-expert-warns-of-growing-digital-authoritarianism/",
+        "date_utc": "2026-12-13T09:14:18Z",
+        "summary": ""
+      },
       {
         "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man?",
         "url": "https://realitycheck.radio/episodes/under-the-hood-with-graham-hoody-hood-what-defines-a-real-man/",
@@ -110,21 +122,21 @@
         "url": "https://realitycheck.radio/the-real-war-behind-the-global-war-on-terror/",
         "date_utc": "2026-12-10T00:40:58Z",
         "summary": "by Nathan Smith How much would you be willing to […]"
-      },
-      {
-        "title": "RCR WEBINAR – POLITICS: The State of Our Nation – part 2 Same Topic, More Answers",
-        "url": "https://realitycheck.radio/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2/",
-        "date_utc": "2026-12-09T23:56:07Z",
-        "summary": ""
-      },
-      {
-        "title": "JOEL ROWLANDS: Former TOP Candidate and Medically Prescribed Cannabis User: Targeting Drivers or Punishing Patients?",
-        "url": "https://realitycheck.radio/episodes/joel-rowlands-former-top-candidate-and-medically-prescribed-cannabis-user-targeting-drivers-or-punishing-patients/",
-        "date_utc": "2026-12-09T23:46:19Z",
-        "summary": ""
       }
     ],
     "youtube": [
+      {
+        "title": "NAOMI BROCKWELL: Expert Warns of Growing Digital Authoritarianism",
+        "url": "https://www.youtube.com/watch?v=YFmxRqViTf8",
+        "date_utc": "2026-12-13T13:03:12Z",
+        "summary": "Maree Buscke speaks with Naomi Brockwell, President and Founder of the Ludlow Institute about the exponential growth of digital surveillance, government overreach and the erosion of personal privacy. They examine how governments and tech giants exploit personal data, the dangers of centralised databases and AI-powered monitoring and the push towards digital identity mandates. Naomi explains practical ways individuals can protect their information, choose privacy-focused technology and resist the growing surveillance economy. For further information: Visit NBTV or the Ludlow Institute Find Naomi on X or YouTube"
+      },
+      {
+        "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man?",
+        "url": "https://www.youtube.com/watch?v=cYTa2eaQbiw",
+        "date_utc": "2026-12-13T13:00:57Z",
+        "summary": "In the final episode of Under the Hood for 2026, Graham Hood explores what it truly means to be a man. Drawing on the extraordinary story of war hero Desmond Doss, he challenges modern ideas of masculinity and asks whether real strength is measured by appearance or by integrity, courage, honesty and the willingness to stand up for others. Discover more from Hoody at Club Grubbery or find him on Facebook and X"
+      },
       {
         "title": "\"And what the government has done here is totally opposite of those precautions.\" - Joshua Riley",
         "url": "https://www.youtube.com/shorts/UPkECXt_n94",
@@ -202,23 +214,41 @@
         "url": "https://www.youtube.com/watch?v=SWI80Pw05XE",
         "date_utc": "2026-12-10T13:03:28Z",
         "summary": "Political commentator Ashley Church joins Maree Buscke to examine coalition negotiations, challenging media narratives that talks have stalled. They discuss Winston Peters’ pivotal role, Opportunity Party’s position, the risks of a fragile government and the need for a strong coalition. Attention also turns to potential leadership challenges for Christopher Luxon and Chris Hipkins. For more information visit Ashley’s website or find him on X For election news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "JOEL ROWLANDS: Targeting Drivers or Punishing Patients?",
-        "url": "https://www.youtube.com/watch?v=qC32WMW1IYw",
-        "date_utc": "2026-12-10T13:02:35Z",
-        "summary": "Maree Buscke speaks with Joel Rowlands about New Zealand’s new roadside drug-testing regime and its impact on medicinal cannabis users. They question whether a positive test genuinely indicates impairment, highlight concerns about police powers, penalties and the lack of clear guidance for prescribed users and examine the costs and effectiveness of the programme. Discover more from Joel on Facebook For news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "RIDING SHOTGUN: With Rachel Stewart: Local Anaesthesia",
-        "url": "https://www.youtube.com/watch?v=3fLtHtxu83c",
-        "date_utc": "2026-12-10T13:00:43Z",
-        "summary": "Rachel Stewart examines growing frustration among New Zealand ratepayers over relentless rates increases, rising living costs and failing council services. She criticises local government priorities, wasteful spending and political virtue signalling, arguing councils should focus on the basics: clean water, functioning infrastructure and essential services. Discover more from Rachel on Substack and X"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Former Nz Herald Editor & Academic Dr Gavin Ellis On A Tough Year For Media.",
+        "url": "https://www.youtube.com/watch?v=r1VrT2srTxU",
+        "date_utc": "2026-12-14T00:44:37Z",
+        "summary": "Former NZ Herald editor & academic Dr Gavin Ellis on a tough year for media."
+      },
+      {
+        "title": "Banks Are Usurious Bastards, Like All Oligopolies",
+        "url": "https://www.youtube.com/watch?v=7fyYiyCgoqk",
+        "date_utc": "2026-12-14T00:28:05Z",
+        "summary": "Banks are usurious bastards, like all oligopolies. So why is the Reserve Bank saying \"open new bank accounts\"?"
+      },
+      {
+        "title": "Are Mainstream Media (Msm) Really The Public's Representative?",
+        "url": "https://www.youtube.com/watch?v=i3IfU29XlqQ",
+        "date_utc": "2026-12-14T00:23:04Z",
+        "summary": "Are mainstream media (MSM) really the public's representative? Michael Laws says \"you must be joking!\""
+      },
+      {
+        "title": "Sean Plunket Explains Alternative Way Coalition Talks Could Go",
+        "url": "https://www.youtube.com/watch?v=2OawcoBZJ5M",
+        "date_utc": "2026-12-13T23:52:05Z",
+        "summary": ""
+      },
+      {
+        "title": "David Cumin Discusses Concerning Police Statistics On Attacks Against Jewish Community",
+        "url": "https://www.youtube.com/watch?v=NTktS_mVNwo",
+        "date_utc": "2026-12-13T23:16:36Z",
+        "summary": ""
+      },
       {
         "title": "Did The Govt’s $150m Firearms Buy-back Actually Reduce Gun Crime Or Make NZ Safer?",
         "url": "https://www.youtube.com/watch?v=ggt9Qzb9PQQ",
@@ -226,7 +256,7 @@
         "summary": "Hugh Devereux-Mack, Sokesman for COLFO - The Government spent more than $150 million on firearms buy-backs, but did it actually reduce gun crime or make New Zealand safer?"
       },
       {
-        "title": "Has The Emirates Deal Saved Nz Rugby?",
+        "title": "Has The Emirates Deal Saved NZ Rugby?",
         "url": "https://www.youtube.com/watch?v=1Yh5eqtAgs0",
         "date_utc": "2026-12-11T06:21:32Z",
         "summary": "Has the Emirates deal saved NZ rugby? Former NZRU chief David Moffett opines."
@@ -244,10 +274,10 @@
         "summary": "The year in real estate - Cotality's head researcher Nick Goodall"
       },
       {
-        "title": "What's Wrong With Wellington ( & The Press Gallery)?",
+        "title": "What's Wrong With Wellington (& The Press Gallery)?",
         "url": "https://www.youtube.com/watch?v=9SMsZpvmDkY",
         "date_utc": "2026-12-11T01:19:13Z",
-        "summary": "What's wrong with Wellington ( & the Press Gallery)?"
+        "summary": "What's wrong with Wellington (& the Press Gallery)?"
       },
       {
         "title": "The Remuneration Authority Strikes Again - This Time It's Judges' Pay",
@@ -278,39 +308,51 @@
         "url": "https://www.youtube.com/watch?v=HXswsrRHAS0",
         "date_utc": "2026-12-10T22:32:33Z",
         "summary": ""
-      },
-      {
-        "title": "Our Kids Need To Get Clued Up On Civics. Dr Michael Johnstone Makes The Case.",
-        "url": "https://www.youtube.com/watch?v=pgjM9yfZXsE",
-        "date_utc": "2026-12-10T08:02:12Z",
-        "summary": "Our kids need to get clued up on civics. Dr Michael Johnstone makes the case."
-      },
-      {
-        "title": "Sneaky Councils, Parliamentary Perks & A New Election",
-        "url": "https://www.youtube.com/watch?v=E8OJA-qBp5c",
-        "date_utc": "2026-12-10T07:09:23Z",
-        "summary": "Taxpayers' Union head Jordan Williams on sneaky councils, parliamentary perks & a new election"
-      },
-      {
-        "title": "Top Male Rugby Players Live Longer But Have A Higher Dementia Risk",
-        "url": "https://www.youtube.com/watch?v=4eX_UdvydfY",
-        "date_utc": "2026-12-10T04:37:01Z",
-        "summary": "Stephanie D’Souza, Social scientist from COMPASS research centre - Top male rugby players live longer but have a higher dementia risk."
-      },
-      {
-        "title": "The Future Of Hospitality: How New Zealand Will Eat, Work & Gather By 2050",
-        "url": "https://www.youtube.com/watch?v=Jn_n7WnqIRw",
-        "date_utc": "2026-12-10T04:26:12Z",
-        "summary": "Nicola Waldren, General Manager of the Restaurant Association on the future of hospitality: how New Zealand will eat, work and gather by 2050."
-      },
-      {
-        "title": "Air NZ Shortens Safety Videos As Fares Rise And Aviation Nears Pre-Covid Levels",
-        "url": "https://www.youtube.com/watch?v=q7ri6OaO_A8",
-        "date_utc": "2026-12-10T04:24:10Z",
-        "summary": "Irene King, Aviation commentator - Air NZ FINALLY realises we hate their safety videos but they're also hiking prices, and our aviation market is nearing a return to pre-Covid levels."
       }
     ],
     "opinions": [
+      {
+        "title": "Are Mainstream Media (Msm) Really The Public's Representative?",
+        "url": "https://www.theplatform.kiwi/p/are-mainstream-media-msm-really-the",
+        "date_utc": "2026-12-14T00:51:26Z",
+        "summary": ""
+      },
+      {
+        "title": "Banks Are Usurious Bastards, Like All Oligopolies",
+        "url": "https://www.theplatform.kiwi/p/banks-are-usurious-bastards-like",
+        "date_utc": "2026-12-14T00:48:52Z",
+        "summary": ""
+      },
+      {
+        "title": "Former Nz Herald Editor & Academic Dr Gavin Ellis On A Tough Year For Media.",
+        "url": "https://www.theplatform.kiwi/p/former-nz-herald-editor-and-academic",
+        "date_utc": "2026-12-14T00:46:52Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Michael Laws - 14 December 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-14-december-2026",
+        "date_utc": "2026-12-14T00:45:59Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket Explains Alternative Way Coalition Talks Could Go",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-explains-alternative",
+        "date_utc": "2026-12-13T23:46:33Z",
+        "summary": ""
+      },
+      {
+        "title": "David Cumin Discusses Concerning Police Statistics On Attacks Against Jewish Community",
+        "url": "https://www.theplatform.kiwi/p/david-cumin-discusses-concerning",
+        "date_utc": "2026-12-13T23:03:52Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket - 14 December 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-14-december-2026",
+        "date_utc": "2026-12-13T22:32:32Z",
+        "summary": "Read more"
+      },
       {
         "title": "Michael Laws - 11 December 2026",
         "url": "https://www.theplatform.kiwi/p/michael-laws-11-december-2026",
@@ -340,48 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/the-year-in-real-estate-cotalitys",
         "date_utc": "2026-12-11T04:35:28Z",
         "summary": "Read more"
-      },
-      {
-        "title": "How AI Could Help Smaller Businesses Become More Productive & NZ Becomes A World Leader In This Space",
-        "url": "https://www.theplatform.kiwi/p/how-ai-could-help-smaller-businesses",
-        "date_utc": "2026-12-11T02:14:19Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "The Remuneration Authority Strikes Again - This Time It's Judges' Pay",
-        "url": "https://www.theplatform.kiwi/p/the-remuneration-authority-strikes",
-        "date_utc": "2026-12-11T01:25:44Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "What's Wrong With Wellington (& The Press Gallery)?",
-        "url": "https://www.theplatform.kiwi/p/whats-wrong-with-wellington-and-the",
-        "date_utc": "2026-12-11T01:22:22Z",
-        "summary": ""
-      },
-      {
-        "title": "Free Speech Fridays #186 – Paul Henry & Maurice Williamson",
-        "url": "https://www.theplatform.kiwi/p/free-speech-fridays-186-paul-henry",
-        "date_utc": "2026-12-10T23:51:44Z",
-        "summary": "Free Speech Fridays with Paul Henry & Maurice Williamson is brought to you by the Free Speech Union. Read more"
-      },
-      {
-        "title": "Tech Expert Paul Spain On Cyber Attacks Shutting Down NZ & Australian Businesses",
-        "url": "https://www.theplatform.kiwi/p/tech-expert-paul-spain-on-cyber-attacks",
-        "date_utc": "2026-12-10T23:09:22Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Dave The Bricky Goes Cooker On Sean",
-        "url": "https://www.theplatform.kiwi/p/dave-the-bricky-goes-cooker-on-sean",
-        "date_utc": "2026-12-10T22:47:38Z",
-        "summary": ""
-      },
-      {
-        "title": "Sean Plunket Exposes The Latest Pearl Clutching By The Beltway Elite",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-exposes-the-latest-pearl",
-        "date_utc": "2026-12-10T22:15:46Z",
-        "summary": ""
       }
     ]
   },
@@ -402,13 +402,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-12T20:06:06Z"
+      "newest_utc": "2026-12-13T20:11:04Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-12T20:06:06Z"
+      "newest_utc": "2026-12-13T20:11:04Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -420,19 +420,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-13T07:00:56Z"
+      "newest_utc": "2026-12-13T13:03:12Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-11T19:09:55Z"
+      "newest_utc": "2026-12-14T00:44:37Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-12T22:11:13Z"
+      "newest_utc": "2026-12-14T00:51:26Z"
     }
   }
 }
