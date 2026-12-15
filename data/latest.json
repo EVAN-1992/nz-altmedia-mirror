@@ -1,8 +1,44 @@
 {
-  "generated_utc": "2026-12-14T19:42:26Z",
+  "generated_utc": "2026-12-15T15:30:02Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "GEHAN GUNASEKARA: Auckland University Commercial Law Professor: Urgent Cyber-Threat Protection Needed for Infrastructure",
+        "url": "https://realitycheck.radio/episodes/gehan-gunasekara-auckland-university-commercial-law-professor-urgent-cyber-threat-protection-needed-for-infrastructure/",
+        "date_utc": "2026-12-15T08:41:09Z",
+        "summary": ""
+      },
+      {
+        "title": "DAVID HARVEY: Retired Judge: UK Social Media Ban to Commence in May 2027",
+        "url": "https://realitycheck.radio/episodes/david-harvey-retired-judge-uk-social-media-ban-to-commence-in-may-2027/",
+        "date_utc": "2026-12-15T03:17:34Z",
+        "summary": ""
+      },
+      {
+        "title": "TECH TUESDAY: With Steven Sykes: Practical Steps to Strengthen Online Security",
+        "url": "https://realitycheck.radio/episodes/tech-tuesday-with-steven-sykes-practical-steps-to-strengthen-online-security/",
+        "date_utc": "2026-12-15T00:56:07Z",
+        "summary": ""
+      },
+      {
+        "title": "WEEKLY ROUNDUP: The Political Shifts That Could Change Everything",
+        "url": "https://realitycheck.radio/episodes/weekly-roundup-the-political-shifts-that-could-change-everything/",
+        "date_utc": "2026-12-15T00:13:48Z",
+        "summary": ""
+      },
+      {
+        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Councils Forgetting Who They Work For?",
+        "url": "https://realitycheck.radio/episodes/both-barrels-with-maree-buscke-rachel-stewart-are-councils-forgetting-who-they-work-for/",
+        "date_utc": "2026-12-14T23:58:29Z",
+        "summary": ""
+      },
+      {
+        "title": "THE WILMS REPORT: With Tim Wilms: Australia’s Crisis of Confidence as Cyber Attacks Mount",
+        "url": "https://realitycheck.radio/episodes/the-wilms-report-with-tim-wilms-australias-crisis-of-confidence-as-cyber-attacks-mount/",
+        "date_utc": "2026-12-14T23:46:44Z",
+        "summary": ""
+      },
       {
         "title": "No One is Serious About the Fertility Crisis",
         "url": "https://realitycheck.radio/no-one-is-serious-about-the-fertility-crisis/",
@@ -67,13 +103,13 @@
         "title": "NAOMI BROCKWELL: Ludlow Institute President & Founder: ‘The Free Internet is Disappearing’: Expert Warns of Growing Digital Authoritarianism",
         "url": "https://realitycheck.radio/episodes/naomi-brockwell-ludlow-institute-president-founder-the-free-internet-is-disappearing-expert-warns-of-growing-digital-authoritarianism/",
         "date_utc": "2026-12-13T09:14:18Z",
-        "summary": ""
+        "summary": "Maree Buscke speaks with Naomi Brockwell, President and Founder of the Ludlow Institute about the exponential growth of digital surveillance, government overreach and the erosion of personal privacy. They examine how governments and tech giants exploit personal data, the dangers of centralised databases and AI-powered monitoring and the push towards digital identity mandates. [...] The post NAOMI BROCKWELL: Ludlow Institute President & Founder: ‘The Free Internet is Disappearing’: Expert Warns of Growing Digital Authoritarianism appeared first on Reality Check Radio ."
       },
       {
         "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man?",
         "url": "https://realitycheck.radio/episodes/under-the-hood-with-graham-hoody-hood-what-defines-a-real-man/",
         "date_utc": "2026-12-12T20:06:06Z",
-        "summary": ""
+        "summary": "In the final episode of Under the Hood for 2026, Graham Hood explores what it truly means to be a man. Drawing on the extraordinary story of war hero Desmond Doss, he challenges modern ideas of masculinity and asks whether real strength is measured by appearance or by integrity, courage, honesty and the [...] The post UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man? appeared first on Reality Check Radio ."
       },
       {
         "title": "Why New Zealand’s Decisions Belong With Its Communities",
@@ -86,45 +122,69 @@
         "url": "https://realitycheck.radio/a-bill-of-rights-muddle-when-doing-less-about-discrimination-becomes-discrimination/",
         "date_utc": "2026-12-11T20:00:36Z",
         "summary": "by Roger Partridge Suppose Parliament passes a law requiring shops […]"
-      },
-      {
-        "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
-        "url": "https://realitycheck.radio/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis/",
-        "date_utc": "2026-12-11T00:51:53Z",
-        "summary": ""
-      },
-      {
-        "title": "OIA Response – Bleakley Vadescana field research",
-        "url": "https://realitycheck.radio/oia-response-bleakley-vadescana-field-research/",
-        "date_utc": "2026-12-10T23:20:05Z",
-        "summary": "11 December 2026 Our reference: OIA 131 Tēnā koe, Official […]"
-      },
-      {
-        "title": "SHANE JONES: Ngai Tahu’s Veto Power: Is ‘Brownmail’ Stifling NZ Development?",
-        "url": "https://realitycheck.radio/episodes/shane-jones-ngai-tahus-veto-power-is-brownmail-stifling-nz-development/",
-        "date_utc": "2026-12-10T23:09:26Z",
-        "summary": ""
-      },
-      {
-        "title": "UNDER THE HOOD: Rebuilding NZ: Why Compassionate Debate Beats Immature Politics",
-        "url": "https://realitycheck.radio/episodes/under-the-hood-rebuilding-nz-why-compassionate-debate-beats-immature-politics/",
-        "date_utc": "2026-12-10T23:09:09Z",
-        "summary": ""
-      },
-      {
-        "title": "SHANE JONES: NZ Mining Unleashed: How Legal Tactics Hobbled a Nation’s Mineral Wealth",
-        "url": "https://realitycheck.radio/episodes/shane-jones-nz-mining-unleashed-how-legal-tactics-hobbled-a-nations-mineral-wealth/",
-        "date_utc": "2026-12-10T23:08:41Z",
-        "summary": ""
-      },
-      {
-        "title": "SIMON’S TOP PICKS OF 2026: The Interviews That Made a Difference",
-        "url": "https://realitycheck.radio/episodes/simons-top-picks-of-2026-the-interviews-that-made-a-difference/",
-        "date_utc": "2026-12-10T23:03:45Z",
-        "summary": "Simon O’Connor reflects on his three standout RCR interviews of the year: Cynthia Hancox on the successful pushback against government homeschooling changes, Dame Elizabeth Rata on understanding New Zealand’s educational history, and Alex Penk on protecting conscience rights through legal advocacy. He highlights the power of open discussion and platforms like RCR to [...] The post SIMON’S TOP PICKS OF 2026: The Interviews That Made a Difference appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
+      {
+        "title": "WEEKLY ROUNDUP: The Political Shifts That Could Change Everything",
+        "url": "https://www.youtube.com/watch?v=c5fI8tsskBo",
+        "date_utc": "2026-12-15T13:04:44Z",
+        "summary": "Dieuwe de Boer and William McGimpsey return for the final Weekly Roundup of 2026, looking back at the election and what the year ahead could hold for New Zealand. They discuss coalition negotiations, immigration, citizenship and public sector reform, alongside political developments in Europe and Australia, free speech and what lies ahead for New Zealand in 2027. For more information: Visit Millennial Woes website Check out Dieuwe de Boer | Right Minds substack For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "DAVID HARVEY: Retired Judge: UK Social Media Ban to Commence in May 2027",
+        "url": "https://www.youtube.com/watch?v=M81NPGzHn0A",
+        "date_utc": "2026-12-15T13:03:59Z",
+        "summary": "Retired Judge David Harvey joins Maree Buscke to examine Britain’s incoming social media restrictions and the potential implications for New Zealand and Australia. They discuss government control of online content, age verification, parental responsibility, digital ID risks and the dangers of fast-tracked regulation. David warns that restrictions could undermine freedom of expression, threaten privacy and cybersecurity, and pave the way for wider internet censorship. For everything you need to Say No To Digital ID and Reject the Social Media Ban"
+      },
+      {
+        "title": "GEHAN GUNASEKARA: Urgent Cyber-Threat Protection Needed for Infrastructure",
+        "url": "https://www.youtube.com/watch?v=BZOi8TDoCJg",
+        "date_utc": "2026-12-15T13:03:56Z",
+        "summary": "Professor Gehan Gunasekara joins Maree Buscke to discuss data breaches, cyberattacks and examine growing threats to personal privacy, especially with the vast amounts of information collected by corporations and governments. They also discuss AI-driven data harvesting, weaknesses in critical infrastructure, and proposed US access to New Zealanders’ law enforcement records. For more on Gehan"
+      },
+      {
+        "title": "TECH TUESDAY: With Steven Sykes: Practical Steps to Strengthen Online Security",
+        "url": "https://www.youtube.com/watch?v=TOrIsWXd4Cw",
+        "date_utc": "2026-12-15T13:03:03Z",
+        "summary": "In this final Tech Tuesday of the year, Maree Buscke and Steven Sykes examine escalating cyber threats, AI-powered hacking and the growing risks to personal privacy. Steven shares practical steps to strengthen online security, challenges misconceptions about Signal and encryption, and warns about surveillance built into smart devices, including watches and televisions. For the latest tech news, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Councils Forgetting Who They Work For?",
+        "url": "https://www.youtube.com/watch?v=DLvUKNGzngw",
+        "date_utc": "2026-12-15T13:01:53Z",
+        "summary": "In the final Both Barrels of 2026, Maree Buscke and Rachel Stewart examine council spending, escalating rates and deteriorating essential infrastructure. They question discretionary spending on arts, culture, climate advocacy and political causes while roads, water and footpaths are neglected. They also expose concerns about council accountability, ignored ratepayer feedback and unelected officials wielding influence. Discover more from Rachel on Substack and X"
+      },
+      {
+        "title": "THE WILMS REPORT: With Tim Wilms: Australia’s Crisis of Confidence as Cyber Attacks Mount",
+        "url": "https://www.youtube.com/watch?v=0vtqzfT39tw",
+        "date_utc": "2026-12-15T13:01:34Z",
+        "summary": "Maree Buscke speaks with Tim Wilms about Australia’s escalating cyber attacks, the government’s response and questions over security failures following the Bondi attack. They examine the first-year results of the under-16 social media ban, growing concerns over censorship and free speech, One Nation’s proposal for constitutional protections, plus the political fallout from Victoria’s election. Discover more from Tim at The Unshackled or find him on X"
+      },
+      {
+        "title": "\"We're never going to find the perfect political party.\" - Simon O'Connor, Former National MP",
+        "url": "https://www.youtube.com/shorts/x1mrgH17f20",
+        "date_utc": "2026-12-15T06:45:51Z",
+        "summary": "\"We're never going to find the perfect political party.\" - Simon O'Connor, Former National MP & RCR Webinar Host Simon O'Connor says voters shouldn't give up simply because no political party ticks every box. Find the best fit, vote, then keep holding your representatives accountable! Are too many New Zealanders refusing to vote because no party meets all their expectations, effectively leaving others to decide their future? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "\"So imagine if you got half of them to vote, you'd completely change the result.\" - Rodney Hide",
+        "url": "https://www.youtube.com/shorts/ft3H3NprxUc",
+        "date_utc": "2026-12-15T06:00:32Z",
+        "summary": "\"So imagine if you got half of them to vote, you'd completely change the result.\" - Rodney Hide, Former ACT Party Leader With around a million New Zealanders not voting, Rodney Hide argues that even a fraction of them turning out could dramatically reshape Parliament. If another election is called, could the people who stayed home last time be the ones who decide who governs New Zealand? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
+      },
+      {
+        "title": "\"Winston's in a stronger position with respect to what he can do than Opportunity are.\"",
+        "url": "https://www.youtube.com/shorts/WKmtywCZ3Es",
+        "date_utc": "2026-12-15T05:00:33Z",
+        "summary": "\"Winston's in a stronger position with respect to what he can do than Opportunity are.\" - Ashley Church, Political Commentator While headlines focus on Qiulae Wong and TOP, Ashley Church argues that NZ First has the stronger hand in negotiations. Has the media exaggerated TOP's bargaining power while underestimating Winston Peters yet again? 🎥 Watch here: https://rcr.media/episodes/ashley-church-political-commentator-is-luxons-leadership-on-borrowed-time #RCRMedia"
+      },
+      {
+        "title": "All Your Eggs in One Digital Basket?",
+        "url": "https://www.youtube.com/shorts/e_Y8Yv-ZoaM",
+        "date_utc": "2026-12-15T04:45:24Z",
+        "summary": "Whatever happened to the wisdom of NOT putting all your eggs in one basket? 🥚 👇 Would you feel safer with your entire digital life linked to one ID? 🗞️ RCR Bites. News for people who notice things. 👉 www.biteme.news"
+      },
       {
         "title": "LEGAL HUB: Katie Ashby-Koppens: Covid Legal Victory Could Open the Door for Others",
         "url": "https://www.youtube.com/watch?v=qw7lwHAC93I",
@@ -154,71 +214,71 @@
         "url": "https://www.youtube.com/watch?v=YFmxRqViTf8",
         "date_utc": "2026-12-13T13:03:12Z",
         "summary": "Maree Buscke speaks with Naomi Brockwell, President and Founder of the Ludlow Institute about the exponential growth of digital surveillance, government overreach and the erosion of personal privacy. They examine how governments and tech giants exploit personal data, the dangers of centralised databases and AI-powered monitoring and the push towards digital identity mandates. Naomi explains practical ways individuals can protect their information, choose privacy-focused technology and resist the growing surveillance economy. For further information: Visit NBTV or the Ludlow Institute Find Naomi on X or YouTube"
-      },
-      {
-        "title": "UNDER THE HOOD: With Graham ‘Hoody’ Hood: What Defines a Real Man?",
-        "url": "https://www.youtube.com/watch?v=cYTa2eaQbiw",
-        "date_utc": "2026-12-13T13:00:57Z",
-        "summary": "In the final episode of Under the Hood for 2026, Graham Hood explores what it truly means to be a man. Drawing on the extraordinary story of war hero Desmond Doss, he challenges modern ideas of masculinity and asks whether real strength is measured by appearance or by integrity, courage, honesty and the willingness to stand up for others. Discover more from Hoody at Club Grubbery or find him on Facebook and X"
-      },
-      {
-        "title": "\"And what the government has done here is totally opposite of those precautions.\" - Joshua Riley",
-        "url": "https://www.youtube.com/shorts/UPkECXt_n94",
-        "date_utc": "2026-12-13T07:00:56Z",
-        "summary": "\"And what the government has done here is totally opposite of those precautions.\" - Joshua Riley Joshua Riley says his own verification systems avoid third-party data processors to minimise privacy risks, and argues the Government's approach to social media age verification fails that test. If private developers take precautions to keep identity information in one place, why should government policy risk spreading sensitive data across multiple providers? 🎥 Watch here: https://rcr.media/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis #RCRMedia #TheFourthEstate"
-      },
-      {
-        "title": "\"All they've done so far is pinch Labour Party votes and then talk to National.\" - Rodney Hide",
-        "url": "https://www.youtube.com/shorts/huGWnUMiOKQ",
-        "date_utc": "2026-12-13T06:00:40Z",
-        "summary": "\"All they've done so far is pinch Labour Party votes and then talk to National.\" - Rodney Hide, Former ACT Party Leader Rodney Hide argues that TOP has created a political headache for Labour by attracting its voters while entertaining a potential deal with the centre-right. Will Labour voters abandon TOP at another election rather than risk helping National back into government? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
-      },
-      {
-        "title": "\"But I don't have any investments\". Oh, you have KiwiSaver. Where do you think those guys are...",
-        "url": "https://www.youtube.com/shorts/73DqfeqdpRg",
-        "date_utc": "2026-12-13T05:30:33Z",
-        "summary": "\"But I don't have any investments\". \"Oh, you have KiwiSaver. Where do you think those guys are investing?\" - Farzin Irani, Financial Commentator & Money Talks Guest Farzin Irani challenges the idea that global economic turmoil only matters to wealthy investors. Even people who never buy shares directly may have exposure through KiwiSaver. Do you actually know where your KiwiSaver money is invested and how vulnerable it might be to overseas market shocks? 🎥 Watch here: https://rcr.media/episodes/money-talks-with-farzin-irani-get-ready-for-the-economic-storm-ahead #RCRMedia #MoneyTalks"
-      },
-      {
-        "title": "Memory in schools, chanting the times table, chanting poetry, reciting poetry, singing songs...",
-        "url": "https://www.youtube.com/watch?v=FvGLKMELC3E",
-        "date_utc": "2026-12-13T04:45:24Z",
-        "summary": "\"Memory in schools, chanting the times table, chanting poetry, reciting poetry, singing songs. The development of memory, absolutely vital.\" - Dame Elizabeth Rata, Professor of Education at Auckland University Dame Elizabeth Rata says strengthening children's memories through repetition and recitation should remain central to education. Should every primary school bring back regular times tables, poetry recitation and memory exercises? 🎥 Watch here: https://rcr.media/episodes/dame-elizabeth-rata-professor-of-education-at-auckland-university-are-we-losing-the-skills-that-count #RCRMedia"
-      },
-      {
-        "title": "THE FOURTH ESTATE: With Ro Edge & Joshua Riley: Mainstream Media’s Credibility Crisis",
-        "url": "https://www.youtube.com/watch?v=r40CN5dDwfU",
-        "date_utc": "2026-12-11T13:03:36Z",
-        "summary": "Maree Buscke is joined by Rowena Edge and Joshua Riley to examine alleged mainstream media bias during coalition negotiations, taxpayer-funded journalism and the growing collapse of public trust. They discuss the rise of alternative media, proposed under-16 social media restrictions, government control of online content and serious privacy risks surrounding mandatory age verification. For election news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "COUNCIL WATCH SPECIAL: Is Your Council Hiding How it Spends Your Money?",
-        "url": "https://www.youtube.com/watch?v=CPbR5Ro361E",
-        "date_utc": "2026-12-11T13:02:42Z",
-        "summary": "Maree Buscke speaks with Council Watch co-host Kathryn Ennis-Carter about a two-year investigation into Kāpiti Coast District Council’s spending and declining public accountability. Kathryn reveals significant discretionary expenditure, rising staffing costs, questionable spending priorities and decisions allegedly hidden behind trusts and confidential meetings. With 75% of council business conducted behind closed doors, she warns that ratepayers must become more involved in challenging councils and demanding transparency over how their money is spent. For more information: Visit the Concerned Ratepayers Kapiti website or find them on Facebook Check out Waikanae Watch | What’s behind KCDC’s walls of secrecy?"
-      },
-      {
-        "title": "SIMON’S TOP PICKS OF 2026: The Interviews That Made a Difference",
-        "url": "https://www.youtube.com/shorts/PNnEWXm8BPI",
-        "date_utc": "2026-12-11T13:01:11Z",
-        "summary": "Simon O’Connor reflects on his three standout RCR interviews of the year: Cynthia Hancox on the successful pushback against government homeschooling changes, Dame Elizabeth Rata on understanding New Zealand’s educational history, and Alex Penk on protecting conscience rights through legal advocacy. He highlights the power of open discussion and platforms like RCR to influence change and defend individual freedoms. In case you missed it: Cynthia Hancox | Homeschooling powers spark alarm Dame Elizabeth Rata | Rebuilding New Zealand’s education history Alex Penk | Ethos Alliance defends Conscience rights"
-      },
-      {
-        "title": "MAREE’S TOP PICKS OF 2026: The Interviews Worth Catching Up On",
-        "url": "https://www.youtube.com/shorts/iGK-shjZ8gQ",
-        "date_utc": "2026-12-11T13:00:42Z",
-        "summary": "Maree Buscke sends a Christmas thank-you to RCR listeners, supporters and Foundation Members, reflecting on a busy year of interviews and events. Looking ahead to summer, she shares her favourite 2026 content, including Both Barrels conversations with Rachel Stewart, interviews with Helen Joyce and Mia Hughes on gender ideology and a fascinating three-part series with Dr Julia Rutledge exploring essential nutrients and their impact on health. In case you missed it: Both Barrels with Rachel Stewart | Media bias and a potential second election Helen Joyce | UK Conversion Practices Bill could criminalise parenting Mia Hughes | Sexual fetish and male lactation"
-      },
-      {
-        "title": "Well, they've said that they're letting staff negotiate this. I've never heard of such a thing in...",
-        "url": "https://www.youtube.com/shorts/ONDzJpUdUHE",
-        "date_utc": "2026-12-11T07:00:44Z",
-        "summary": "\"Well, they've said that they're letting staff negotiate this. I've never heard of such a thing in my life.\" - Rodney Hide, Former ACT Party Leader Rodney Hide questions why political staff appear to be handling negotiations when the stakes are nothing less than forming New Zealand's next government. Should Luxon insist all four leaders stay in Wellington until they either reach a deal or admit they can't work together? 🎥 Watch here: https://rcr.media/episodes/rcr-webinars-politics-the-state-of-our-nation-same-topic-more-answers-part-2 #RCRMedia #WednesdayWebinar"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Govt Launches $1.5 Million Grant To Help Poultry Farmers Guard Against Bird Flu",
+        "url": "https://www.youtube.com/watch?v=5Iq3GMzkM48",
+        "date_utc": "2026-12-15T04:53:38Z",
+        "summary": "Andrew Hoggard, Biosecurity Minister on the Government’s $1.5 million to help poultry farmers guard against bird flu."
+      },
+      {
+        "title": "Are Supermarkets ‘Clipping The Ticket’ With Christmas Food Appeals?",
+        "url": "https://www.youtube.com/watch?v=wDeDZL80LJ8",
+        "date_utc": "2026-12-15T04:22:01Z",
+        "summary": "Gemma Rasmussen, Head of research and advocacy at Consumer - Are supermarkets ‘clipping the ticket’ with Christmas food appeals?"
+      },
+      {
+        "title": "Fed Farmers' Mark Hooper Says Concerns Remain About Cultural Factors Affecting Farming Consents",
+        "url": "https://www.youtube.com/watch?v=xSC5FVEYlBA",
+        "date_utc": "2026-12-15T04:00:13Z",
+        "summary": "Fed Farmers' Mark Hooper says concerns remain about cultural factors affecting farming consents"
+      },
+      {
+        "title": "Texter Nic Delivers The Obvious Solution To Ai Security Intrusions",
+        "url": "https://www.youtube.com/watch?v=5vKA5SWndvg",
+        "date_utc": "2026-12-15T03:53:31Z",
+        "summary": "Texter Nic delivers the obvious solution to AI security intrusions"
+      },
+      {
+        "title": "Molesworth Station - On The Face Of It, A Race Preference Scandal",
+        "url": "https://www.youtube.com/watch?v=EqFuwD_z1D0",
+        "date_utc": "2026-12-15T01:45:55Z",
+        "summary": "Molesworth Station - on the face of it, a race preference scandal"
+      },
+      {
+        "title": "Cogent Cybersecurity Chief Anthony Grasso Says \"Don't Over React\" To Cybersecurity Breaches.",
+        "url": "https://www.youtube.com/watch?v=wtX2e1H_RS4",
+        "date_utc": "2026-12-15T01:42:30Z",
+        "summary": "Cogent cybersecurity chief Anthony Grasso says \"don't over react\" to cybersecurity breaches."
+      },
+      {
+        "title": "Sensible Sentencing Tuesday #1 – Nicole McKee & Louise Parsons",
+        "url": "https://www.youtube.com/watch?v=50VOllml1g0",
+        "date_utc": "2026-12-15T00:22:37Z",
+        "summary": "Sensible Sentencing Tuesday with Nicole McKee & Louise Parsons is brought to you by the Sensible Sentencing Trust. This week Michael Laws and the panel discuss the justice system successes and learnings from the 2023-2026 term, SST's key policy priorities for this term & current Coalition negotiations, Nicole McKee's insights into her time as an Associate Justice Minister."
+      },
+      {
+        "title": "Are We Stopping The Police From Stopping The Bad Guys?",
+        "url": "https://www.youtube.com/watch?v=S8hx5hgxb_s",
+        "date_utc": "2026-12-14T22:58:30Z",
+        "summary": "Are we stopping the Police from stopping the bad guys? Police Assn head Steve Watt on the new pursuits policy."
+      },
+      {
+        "title": "Richard Prebble Has Given Up On Chris Luxon",
+        "url": "https://www.youtube.com/watch?v=MeJqqgFtR3c",
+        "date_utc": "2026-12-14T22:39:57Z",
+        "summary": ""
+      },
+      {
+        "title": "Sean Bell Recaps This Year In International Conflict",
+        "url": "https://www.youtube.com/watch?v=2bftmYVVypo",
+        "date_utc": "2026-12-14T22:03:47Z",
+        "summary": ""
+      },
       {
         "title": "Travel Blogger Megan Singleton On The Hot Destinations For 2027 World Travel",
         "url": "https://www.youtube.com/watch?v=wCFqnB6VTE0",
@@ -248,139 +308,79 @@
         "url": "https://www.youtube.com/watch?v=7fyYiyCgoqk",
         "date_utc": "2026-12-14T00:28:05Z",
         "summary": "Banks are usurious bastards, like all oligopolies. So why is the Reserve Bank saying \"open new bank accounts\"?"
-      },
-      {
-        "title": "Are Mainstream Media (MSM) Really The Public's Representative?",
-        "url": "https://www.youtube.com/watch?v=i3IfU29XlqQ",
-        "date_utc": "2026-12-14T00:23:04Z",
-        "summary": "Are mainstream media (MSM) really the public's representative? Michael Laws says \"you must be joking!\""
-      },
-      {
-        "title": "Sean Plunket Explains Alternative Way Coalition Talks Could Go",
-        "url": "https://www.youtube.com/watch?v=2OawcoBZJ5M",
-        "date_utc": "2026-12-13T23:52:05Z",
-        "summary": ""
-      },
-      {
-        "title": "David Cumin Discusses Concerning Police Statistics On Attacks Against Jewish Community",
-        "url": "https://www.youtube.com/watch?v=NTktS_mVNwo",
-        "date_utc": "2026-12-13T23:16:36Z",
-        "summary": ""
-      },
-      {
-        "title": "Did The Govt’s $150m Firearms Buy-back Actually Reduce Gun Crime Or Make NZ Safer?",
-        "url": "https://www.youtube.com/watch?v=ggt9Qzb9PQQ",
-        "date_utc": "2026-12-11T19:09:55Z",
-        "summary": "Hugh Devereux-Mack, Sokesman for COLFO - The Government spent more than $150 million on firearms buy-backs, but did it actually reduce gun crime or make New Zealand safer?"
-      },
-      {
-        "title": "Has The Emirates Deal Saved NZ Rugby?",
-        "url": "https://www.youtube.com/watch?v=1Yh5eqtAgs0",
-        "date_utc": "2026-12-11T06:21:32Z",
-        "summary": "Has the Emirates deal saved NZ rugby? Former NZRU chief David Moffett opines."
-      },
-      {
-        "title": "How AI Could Help Smaller Businesses Become More Productive & NZ Become A World Leader In This Space",
-        "url": "https://www.youtube.com/watch?v=n65g7FR421M",
-        "date_utc": "2026-12-11T02:18:47Z",
-        "summary": "ACT MP Antonia Modkova on how AI could help smaller businesses become more productive, and what does New Zealand need to do to become a world leader in this space?"
-      },
-      {
-        "title": "The Year In Real Estate - Cotality's Head Researcher Nick Goodall",
-        "url": "https://www.youtube.com/watch?v=yDnySrVyxW8",
-        "date_utc": "2026-12-11T01:47:47Z",
-        "summary": "The year in real estate - Cotality's head researcher Nick Goodall"
-      },
-      {
-        "title": "What's Wrong With Wellington (& The Press Gallery)?",
-        "url": "https://www.youtube.com/watch?v=9SMsZpvmDkY",
-        "date_utc": "2026-12-11T01:19:13Z",
-        "summary": "What's wrong with Wellington (& the Press Gallery)?"
-      },
-      {
-        "title": "The Remuneration Authority Strikes Again - This Time It's Judges' Pay",
-        "url": "https://www.youtube.com/watch?v=RJVQtCEEuDs",
-        "date_utc": "2026-12-11T01:14:19Z",
-        "summary": "The Remuneration Authority strikes again - this time it's judges' pay"
-      },
-      {
-        "title": "Free Speech Fridays #186 – Paul Henry & Maurice Williamson",
-        "url": "https://www.youtube.com/watch?v=Ea0wJW5nrYc",
-        "date_utc": "2026-12-11T00:05:51Z",
-        "summary": "Free Speech Fridays with Paul Henry & Maurice Williamson is brought to you by the Free Speech Union. This week Sean Plunket and the panel discuss Travel perks for MPs, Woolworths cyber-attack, Luxon picking up Finance Minister portfolio, and more."
       }
     ],
     "opinions": [
       {
-        "title": "Travel Blogger Megan Singleton On The Hot Destinations For 2027 World Travel",
-        "url": "https://www.theplatform.kiwi/p/travel-blogger-megan-singleton-on",
-        "date_utc": "2026-12-14T04:40:24Z",
+        "title": "Govt Launches $1.5 Million Grant To Help Poultry Farmers Guard Against Bird Flu",
+        "url": "https://www.theplatform.kiwi/p/govt-launches-15-million-grant-to",
+        "date_utc": "2026-12-15T04:37:21Z",
         "summary": "Read more"
       },
       {
-        "title": "Gen X Is Dying Of Drug Overdoses At A Higher Rate Than Other Age Group In NZ",
-        "url": "https://www.theplatform.kiwi/p/gen-x-is-dying-of-drug-overdoses",
-        "date_utc": "2026-12-14T04:19:10Z",
+        "title": "Are Supermarkets ‘Clipping The Ticket’ With Christmas Food Appeals?",
+        "url": "https://www.theplatform.kiwi/p/are-supermarkets-clipping-the-ticket",
+        "date_utc": "2026-12-15T03:59:24Z",
         "summary": "Read more"
       },
       {
-        "title": "Leah Panapa - 14 December 2026",
-        "url": "https://www.theplatform.kiwi/p/leah-panapa-14-december-2026",
-        "date_utc": "2026-12-14T03:27:18Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "New Rural Correspondent Olivia Caldwell On The Santana Mining Decision",
-        "url": "https://www.theplatform.kiwi/p/new-rural-correspondent-olivia-caldwell",
-        "date_utc": "2026-12-14T01:16:14Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Are Mainstream Media (MSM) Really The Public's Representative?",
-        "url": "https://www.theplatform.kiwi/p/are-mainstream-media-msm-really-the",
-        "date_utc": "2026-12-14T00:51:26Z",
+        "title": "Texter Nic Delivers The Obvious Solution To Ai Security Intrusions",
+        "url": "https://www.theplatform.kiwi/p/texter-nic-delivers-the-obvious-solution",
+        "date_utc": "2026-12-15T03:48:52Z",
         "summary": ""
       },
       {
-        "title": "Banks Are Usurious Bastards, Like All Oligopolies",
-        "url": "https://www.theplatform.kiwi/p/banks-are-usurious-bastards-like",
-        "date_utc": "2026-12-14T00:48:52Z",
+        "title": "Fed Farmers' Mark Hooper Says Concerns Remain About Cultural Factors Affecting Farming Consents",
+        "url": "https://www.theplatform.kiwi/p/fed-farmers-mark-hooper-says-concerns",
+        "date_utc": "2026-12-15T03:30:40Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Leah Panapa - 15 December 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-15-december-2026",
+        "date_utc": "2026-12-15T03:12:26Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Michael Laws - 15 November 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-15-november-2026",
+        "date_utc": "2026-12-15T03:10:34Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Molesworth Station - On The Face Of It, A Race Preference Scandal",
+        "url": "https://www.theplatform.kiwi/p/molesworth-station-on-the-face-of",
+        "date_utc": "2026-12-15T01:47:01Z",
         "summary": ""
       },
       {
-        "title": "Former NZ Herald Editor & Academic Dr Gavin Ellis On A Tough Year For Media.",
-        "url": "https://www.theplatform.kiwi/p/former-nz-herald-editor-and-academic",
-        "date_utc": "2026-12-14T00:46:52Z",
+        "title": "Cogent Cybersecurity Chief Anthony Grasso Says \"Don't Over React\" To Cybersecurity Breaches.",
+        "url": "https://www.theplatform.kiwi/p/cogent-cybersecurity-chief-anthony",
+        "date_utc": "2026-12-15T01:38:49Z",
         "summary": "Read more"
       },
       {
-        "title": "Michael Laws - 14 December 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-14-december-2026",
-        "date_utc": "2026-12-14T00:45:59Z",
+        "title": "Sensible Sentencing Tuesday #1 – Nicole McKee & Louise Parsons",
+        "url": "https://www.theplatform.kiwi/p/sensible-sentencing-tuesday-1-nicole",
+        "date_utc": "2026-12-15T00:22:09Z",
+        "summary": "This week Michael Laws and the panel discuss the justice system successes and learnings from the 2023-2026 term, SST’s key policy priorities for this term and current Coalition negotiations, Nicole McKee’s insights into her time as an Associate Justice Minister."
+      },
+      {
+        "title": "Are We Stopping The Police From Stopping The Bad Guys?",
+        "url": "https://www.theplatform.kiwi/p/are-we-stopping-the-police-from-stopping",
+        "date_utc": "2026-12-14T22:57:59Z",
         "summary": "Read more"
       },
       {
-        "title": "Sean Plunket Explains Alternative Way Coalition Talks Could Go",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-explains-alternative",
-        "date_utc": "2026-12-13T23:46:33Z",
-        "summary": ""
-      },
-      {
-        "title": "David Cumin Discusses Concerning Police Statistics On Attacks Against Jewish Community",
-        "url": "https://www.theplatform.kiwi/p/david-cumin-discusses-concerning",
-        "date_utc": "2026-12-13T23:03:52Z",
+        "title": "Richard Prebble On How AI Could Run The Reserve Bank",
+        "url": "https://www.theplatform.kiwi/p/richard-prebble-on-how-ai-could-run",
+        "date_utc": "2026-12-14T22:10:13Z",
         "summary": "Read more"
       },
       {
-        "title": "Sean Plunket - 14 December 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-14-december-2026",
-        "date_utc": "2026-12-13T22:32:32Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Michael Laws - 11 December 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-11-december-2026",
-        "date_utc": "2026-12-12T22:11:13Z",
+        "title": "Sean Bell Recaps This Year In International Conflict",
+        "url": "https://www.theplatform.kiwi/p/sean-bell-recaps-this-year-in-international",
+        "date_utc": "2026-12-14T21:44:32Z",
         "summary": "Read more"
       }
     ]
@@ -402,13 +402,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-14T03:42:13Z"
+      "newest_utc": "2026-12-15T08:41:09Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-14T03:30:50Z"
+      "newest_utc": "2026-12-15T08:41:09Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -420,19 +420,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-14T13:01:32Z"
+      "newest_utc": "2026-12-15T13:04:44Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-14T05:05:34Z"
+      "newest_utc": "2026-12-15T04:53:38Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-14T04:40:24Z"
+      "newest_utc": "2026-12-15T04:37:21Z"
     }
   }
 }
