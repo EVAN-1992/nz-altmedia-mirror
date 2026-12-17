@@ -1,8 +1,20 @@
 {
-  "generated_utc": "2026-12-17T01:49:51Z",
+  "generated_utc": "2026-12-17T10:08:55Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "Luxon and what public servants?",
+        "url": "https://realitycheck.radio/luxon-and-what-public-servants/",
+        "date_utc": "2026-12-17T05:46:26Z",
+        "summary": "by Richard Prebble Christopher Luxon, with his Eveready Bunny optimism, […]"
+      },
+      {
+        "title": "The NZ Election Did Not Take Place",
+        "url": "https://realitycheck.radio/the-nz-election-did-not-take-place/",
+        "date_utc": "2026-12-17T03:46:15Z",
+        "summary": "by Nathan Smith Far too many people think that if […]"
+      },
       {
         "title": "CHRISTIAN WESTBROOK: Farmer, Researcher & Broadcaster: ‘Let’s Go Grow Food’: Building Alternatives to Vulnerable Supply Chains",
         "url": "https://realitycheck.radio/episodes/christian-westbrook-farmer-researcher-broadcaster-lets-go-grow-food-building-alternatives-to-vulnerable-supply-chains/",
@@ -28,7 +40,7 @@
         "summary": "by Rachel Stewart Xmas and I don’t get along. Never […]"
       },
       {
-        "title": "LIFE IS MENTAL: With Jen Bainbridge & Meagan McNamara: Can Legacy Media Really Claim To Be Unbiased?",
+        "title": "LIFE IS MENTAL: Meagan McNamara with Jen Bainbridge: Can Legacy Media Really Claim To Be Unbiased?",
         "url": "https://realitycheck.radio/episodes/life-is-mental-with-jen-bainbridge-meagan-mcnamara-can-legacy-media-really-claim-to-be-unbiased/",
         "date_utc": "2026-12-16T20:47:53Z",
         "summary": ""
@@ -100,31 +112,43 @@
         "summary": ""
       },
       {
+        "title": "Why the Proposed Government Cannot Work",
+        "url": "https://realitycheck.radio/why-the-proposed-government-cannot-work/",
+        "date_utc": "2026-12-16T03:55:01Z",
+        "summary": "by Rodney Hide Qiulae Wong’s State of the Nation speech […]"
+      },
+      {
         "title": "Here Comes 2027",
         "url": "https://realitycheck.radio/here-comes-2027/",
         "date_utc": "2026-12-16T00:12:36Z",
         "summary": "by Simon O’Connor How on earth it is almost Christmas […]"
-      },
-      {
-        "title": "MONEY TALKS: With Simon Angelo: The Economic Risks of Political Uncertainty",
-        "url": "https://realitycheck.radio/episodes/money-talks-with-simon-angelo-the-economic-risks-of-political-uncertainty/",
-        "date_utc": "2026-12-15T21:44:10Z",
-        "summary": "In the final Money Talks for 2026, Simon Angelo joins Maree Buscke to examine how political uncertainty is affecting investment, the housing market and the New Zealand dollar. They discuss MMP, the housing affordability divide, ideological politics, land taxes and universal basic income. Simon also questions Bitcoin’s long-term value and considers what 2027 [...] The post MONEY TALKS: With Simon Angelo: The Economic Risks of Political Uncertainty appeared first on Reality Check Radio ."
-      },
-      {
-        "title": "I finally watched River of Freedom",
-        "url": "https://realitycheck.radio/668126-2/",
-        "date_utc": "2026-12-15T20:39:03Z",
-        "summary": "by Joel Rowlands Eight bucks. Probably the best eight bucks […]"
-      },
-      {
-        "title": "MAREE’S MUSINGS: The Most Important Question",
-        "url": "https://realitycheck.radio/episodes/marees-musings-the-most-important-question/",
-        "date_utc": "2026-12-15T20:03:00Z",
-        "summary": "Maree Buscke criticises TVNZ for reporting overcrowded neonatal units without investigating why demand is rising despite fewer babies being born. She highlights increases in registered neonatal cases and respiratory support, questioning possible contributing factors, including maternal health, clinical practices and covid vaccination during pregnancy. The post MAREE’S MUSINGS: The Most Important Question appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
+      {
+        "title": "\"Because our letters were causing huge problems to employers everywhere.\" - Katie Ashby-Koppens",
+        "url": "https://www.youtube.com/shorts/Lclr1DS9yMI",
+        "date_utc": "2026-12-17T07:00:44Z",
+        "summary": "\"Because our letters were causing huge problems to employers everywhere.\" - Katie Ashby-Koppens, Head of Legal for VFF & RCR Katie Ashby-Koppens recalls an alleged DHB HR flowchart developed during the COVID mandates, which she says specifically referenced Voices for Freedom letters. Were these template letters exposing weaknesses in employers' processes, and could the latest Court of Appeal ruling bring those practices back under scrutiny? 🎥 Watch here: https://rcr.media/episodes/legal-hub-katie-ashby-koppens-covid-legal-victory-could-open-the-door-for-others #RCRMedia #LegalHub"
+      },
+      {
+        "title": "\"While we're distracted by all these daily hacks, the bigger hack is happening behind our backs\"",
+        "url": "https://www.youtube.com/shorts/eusmBcZw0XQ",
+        "date_utc": "2026-12-17T06:30:38Z",
+        "summary": "\"While we're distracted by all these daily hacks, the bigger hack is happening behind our backs\" - Professor Gehan Gunasekara, Auckland University Commercial Law Professor While cyberattacks dominate the headlines, Professor Gehan Gunasekara warns that companies like Meta are scraping enormous amounts of publicly available personal information to train AI. Are we so focused on criminal hackers that we're ignoring the much bigger threat to our privacy from Big Tech itself? 🎥 Watch here: https://rcr.media/episodes/gehan-gunasekara-auckland-university-commercial-law-professor-urgent-cyber-threat-protection-needed-for-infrastructure #RCRMedia"
+      },
+      {
+        "title": "And I think if you're going to do that, you also need to provide us some value by having a...",
+        "url": "https://www.youtube.com/shorts/vnyUzpKCYyE",
+        "date_utc": "2026-12-17T05:46:30Z",
+        "summary": "\"And I think if you're going to do that, you also need to provide us some value by having a referendum on the MMP system and the future of the Māori seats at the same time\" - Simon Angelo, Wealth Morning Investment Commentator Simon Angelo argues that if political instability forces another election, New Zealanders should also be asked to decide the future of MMP and the Māori electorates. Should a fresh election include referendums on both issues? 🎥 Watch here: https://rcr.media/episodes/money-talks-with-simon-angelo-the-economic-risks-of-political-uncertainty #RCRMedia #MoneyTalks"
+      },
+      {
+        "title": "RCR Wednesday Webinars - The Great Kiwiana Christmas BBQ",
+        "url": "https://www.youtube.com/watch?v=bbTZQjfx7sc",
+        "date_utc": "2026-12-17T04:24:14Z",
+        "summary": "Join Maree Buscke and Natalie Cutler-Welsh for a relaxed Kiwi-style Christmas celebration, with RCR hosts and contributors popping in throughout the evening. We look back on the year's highlights, share a few laughs, reflections, hopes and wishes for 2027. Plus, we celebrate the RCR community that makes it all happen. And that means YOU! Good company, Christmas cheer and summer BBQ vibes. What's not to love?"
+      },
       {
         "title": "MONEY TALKS: With Simon Angelo: The Economic Risks of Political Uncertainty",
         "url": "https://www.youtube.com/watch?v=XncPFsXyf-M",
@@ -190,35 +214,47 @@
         "url": "https://www.youtube.com/watch?v=M81NPGzHn0A",
         "date_utc": "2026-12-15T13:03:59Z",
         "summary": "Retired Judge David Harvey joins Maree Buscke to examine Britain’s incoming social media restrictions and the potential implications for New Zealand and Australia. They discuss government control of online content, age verification, parental responsibility, digital ID risks and the dangers of fast-tracked regulation. David warns that restrictions could undermine freedom of expression, threaten privacy and cybersecurity, and pave the way for wider internet censorship. For everything you need to Say No To Digital ID and Reject the Social Media Ban"
-      },
-      {
-        "title": "GEHAN GUNASEKARA: Urgent Cyber-Threat Protection Needed for Infrastructure",
-        "url": "https://www.youtube.com/watch?v=BZOi8TDoCJg",
-        "date_utc": "2026-12-15T13:03:56Z",
-        "summary": "Professor Gehan Gunasekara joins Maree Buscke to discuss data breaches, cyberattacks and examine growing threats to personal privacy, especially with the vast amounts of information collected by corporations and governments. They also discuss AI-driven data harvesting, weaknesses in critical infrastructure, and proposed US access to New Zealanders’ law enforcement records. For more on Gehan"
-      },
-      {
-        "title": "TECH TUESDAY: With Steven Sykes: Practical Steps to Strengthen Online Security",
-        "url": "https://www.youtube.com/watch?v=TOrIsWXd4Cw",
-        "date_utc": "2026-12-15T13:03:03Z",
-        "summary": "In this final Tech Tuesday of the year, Maree Buscke and Steven Sykes examine escalating cyber threats, AI-powered hacking and the growing risks to personal privacy. Steven shares practical steps to strengthen online security, challenges misconceptions about Signal and encryption, and warns about surveillance built into smart devices, including watches and televisions. For the latest tech news, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "BOTH BARRELS: With Maree Buscke & Rachel Stewart: Are Councils Forgetting Who They Work For?",
-        "url": "https://www.youtube.com/watch?v=DLvUKNGzngw",
-        "date_utc": "2026-12-15T13:01:53Z",
-        "summary": "In the final Both Barrels of 2026, Maree Buscke and Rachel Stewart examine council spending, escalating rates and deteriorating essential infrastructure. They question discretionary spending on arts, culture, climate advocacy and political causes while roads, water and footpaths are neglected. They also expose concerns about council accountability, ignored ratepayer feedback and unelected officials wielding influence. Discover more from Rachel on Substack and X"
-      },
-      {
-        "title": "THE WILMS REPORT: With Tim Wilms: Australia’s Crisis of Confidence as Cyber Attacks Mount",
-        "url": "https://www.youtube.com/watch?v=0vtqzfT39tw",
-        "date_utc": "2026-12-15T13:01:34Z",
-        "summary": "Maree Buscke speaks with Tim Wilms about Australia’s escalating cyber attacks, the government’s response and questions over security failures following the Bondi attack. They examine the first-year results of the under-16 social media ban, growing concerns over censorship and free speech, One Nation’s proposal for constitutional protections, plus the political fallout from Victoria’s election. Discover more from Tim at The Unshackled or find him on X"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Ctu President Sandra Grey On The Pike River Prosecution",
+        "url": "https://www.youtube.com/watch?v=Kd4cU9J5Smg",
+        "date_utc": "2026-12-17T05:24:43Z",
+        "summary": "CTU president Sandra Grey on the Pike River prosecution and why the CTU wants a Nat to be Workplace Minister"
+      },
+      {
+        "title": "The De-Extinction Biotech Company Wanting To Resurrect The Woolly Mammoth, Dodo & Moa In NZ",
+        "url": "https://www.youtube.com/watch?v=w6ZUn-VGMi0",
+        "date_utc": "2026-12-17T04:26:55Z",
+        "summary": "Nic Rawlence - Associate Professor & Director at Otago University Palaeogenetics Laboratory - The de-extinction biotech company wanting to resurrect the woolly mammoth, the dodo and the moa in NZ."
+      },
+      {
+        "title": "Animal Justice Party Wants Tougher Animal Cruelty Laws After Cow Electrocuted",
+        "url": "https://www.youtube.com/watch?v=rffWMBO1ink",
+        "date_utc": "2026-12-17T04:03:18Z",
+        "summary": "Danette Wereta, National Secretary of Animal Justice Party - The Animal Justice Party is calling for tougher animal cruelty laws following the cow that was electrocuted over 800 times."
+      },
+      {
+        "title": "Forestry Leaders Warn That 1260% Rates Hike Will Put Jobs At Risk",
+        "url": "https://www.youtube.com/watch?v=V4h-MhmQjRU",
+        "date_utc": "2026-12-17T02:47:34Z",
+        "summary": "Sean McBride, Chief Forest Officer at Juken NZ on Forestry leaders warning that a 1260% rates hike will put jobs at risk."
+      },
+      {
+        "title": "Jaqui Lane On The Latest From Oz - And A Turbulent Past Year",
+        "url": "https://www.youtube.com/watch?v=OPgp6yJjcg4",
+        "date_utc": "2026-12-17T02:45:55Z",
+        "summary": "Jaqui Lane on the latest from Oz - and a turbulent past year"
+      },
+      {
+        "title": "Nz First Mp Craig Stobo Casts An Eye Over Our Economy,",
+        "url": "https://www.youtube.com/watch?v=Z7jxixT0PTY",
+        "date_utc": "2026-12-17T02:41:26Z",
+        "summary": "NZ First MP Craig Stobo casts an eye over our economy, the latest RBNZ decision and next year's prospects"
+      },
       {
         "title": "David Seymour On RNZ Debt, Racial Bias In Healthcare Sector & Coalition Talks",
         "url": "https://www.youtube.com/watch?v=ktMNk-0zk-A",
@@ -272,45 +308,45 @@
         "url": "https://www.youtube.com/watch?v=H6v_cDL7NWM",
         "date_utc": "2026-12-16T01:38:08Z",
         "summary": "Local government is NZ's biggest threat to free speech & free thought"
-      },
-      {
-        "title": "Sean Plunket On Chris Luxon’s Delusional Negotiation Strategy",
-        "url": "https://www.youtube.com/watch?v=na35WjaeiVo",
-        "date_utc": "2026-12-16T00:00:53Z",
-        "summary": ""
-      },
-      {
-        "title": "Ron McLean From Kiwi Fertiliser Looks Back On 2026 In Farming",
-        "url": "https://www.youtube.com/watch?v=yS1V343LpFo",
-        "date_utc": "2026-12-15T23:26:24Z",
-        "summary": ""
-      },
-      {
-        "title": "Craig Woolliams On Another Year Touring India",
-        "url": "https://www.youtube.com/watch?v=7sDKvl-SFKg",
-        "date_utc": "2026-12-15T22:38:40Z",
-        "summary": "Craig Woolliams from Maharajah Tours on another year touring India."
-      },
-      {
-        "title": "Davina Smolders On Being Found Guilty In Far North Council Hearing",
-        "url": "https://www.youtube.com/watch?v=EQDynucPqsw",
-        "date_utc": "2026-12-15T22:15:07Z",
-        "summary": "Councillor Davina Smolders on being found guilty in Far North Council hearing."
-      },
-      {
-        "title": "Govt Launches $1.5 Million Grant To Help Poultry Farmers Guard Against Bird Flu",
-        "url": "https://www.youtube.com/watch?v=5Iq3GMzkM48",
-        "date_utc": "2026-12-15T04:53:38Z",
-        "summary": "Andrew Hoggard, Biosecurity Minister on the Government’s $1.5 million to help poultry farmers guard against bird flu."
-      },
-      {
-        "title": "Are Supermarkets ‘Clipping The Ticket’ With Christmas Food Appeals?",
-        "url": "https://www.youtube.com/watch?v=wDeDZL80LJ8",
-        "date_utc": "2026-12-15T04:22:01Z",
-        "summary": "Gemma Rasmussen, Head of research and advocacy at Consumer - Are supermarkets ‘clipping the ticket’ with Christmas food appeals?"
       }
     ],
     "opinions": [
+      {
+        "title": "Ctu President Sandra Grey On The Pike River Prosecution",
+        "url": "https://www.theplatform.kiwi/p/ctu-president-sandra-grey-on-the",
+        "date_utc": "2026-12-17T05:30:07Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Jaqui Lane On The Latest From Oz - And A Turbulent Past Year",
+        "url": "https://www.theplatform.kiwi/p/jaqui-lane-on-the-latest-from-oz",
+        "date_utc": "2026-12-17T04:15:25Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "The De-Extinction Biotech Company Wanting To Resurrect The Woolly Mammoth, Dodo & Moa In NZ",
+        "url": "https://www.theplatform.kiwi/p/the-de-extinction-biotech-company",
+        "date_utc": "2026-12-17T04:10:20Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Animal Justice Party Wants Tougher Animal Cruelty Laws After Cow Electrocuted",
+        "url": "https://www.theplatform.kiwi/p/animal-justice-party-wants-tougher",
+        "date_utc": "2026-12-17T03:48:02Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Leah Panapa - 17 December 2026",
+        "url": "https://www.theplatform.kiwi/p/leah-panapa-17-december-2026",
+        "date_utc": "2026-12-17T03:36:29Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Michael Laws - 17 November 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-17-november-2026-5bb",
+        "date_utc": "2026-12-17T02:13:47Z",
+        "summary": "Read more"
+      },
       {
         "title": "Nz First Mp Craig Stobo Casts An Eye Over Our Economy",
         "url": "https://www.theplatform.kiwi/p/nz-first-mp-craig-stobo-casts-an",
@@ -346,42 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/the-nema-cyber-security-hysteria",
         "date_utc": "2026-12-16T08:42:39Z",
         "summary": ""
-      },
-      {
-        "title": "Tinnitus Can Be Annoying Or Even Soul-Destroying, But There Is Hope!",
-        "url": "https://www.theplatform.kiwi/p/tinnitus-can-be-annoying-or-even",
-        "date_utc": "2026-12-16T04:41:25Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Hamilton’s Growing Cost Of Speed Bumps & Raised Pedestrian Crossings",
-        "url": "https://www.theplatform.kiwi/p/hamiltons-growing-cost-of-speed-bumps",
-        "date_utc": "2026-12-16T03:46:55Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Leah Panapa - 16 December 2026",
-        "url": "https://www.theplatform.kiwi/p/leah-panapa-16-december-2026",
-        "date_utc": "2026-12-16T03:23:07Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Hobson's Pledge Founder Don Brash On The Extraordinary Power Gifted To The Waitangi Tribunal",
-        "url": "https://www.theplatform.kiwi/p/hobsons-pledge-founder-don-brash",
-        "date_utc": "2026-12-16T02:10:05Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Modern Parenting Is Tough But It Needn't Be That Hard",
-        "url": "https://www.theplatform.kiwi/p/modern-parenting-is-tough-but-its",
-        "date_utc": "2026-12-16T02:04:39Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "Michael Laws - 16 December 2026",
-        "url": "https://www.theplatform.kiwi/p/michael-laws-16-december-2026",
-        "date_utc": "2026-12-16T02:00:59Z",
-        "summary": "Read more"
       }
     ]
   },
@@ -396,7 +396,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-16T21:09:16Z"
+      "newest_utc": "2026-12-17T05:46:26Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
@@ -414,25 +414,25 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-16T21:09:16Z"
+      "newest_utc": "2026-12-17T05:46:26Z"
     },
     "rcr youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-16T13:02:09Z"
+      "newest_utc": "2026-12-17T07:00:44Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-17T00:25:12Z"
+      "newest_utc": "2026-12-17T05:24:43Z"
     },
     "platform opinions": {
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-17T01:38:13Z"
+      "newest_utc": "2026-12-17T05:30:07Z"
     }
   }
 }
