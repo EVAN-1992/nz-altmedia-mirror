@@ -1,8 +1,32 @@
 {
-  "generated_utc": "2026-12-17T17:58:04Z",
+  "generated_utc": "2026-12-17T22:16:52Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
+      {
+        "title": "Government by chief of staff",
+        "url": "https://realitycheck.radio/government-by-chief-of-staff/",
+        "date_utc": "2026-12-17T21:48:34Z",
+        "summary": "by Rodney Hide Prime Minister Christopher Luxon told Mike Hosking […]"
+      },
+      {
+        "title": "MEAGAN’S TOP PICKS: From Japan to RCR’s Road Trip Around NZ",
+        "url": "https://realitycheck.radio/episodes/meagans-top-picks-from-japan-to-rcrs-road-trip-around-nz/",
+        "date_utc": "2026-12-17T20:48:17Z",
+        "summary": ""
+      },
+      {
+        "title": "RACHEL’S TOP PICKS OF 2026: A Year of Laughter and Calling Out the Madness",
+        "url": "https://realitycheck.radio/episodes/rachels-top-picks-of-2026-a-year-of-laughter-and-calling-out-the-madness/",
+        "date_utc": "2026-12-17T20:15:12Z",
+        "summary": ""
+      },
+      {
+        "title": "NATALIE’S TOP PICKS OF 2026: Celebrating a Year of Truth, Wellbeing & Connection",
+        "url": "https://realitycheck.radio/episodes/natalies-top-picks-of-2026-celebrating-a-year-of-truth-wellbeing-connection/",
+        "date_utc": "2026-12-17T19:28:41Z",
+        "summary": ""
+      },
       {
         "title": "Luxon and what public servants?",
         "url": "https://realitycheck.radio/luxon-and-what-public-servants/",
@@ -94,34 +118,10 @@
         "summary": ""
       },
       {
-        "title": "RIDING SHOTGUN: NZ Local Government Reform: Auckland Councillor’s Woke Defiance Exposed",
-        "url": "https://realitycheck.radio/episodes/riding-shotgun-nz-local-government-reform-auckland-councillors-woke-defiance-exposed/",
-        "date_utc": "2026-12-16T20:38:23Z",
-        "summary": ""
-      },
-      {
         "title": "RIDING SHOTGUN: With Rachel Stewart: Xmas and Assorted Nuts",
         "url": "https://realitycheck.radio/episodes/riding-shotgun-with-rachel-stewart-xmas-and-assorted-nuts/",
         "date_utc": "2026-12-16T20:16:34Z",
-        "summary": ""
-      },
-      {
-        "title": "FEARGUS O’CONNOR GREENWOOD: Author: The Spiritual Battle Behind the Digital Age",
-        "url": "https://realitycheck.radio/episodes/feargus-oconnor-greenwood-author-the-spiritual-battle-behind-the-digital-age/",
-        "date_utc": "2026-12-16T20:01:33Z",
-        "summary": ""
-      },
-      {
-        "title": "Why the Proposed Government Cannot Work",
-        "url": "https://realitycheck.radio/why-the-proposed-government-cannot-work/",
-        "date_utc": "2026-12-16T03:55:01Z",
-        "summary": "by Rodney Hide Qiulae Wong’s State of the Nation speech […]"
-      },
-      {
-        "title": "Here Comes 2027",
-        "url": "https://realitycheck.radio/here-comes-2027/",
-        "date_utc": "2026-12-16T00:12:36Z",
-        "summary": "by Simon O’Connor How on earth it is almost Christmas […]"
+        "summary": "Rachel Stewart shares her personal dislike of Christmas, questioning the pressure to conform to its commercialism, forced cheerfulness and expectations of family togetherness. She reflects on the stress, loneliness and sense of not belonging that the festive season can bring, arguing that it's perfectly okay to opt out and do things differently without [...] The post RIDING SHOTGUN: With Rachel Stewart: Xmas and Assorted Nuts appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
@@ -220,7 +220,7 @@
   "the_platform_nz": {
     "youtube": [
       {
-        "title": "Ctu President Sandra Grey On The Pike River Prosecution",
+        "title": "CTU President Sandra Grey On The Pike River Prosecution",
         "url": "https://www.youtube.com/watch?v=Kd4cU9J5Smg",
         "date_utc": "2026-12-17T05:24:43Z",
         "summary": "CTU president Sandra Grey on the Pike River prosecution and why the CTU wants a Nat to be Workplace Minister"
@@ -312,7 +312,19 @@
     ],
     "opinions": [
       {
-        "title": "Ctu President Sandra Grey On The Pike River Prosecution",
+        "title": "Chris Lynch Highlights A Great Year For Christchurch",
+        "url": "https://www.theplatform.kiwi/p/chris-lynch-highlights-a-great-year",
+        "date_utc": "2026-12-17T22:07:05Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "Sean Plunket - 18 December 2026",
+        "url": "https://www.theplatform.kiwi/p/sean-plunket-18-december-2026",
+        "date_utc": "2026-12-17T21:34:53Z",
+        "summary": "Read more"
+      },
+      {
+        "title": "CTU President Sandra Grey On The Pike River Prosecution",
         "url": "https://www.theplatform.kiwi/p/ctu-president-sandra-grey-on-the",
         "date_utc": "2026-12-17T05:30:07Z",
         "summary": "Read more"
@@ -370,18 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/bernie-monk-on-manslaughter-charges",
         "date_utc": "2026-12-16T22:46:36Z",
         "summary": "Read more"
-      },
-      {
-        "title": "Sean Plunket - 17 December 2026",
-        "url": "https://www.theplatform.kiwi/p/sean-plunket-17-december-2026",
-        "date_utc": "2026-12-16T21:24:10Z",
-        "summary": "Read more"
-      },
-      {
-        "title": "The Nema Cyber-Security Hysteria - Remind You Of Anything?",
-        "url": "https://www.theplatform.kiwi/p/the-nema-cyber-security-hysteria",
-        "date_utc": "2026-12-16T08:42:39Z",
-        "summary": ""
       }
     ]
   },
@@ -396,19 +396,19 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-17T05:46:26Z"
+      "newest_utc": "2026-12-17T21:48:34Z"
     },
     "rcr wp-json episodes": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-16T23:06:11Z"
+      "newest_utc": "2026-12-17T20:48:17Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-16T23:06:11Z"
+      "newest_utc": "2026-12-17T20:48:17Z"
     },
     "rcr article rss": {
       "ok": true,
@@ -432,7 +432,7 @@
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-17T05:30:07Z"
+      "newest_utc": "2026-12-17T22:07:05Z"
     }
   }
 }
