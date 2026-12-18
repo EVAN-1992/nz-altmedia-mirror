@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T13:02:59Z",
+  "generated_utc": "2026-12-18T19:51:29Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,18 @@
     ],
     "youtube": [
       {
+        "title": "HOT TUB WITH PAUL & RODNEY: A Brush With Death Changed Everything",
+        "url": "https://www.youtube.com/watch?v=wmcE9nUo6ps",
+        "date_utc": "2026-12-18T13:05:01Z",
+        "summary": "In a deeply personal conversation, Paul Brennan speaks with Rodney Hide about his recent life-threatening medical emergency, recovery and the profound impact it has had on his outlook. They explore vulnerability, spirituality, the importance of human connection and the growing fragmentation of society following Covid. Listen to Paul’s Brennan Barometer explaining what happened"
+      },
+      {
+        "title": "A POLITICAL AGENDA: With Alia Bland & Rachel Stewart: The Year RCR Made Its Mark",
+        "url": "https://www.youtube.com/watch?v=9w5t5kHENV0",
+        "date_utc": "2026-12-18T13:04:26Z",
+        "summary": "Maree Buscke, Rachel Stewart and Alia Bland reflect on RCR’s growing influence, the Vote Smart campaign and the issues that shaped 2026. They discuss mainstream media recognition, political accountability, digital ID, local government, social media restrictions and the challenges facing families. Looking ahead to 2027, they consider the possibility of another election and why grassroots engagement and open debate matter more than ever. For election news that matters, get RCR Bites FREE every weekday To find out everything about the Vote Smart campaign"
+      },
+      {
         "title": "CHANTELLE BAKER: Independent Journalist: State Funded Media Coverage of TOP’s Policies",
         "url": "https://www.youtube.com/shorts/-yaUa324-6U",
         "date_utc": "2026-12-18T13:02:39Z",
@@ -202,23 +214,17 @@
         "url": "https://www.youtube.com/watch?v=XWllKndY7PE",
         "date_utc": "2026-12-17T13:02:08Z",
         "summary": "Alistair Harding speaks with author Feargus O’Connor Greenwood about his new book Spiritual War: Tales of the Unexpected, exploring the battle between light and darkness and its implications for humanity. They examine how technology, AI, social media and transhumanism could threaten human spirituality, consciousness and free will. For Feargus’ books Check out Alistair’s Planet of the Robots trailer"
-      },
-      {
-        "title": "LIFE IS MENTAL: Meagan McNamara with Jen Bainbridge: Can Legacy Media Really Claim To Be Unbiased?",
-        "url": "https://www.youtube.com/watch?v=5bgfogajocw",
-        "date_utc": "2026-12-17T13:01:34Z",
-        "summary": "Meagan McNamara catches up with Jen Bainbridge, starting with the latest Hilton-Rothschild social media saga and the public’s continued interest in the Epstein files. They look back at a big year for RCR, discuss media bias and Meagan’s experience challenging claims of impartiality at the 2024 DocEdge festival. They also examine political accountability, unanswered questions surrounding Covid decisions and share Christmas wishes with RCR supporters. For more information: For news that matters, get RCR Bites FREE every weekday Life is Mental | Beauty Trends or Media Distraction? The Fourth Estate with Brynn Neilson | MSM Bias and the Rise of the Fifth Estate Find out everything about the Vote Smart campaign Alia Bland & Katie Ashby Koppens | What Officials Knew About Myocarditis Risk for Teens Chris Lynch Media | STUFF reporter accuses documentary of disinformation without seeing it"
-      },
-      {
-        "title": "RODNEY’S TOP PICKS OF 2026: The Election Campaign That Made History",
-        "url": "https://www.youtube.com/shorts/k6QT8MJJn_s",
-        "date_utc": "2026-12-17T13:01:26Z",
-        "summary": "Rodney Hide wishes RCR listeners a Merry Christmas, reflecting on reaching 70 and the importance of family and faith. He looks back on the year’s highlights, particularly the election coverage and the successful overhang strategy campaign, which he describes as the greatest campaign he has witnessed. To catch up: RCR Webinar | Politics & The State of Our Nation – Your Questions, Our Answers RCR Webinars | Politics & The State of Our Nation (Part 2) Find out everything about the Vote Smart campaign For election news that matters, get RCR Bites FREE every weekday"
       }
     ]
   },
   "the_platform_nz": {
     "youtube": [
+      {
+        "title": "Christine Rankin Reflects On Events & Politics From 2026",
+        "url": "https://www.youtube.com/watch?v=4wC8AY3vzWw",
+        "date_utc": "2026-12-18T19:31:14Z",
+        "summary": ""
+      },
       {
         "title": "Ashley Church - The Good, The Bad, The Totally Ugly & The Hung Parliament: 2026 In Review",
         "url": "https://www.youtube.com/watch?v=2fuBzfPXG-8",
@@ -238,10 +244,10 @@
         "summary": "Highlight of the Year 2026: The Platform's family"
       },
       {
-        "title": "Taxpaters' Union's Jordan Williams On The Mp Perk-Busting Crusade",
+        "title": "Taxpayers' Union's Jordan Williams On The MP Perk-Busting Crusade",
         "url": "https://www.youtube.com/watch?v=yiZhYo-9HSo",
         "date_utc": "2026-12-18T01:41:15Z",
-        "summary": "Taxpaters' Union's Jordan Williams on the MP perk-busting crusade"
+        "summary": ""
       },
       {
         "title": "Cr John Watson And His Demand That Mayor Brown Resign Forthwith",
@@ -302,12 +308,6 @@
         "url": "https://www.youtube.com/watch?v=rffWMBO1ink",
         "date_utc": "2026-12-17T04:03:18Z",
         "summary": "Danette Wereta, National Secretary of Animal Justice Party - The Animal Justice Party is calling for tougher animal cruelty laws following the cow that was electrocuted over 800 times."
-      },
-      {
-        "title": "Forestry Leaders Warn That 1260% Rates Hike Will Put Jobs At Risk",
-        "url": "https://www.youtube.com/watch?v=V4h-MhmQjRU",
-        "date_utc": "2026-12-17T02:47:34Z",
-        "summary": "Sean McBride, Chief Forest Officer at Juken NZ on Forestry leaders warning that a 1260% rates hike will put jobs at risk."
       }
     ],
     "opinions": [
@@ -342,7 +342,7 @@
         "summary": "Read more"
       },
       {
-        "title": "Taxpaters' Union's Jordan Williams On The Mp Perk-Busting Crusade",
+        "title": "Taxpayers' Union's Jordan Williams On The Mp Perk-Busting Crusade",
         "url": "https://www.theplatform.kiwi/p/taxpaters-unions-jordan-williams",
         "date_utc": "2026-12-18T01:42:01Z",
         "summary": "Read more"
@@ -420,13 +420,13 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-18T13:02:39Z"
+      "newest_utc": "2026-12-18T13:05:01Z"
     },
     "platform youtube": {
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-18T03:33:35Z"
+      "newest_utc": "2026-12-18T19:31:14Z"
     },
     "platform opinions": {
       "ok": true,
