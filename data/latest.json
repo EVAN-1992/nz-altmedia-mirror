@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T05:38:40Z",
+  "generated_utc": "2026-12-18T13:02:59Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,60 @@
     ],
     "youtube": [
       {
+        "title": "CHANTELLE BAKER: Independent Journalist: State Funded Media Coverage of TOP’s Policies",
+        "url": "https://www.youtube.com/shorts/-yaUa324-6U",
+        "date_utc": "2026-12-18T13:02:39Z",
+        "summary": "An investigation into 280 RNZ and TVNZ stories found that just 25% of Opportunities Party coverage focused on policy, compared with an average of 50% for four other major parties. Discover more from Chantelle on X , Facebook and Instagram"
+      },
+      {
+        "title": "MATT SHELTON: NZDSOS Representative: Doctors Still Paying the Price Five Years On",
+        "url": "https://www.youtube.com/watch?v=ByOFyf3Kp6I",
+        "date_utc": "2026-12-18T13:02:38Z",
+        "summary": "Maree Buscke speaks with Dr Matt Shelton of NZDSOS about his lengthy Medical Council disciplinary proceedings and the implications for doctors’ freedom to speak out. Five years on from the Covid response, they discuss the Royal Commission, accountability within the medical profession, concerns about the health system and the need to rethink preventative healthcare. Discover more from NZDSOS"
+      },
+      {
+        "title": "NICOLE MCKEE: ACT Party Deputy Leader: Coalition Talks Hit Crunch Time",
+        "url": "https://www.youtube.com/watch?v=u9v8E5RDJOM",
+        "date_utc": "2026-12-18T13:02:12Z",
+        "summary": "Talking with Maree Buscke, ACT Deputy Leader Nicole McKee discusses coalition negotiations, warning that a lengthy caretaker government would be unacceptable. She addresses growing cyber security threats, the protection of firearms licensing data, ACT’s opposition to current climate commitments and accountability over the Mount Maunganui tragedy. Discover more from Nicole McKee or find her on Facebook For election news that matters, get RCR Bites FREE every weekday"
+      },
+      {
+        "title": "MEAGAN’S TOP PICKS: From Japan to RCR’s Road Trip Around NZ",
+        "url": "https://www.youtube.com/shorts/R22tev47Xow",
+        "date_utc": "2026-12-18T13:01:19Z",
+        "summary": "Meagan reflects on her RCR highlights of 2026, including interviewing Del Bigtree in Japan, meeting singer Sharlene Taylor-Giles on the RCR road trip and helping organise high-profile interviews. She also celebrates her work on Life is Mental, challenging media bias and holding legacy media to account. Catch up on these interviews: Del Bigtree Michael Campbell Reiner Fuellmich Fiona Rose Diamond Shesa DJ (Sharlene Taylor-Giles) Life is Mental | Beauty Trends or Media Distraction?"
+      },
+      {
+        "title": "RACHEL’S TOP PICKS OF 2026: A Year of Laughter and Calling Out the Madness",
+        "url": "https://www.youtube.com/watch?v=dcyUjTXR6YY",
+        "date_utc": "2026-12-18T13:01:08Z",
+        "summary": "Rachel Stewart reflects on her year at RCR, thanking listeners for embracing her straight-shooting style on Riding Shotgun. She highlights her favourite episode, When Journalism Lost Its Way, We All Did , and celebrates the success of Both Barrels, created with Maree Buscke. Catch up on these shows: Riding Shotgun When Journalism Lost It’s Way We All Did Both Barrels"
+      },
+      {
+        "title": "NATALIE’S TOP PICKS OF 2026: Celebrating a Year of Truth, Wellbeing & Connection",
+        "url": "https://www.youtube.com/shorts/yc_0nADtif0",
+        "date_utc": "2026-12-18T13:00:36Z",
+        "summary": "Natalie Cutler-Welch thanks viewers, supporters, foundation members and guests for an incredible year on Up Your Brave. She reflects on the success of her lifestyle webinars, highlighting health and wellbeing discussions with Karen Creighton, and looks forward to welcoming Bruce Lipton back for a third appearance in 2027. Catch up on these interviews: Karen Creighton Bruce Lipton RCR webinars"
+      },
+      {
+        "title": "The Nats couldn't do the math before the election, and now the media can't do the math after the...",
+        "url": "https://www.youtube.com/shorts/IrkR8a51SNo",
+        "date_utc": "2026-12-18T07:00:32Z",
+        "summary": "\"The Nats couldn't do the math before the election, and now the media can't do the math after the election.\" - Ro Edge TOP has seven seats. NZ First has twelve. Yet Ro Edge says the media keeps portraying the smaller party as the kingmaker! Is the media genuinely confused about who holds the power, or deliberately trying to make TOP look more influential than Winston Peters? 🎥 Watch here: https://rcr.media/episodes/the-fourth-estate-with-ro-edge-joshua-riley-mainstream-medias-credibility-crisis #RCRMedia #TheFourthEstate"
+      },
+      {
+        "title": "\"Is this saving lives? That's the million dollar question.\" - Joel Rowlands, Former TOP Candidate",
+        "url": "https://www.youtube.com/shorts/YeO88M7LY8Q",
+        "date_utc": "2026-12-18T06:30:38Z",
+        "summary": "\"Is this saving lives? That's the million dollar question.\" - Joel Rowlands, Former TOP Candidate and Medically Prescribed Cannabis User With police training costs, drug-detection fines and penalties for refusing tests, Joel Rowlands questions whether the programme is achieving its most important purpose. If roadside testing detects drugs but can't establish impairment, how should we measure whether it's genuinely making New Zealand roads safer? 🎥 Watch here: https://rcr.media/episodes/joel-rowlands-former-top-candidate-and-medically-prescribed-cannabis-user-targeting-drivers-or-punishing-patients #RCRMedia"
+      },
+      {
+        "title": "He was so burnt by what happened in 2017 and the subsequent result in 2020 that he would never do...",
+        "url": "https://www.youtube.com/shorts/UNIf1srvaU4",
+        "date_utc": "2026-12-18T05:49:32Z",
+        "summary": "\"He was so burnt by what happened in 2017 and the subsequent result in 2020 that he would never do that again for whatever time he's got left in Parliament.\" - Ashley Church, Political Commentator Ashley Church doubts Winston Peters would risk another Labour coalition, especially with right-leaning NZ First MPs like Alfred Ngaro, Michael Laws and Taine Randell potentially making such a deal even harder to swallow. Is Winston's increasingly right-wing caucus the biggest insurance policy against another Labour government deal? 🎥 Watch here: https://rcr.media/episodes/ashley-church-political-commentator-is-luxons-leadership-on-borrowed-time #RCRMedia"
+      },
+      {
         "title": "Who Really Holds the Power in New Zealand?",
         "url": "https://www.youtube.com/watch?v=1omcn8QaBpA",
         "date_utc": "2026-12-18T03:50:03Z",
@@ -160,60 +214,6 @@
         "url": "https://www.youtube.com/shorts/k6QT8MJJn_s",
         "date_utc": "2026-12-17T13:01:26Z",
         "summary": "Rodney Hide wishes RCR listeners a Merry Christmas, reflecting on reaching 70 and the importance of family and faith. He looks back on the year’s highlights, particularly the election coverage and the successful overhang strategy campaign, which he describes as the greatest campaign he has witnessed. To catch up: RCR Webinar | Politics & The State of Our Nation – Your Questions, Our Answers RCR Webinars | Politics & The State of Our Nation (Part 2) Find out everything about the Vote Smart campaign For election news that matters, get RCR Bites FREE every weekday"
-      },
-      {
-        "title": "RIDING SHOTGUN: With Rachel Stewart: Xmas and Assorted Nuts",
-        "url": "https://www.youtube.com/watch?v=Wjp1AtBy6mo",
-        "date_utc": "2026-12-17T13:01:09Z",
-        "summary": "Rachel Stewart shares her personal dislike of Christmas, questioning the pressure to conform to its commercialism, forced cheerfulness and expectations of family togetherness. She reflects on the stress, loneliness and sense of not belonging that the festive season can bring, arguing that it’s perfectly okay to opt out and do things differently without being judged. Ultimately, she believes kindness means respecting others’ choices, whether they embrace Christmas or not. Discover more from Rachel on Substack and X"
-      },
-      {
-        "title": "\"Because our letters were causing huge problems to employers everywhere.\" - Katie Ashby-Koppens",
-        "url": "https://www.youtube.com/shorts/Lclr1DS9yMI",
-        "date_utc": "2026-12-17T07:00:44Z",
-        "summary": "\"Because our letters were causing huge problems to employers everywhere.\" - Katie Ashby-Koppens, Head of Legal for VFF & RCR Katie Ashby-Koppens recalls an alleged DHB HR flowchart developed during the COVID mandates, which she says specifically referenced Voices for Freedom letters. Were these template letters exposing weaknesses in employers' processes, and could the latest Court of Appeal ruling bring those practices back under scrutiny? 🎥 Watch here: https://rcr.media/episodes/legal-hub-katie-ashby-koppens-covid-legal-victory-could-open-the-door-for-others #RCRMedia #LegalHub"
-      },
-      {
-        "title": "\"While we're distracted by all these daily hacks, the bigger hack is happening behind our backs\"",
-        "url": "https://www.youtube.com/shorts/eusmBcZw0XQ",
-        "date_utc": "2026-12-17T06:30:38Z",
-        "summary": "\"While we're distracted by all these daily hacks, the bigger hack is happening behind our backs\" - Professor Gehan Gunasekara, Auckland University Commercial Law Professor While cyberattacks dominate the headlines, Professor Gehan Gunasekara warns that companies like Meta are scraping enormous amounts of publicly available personal information to train AI. Are we so focused on criminal hackers that we're ignoring the much bigger threat to our privacy from Big Tech itself? 🎥 Watch here: https://rcr.media/episodes/gehan-gunasekara-auckland-university-commercial-law-professor-urgent-cyber-threat-protection-needed-for-infrastructure #RCRMedia"
-      },
-      {
-        "title": "And I think if you're going to do that, you also need to provide us some value by having a...",
-        "url": "https://www.youtube.com/shorts/vnyUzpKCYyE",
-        "date_utc": "2026-12-17T05:46:30Z",
-        "summary": "\"And I think if you're going to do that, you also need to provide us some value by having a referendum on the MMP system and the future of the Māori seats at the same time\" - Simon Angelo, Wealth Morning Investment Commentator Simon Angelo argues that if political instability forces another election, New Zealanders should also be asked to decide the future of MMP and the Māori electorates. Should a fresh election include referendums on both issues? 🎥 Watch here: https://rcr.media/episodes/money-talks-with-simon-angelo-the-economic-risks-of-political-uncertainty #RCRMedia #MoneyTalks"
-      },
-      {
-        "title": "RCR Wednesday Webinars - The Great Kiwiana Christmas BBQ",
-        "url": "https://www.youtube.com/watch?v=bbTZQjfx7sc",
-        "date_utc": "2026-12-17T04:24:14Z",
-        "summary": "Join Maree Buscke and Natalie Cutler-Welsh for a relaxed Kiwi-style Christmas celebration, with RCR hosts and contributors popping in throughout the evening. We look back on the year's highlights, share a few laughs, reflections, hopes and wishes for 2027. Plus, we celebrate the RCR community that makes it all happen. And that means YOU! Good company, Christmas cheer and summer BBQ vibes. What's not to love?"
-      },
-      {
-        "title": "MONEY TALKS: With Simon Angelo: The Economic Risks of Political Uncertainty",
-        "url": "https://www.youtube.com/watch?v=XncPFsXyf-M",
-        "date_utc": "2026-12-16T13:02:09Z",
-        "summary": "In the final Money Talks for 2026, Simon Angelo joins Maree Buscke to examine how political uncertainty is affecting investment, the housing market and the New Zealand dollar. They discuss MMP, the housing affordability divide, ideological politics, land taxes and universal basic income. Simon also questions Bitcoin’s long-term value and considers what 2027 could bring for the economy, depending on whether a stable government can be formed or another election is required. DISCLAIMER: The views and information shared on this show are for educational and informational purposes only. They do not constitute personalised financial, investment, tax, or legal advice. Listeners should seek guidance from a licensed financial professional who can provide advice based on their individual situation. Discover more from Simon at Wealth Morning"
-      },
-      {
-        "title": "ANDY GOWLAND-DOUGLAS: Neuroscience Practitioner: Rewiring Your Brain For Transformational Change",
-        "url": "https://www.youtube.com/watch?v=yrN7tvJlCmQ",
-        "date_utc": "2026-12-16T13:01:45Z",
-        "summary": "Natalie Cutler-Welch speaks with transformational leadership expert Andy Gowland-Douglas about how neuroscience can help people break old patterns, overcome stress and reshape their lives. Drawing on the work of Dr Joe Dispenza, Andy explains how conscious awareness, mental rehearsal, gratitude and controlled breathing can rewire neural pathways, reset the nervous system and create lasting change. For more information: Discover more from at Te Wahine Toa and Andy Gowland-Douglas Check out Neuro Change Solutions and Dr Joe Dispenza"
-      },
-      {
-        "title": "MAREE’S MUSINGS: The Most Important Question",
-        "url": "https://www.youtube.com/watch?v=HNgCAn9LgGc",
-        "date_utc": "2026-12-16T13:01:27Z",
-        "summary": "Maree Buscke criticises TVNZ for reporting overcrowded neonatal units without investigating why demand is rising despite fewer babies being born. She highlights increases in registered neonatal cases and respiratory support, questioning possible contributing factors, including maternal health, clinical practices and covid vaccination during pregnancy."
-      },
-      {
-        "title": "ALISTAIR’S TOP PICKS OF 2026: Climate Modelling and Bureaucratic Battles",
-        "url": "https://www.youtube.com/watch?v=QlJmX8FtG-g",
-        "date_utc": "2026-12-16T13:01:08Z",
-        "summary": "Alistair Harding revisits three standout interviews, highlighting challenges to climate modelling and predictions with scientists Detlef van Vuuren and Roger Pielke Jr, and Dr Sam Bailey’s battle with the Medical Council following her criticism during COVID. He reflects on the importance of questioning accepted narratives, defending free speech and supporting independent voices. Catch up on these interviews: Roger Pielke Jr Dr Sam Bailey Detlef van Vuuren"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-18T03:50:03Z"
+      "newest_utc": "2026-12-18T13:02:39Z"
     },
     "platform youtube": {
       "ok": true,
