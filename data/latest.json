@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T19:51:29Z",
+  "generated_utc": "2026-12-19T00:42:46Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -312,6 +312,12 @@
     ],
     "opinions": [
       {
+        "title": "Michael Laws - 18 November 2026",
+        "url": "https://www.theplatform.kiwi/p/michael-laws-18-november-2026-2d7",
+        "date_utc": "2026-12-18T21:32:10Z",
+        "summary": "Read more"
+      },
+      {
         "title": "Christine Rankin Reflects On Events & Politics From 2026",
         "url": "https://www.theplatform.kiwi/p/christine-rankin-reflects-on-events",
         "date_utc": "2026-12-18T03:33:03Z",
@@ -376,12 +382,6 @@
         "url": "https://www.theplatform.kiwi/p/bob-mccoskrie-on-another-year-of",
         "date_utc": "2026-12-17T22:26:55Z",
         "summary": "Read more"
-      },
-      {
-        "title": "Chris Lynch Highlights A Great Year For Christchurch",
-        "url": "https://www.theplatform.kiwi/p/chris-lynch-highlights-a-great-year",
-        "date_utc": "2026-12-17T22:07:05Z",
-        "summary": "Read more"
       }
     ]
   },
@@ -432,7 +432,7 @@
       "ok": true,
       "error": null,
       "items": 12,
-      "newest_utc": "2026-12-18T03:33:03Z"
+      "newest_utc": "2026-12-18T21:32:10Z"
     }
   }
 }
