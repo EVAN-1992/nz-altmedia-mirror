@@ -1,127 +1,127 @@
 {
-  "generated_utc": "2026-12-19T00:42:46Z",
+  "generated_utc": "2026-12-19T09:26:52Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
       {
+        "title": "NAOMI BROCKWELL: Privacy’s Last Stand: Can Society Protect the Weak From Power?",
+        "url": "https://realitycheck.radio/episodes/naomi-brockwell-privacys-last-stand-can-society-protect-the-weak-from-power/",
+        "date_utc": "2026-12-19T09:20:14Z",
+        "summary": ""
+      },
+      {
+        "title": "STEVEN SYKES: Tech-Free Christmas: Ditch the Smart Devices Before They Ditch Your Privacy",
+        "url": "https://realitycheck.radio/episodes/steven-sykes-tech-free-christmas-ditch-the-smart-devices-before-they-ditch-your-privacy/",
+        "date_utc": "2026-12-19T09:19:51Z",
+        "summary": ""
+      },
+      {
+        "title": "KATIE ASHBY-KOPPENS: NZ Vaccine Mandate Fallout: Fired, Fought Back, and Won",
+        "url": "https://realitycheck.radio/episodes/katie-ashby-koppens-nz-vaccine-mandate-fallout-fired-fought-back-and-won/",
+        "date_utc": "2026-12-19T09:19:43Z",
+        "summary": ""
+      },
+      {
+        "title": "NICOLE MCKEE: NZ Coalition Crisis: ACT Party Braces for Another Election Showdown",
+        "url": "https://realitycheck.radio/episodes/nicole-mckee-nz-coalition-crisis-act-party-braces-for-another-election-showdown/",
+        "date_utc": "2026-12-19T09:17:47Z",
+        "summary": ""
+      },
+      {
+        "title": "RO EDGE & JOSHUA RILEY: NZ Media’s Kingmaker Myth: Is New Zealand First Being Overhyped?",
+        "url": "https://realitycheck.radio/episodes/ro-edge-joshua-riley-nz-medias-kingmaker-myth-is-new-zealand-first-being-overhyped/",
+        "date_utc": "2026-12-19T09:16:36Z",
+        "summary": ""
+      },
+      {
+        "title": "KATIE ASHBY-KOPPENS: NZ Employment Law Wins: Health New Zealand’s Courtroom Losing Streak Exposed",
+        "url": "https://realitycheck.radio/episodes/katie-ashby-koppens-nz-employment-law-wins-health-new-zealands-courtroom-losing-streak-exposed/",
+        "date_utc": "2026-12-19T09:16:32Z",
+        "summary": ""
+      },
+      {
+        "title": "JOEL ROWLANDS: Drug Testing on Roads: Is NZ Policing Saving Lives or Chasing Revenue?",
+        "url": "https://realitycheck.radio/episodes/joel-rowlands-drug-testing-on-roads-is-nz-policing-saving-lives-or-chasing-revenue/",
+        "date_utc": "2026-12-19T09:16:18Z",
+        "summary": ""
+      },
+      {
+        "title": "NAOMI BROCKWELL: Privacy’s Last Stand: Are We Sleepwalking Into an AI Surveillance State?",
+        "url": "https://realitycheck.radio/episodes/naomi-brockwell-privacys-last-stand-are-we-sleepwalking-into-an-ai-surveillance-state/",
+        "date_utc": "2026-12-19T09:15:56Z",
+        "summary": ""
+      },
+      {
+        "title": "KATHRYN ENNIS-CARTER: NZ Funding Unveiled: $10M to Mana Whenua — But Why?",
+        "url": "https://realitycheck.radio/episodes/kathryn-ennis-carter-nz-funding-unveiled-10m-to-mana-whenua-but-why/",
+        "date_utc": "2026-12-19T09:15:37Z",
+        "summary": ""
+      },
+      {
+        "title": "ASHLEY CHURCH: NZ Kingmaker Debate: Does Peters Really Control His Own Caucus?",
+        "url": "https://realitycheck.radio/episodes/ashley-church-nz-kingmaker-debate-does-peters-really-control-his-own-caucus/",
+        "date_utc": "2026-12-19T09:15:16Z",
+        "summary": ""
+      },
+      {
+        "title": "KATIE ASHBY-KOPPENS: NZ DHB Flowchart Scandal: The Letter They Said to Ignore",
+        "url": "https://realitycheck.radio/episodes/katie-ashby-koppens-nz-dhb-flowchart-scandal-the-letter-they-said-to-ignore/",
+        "date_utc": "2026-12-19T09:15:03Z",
+        "summary": ""
+      },
+      {
+        "title": "KATIE ASHBY-KOPPENS: Government Overreach Unveiled: Are NZ’s Pandemic Mandates Setting Dangerous Precedents?",
+        "url": "https://realitycheck.radio/episodes/katie-ashby-koppens-government-overreach-unveiled-are-nzs-pandemic-mandates-setting-dangerous-precedents/",
+        "date_utc": "2026-12-19T09:14:42Z",
+        "summary": ""
+      },
+      {
+        "title": "LIFE IS MENTAL: UK Age Verification Crackdown: Digital ID and Election Chaos Ahead?",
+        "url": "https://realitycheck.radio/episodes/life-is-mental-uk-age-verification-crackdown-digital-id-and-election-chaos-ahead/",
+        "date_utc": "2026-12-19T09:14:14Z",
+        "summary": ""
+      },
+      {
+        "title": "STEVEN SYKES: Apple Watch AI Ears: Is Siri Now Listening to Your Every Word?",
+        "url": "https://realitycheck.radio/episodes/steven-sykes-apple-watch-ai-ears-is-siri-now-listening-to-your-every-word/",
+        "date_utc": "2026-12-19T09:13:40Z",
+        "summary": ""
+      },
+      {
+        "title": "SIMON ANGELO: NZ Election Costs: Is It Time to Ditch MMP for Good?",
+        "url": "https://realitycheck.radio/episodes/simon-angelo-nz-election-costs-is-it-time-to-ditch-mmp-for-good/",
+        "date_utc": "2026-12-19T09:13:36Z",
+        "summary": ""
+      },
+      {
         "title": "HOT TUB WITH PAUL & RODNEY: A Brush With Death Changed Everything",
         "url": "https://realitycheck.radio/episodes/hot-tub-with-paul-rodney-a-brush-with-death-changed-everything/",
         "date_utc": "2026-12-18T03:40:17Z",
-        "summary": ""
+        "summary": "In a deeply personal conversation, Paul Brennan speaks with Rodney Hide about his recent life-threatening medical emergency, recovery and the profound impact it has had on his outlook. They explore vulnerability, spirituality, the importance of human connection and the growing fragmentation of society following Covid. Listen to Paul's Brennan Barometer explaining what happened [...] The post HOT TUB WITH PAUL & RODNEY: A Brush With Death Changed Everything appeared first on Reality Check Radio ."
       },
       {
         "title": "CHANTELLE BAKER: Independent Journalist: State Funded Media Coverage of TOP’s Policies",
         "url": "https://realitycheck.radio/episodes/chantelle-baker-independent-journalist-state-funded-media-coverage-of-tops-policies/",
         "date_utc": "2026-12-18T03:39:54Z",
-        "summary": ""
+        "summary": "An investigation into 280 RNZ and TVNZ stories found that just 25% of Opportunities Party coverage focused on policy, compared with an average of 50% for four other major parties. Discover more from Chantelle on X, Facebook and Instagram The post CHANTELLE BAKER: Independent Journalist: State Funded Media Coverage of TOP’s Policies appeared first on Reality Check Radio ."
       },
       {
         "title": "A POLITICAL AGENDA: With Alia Bland & Rachel Stewart: The Year RCR Made Its Mark",
         "url": "https://realitycheck.radio/episodes/a-political-agenda-with-alia-bland-rachel-stewart-the-year-rcr-made-its-mark/",
         "date_utc": "2026-12-18T01:41:30Z",
-        "summary": ""
+        "summary": "Maree Buscke, Rachel Stewart and Alia Bland reflect on RCR’s growing influence, the Vote Smart campaign and the issues that shaped 2026. They discuss mainstream media recognition, political accountability, digital ID, local government, social media restrictions and the challenges facing families. Looking ahead to 2027, they consider the possibility of another election and [...] The post A POLITICAL AGENDA: With Alia Bland & Rachel Stewart: The Year RCR Made Its Mark appeared first on Reality Check Radio ."
       },
       {
         "title": "MATT SHELTON: NZDSOS Representative: Doctors Still Paying the Price Five Years On",
         "url": "https://realitycheck.radio/episodes/matt-shelton-nzdsos-representative-doctors-still-paying-the-price-five-years-on/",
         "date_utc": "2026-12-18T01:20:08Z",
-        "summary": ""
+        "summary": "Maree Buscke speaks with Dr Matt Shelton of NZDSOS about his lengthy Medical Council disciplinary proceedings and the implications for doctors’ freedom to speak out. Five years on from the Covid response, they discuss the Royal Commission, accountability within the medical profession, concerns about the health system and the need to rethink preventative [...] The post MATT SHELTON: NZDSOS Representative: Doctors Still Paying the Price Five Years On appeared first on Reality Check Radio ."
       },
       {
         "title": "NICOLE MCKEE: ACT Party Deputy Leader: Coalition Talks Hit Crunch Time",
         "url": "https://realitycheck.radio/episodes/nicole-mckee-act-party-deputy-leader-coalition-talks-hit-crunch-time/",
         "date_utc": "2026-12-18T01:18:30Z",
-        "summary": ""
-      },
-      {
-        "title": "Government by chief of staff",
-        "url": "https://realitycheck.radio/government-by-chief-of-staff/",
-        "date_utc": "2026-12-17T21:48:34Z",
-        "summary": "by Rodney Hide Prime Minister Christopher Luxon told Mike Hosking […]"
-      },
-      {
-        "title": "MEAGAN’S TOP PICKS: From Japan to RCR’s Road Trip Around NZ",
-        "url": "https://realitycheck.radio/episodes/meagans-top-picks-from-japan-to-rcrs-road-trip-around-nz/",
-        "date_utc": "2026-12-17T20:48:17Z",
-        "summary": ""
-      },
-      {
-        "title": "RACHEL’S TOP PICKS OF 2026: A Year of Laughter and Calling Out the Madness",
-        "url": "https://realitycheck.radio/episodes/rachels-top-picks-of-2026-a-year-of-laughter-and-calling-out-the-madness/",
-        "date_utc": "2026-12-17T20:15:12Z",
-        "summary": ""
-      },
-      {
-        "title": "NATALIE’S TOP PICKS OF 2026: Celebrating a Year of Truth, Wellbeing & Connection",
-        "url": "https://realitycheck.radio/episodes/natalies-top-picks-of-2026-celebrating-a-year-of-truth-wellbeing-connection/",
-        "date_utc": "2026-12-17T19:28:41Z",
-        "summary": ""
-      },
-      {
-        "title": "Luxon and what public servants?",
-        "url": "https://realitycheck.radio/luxon-and-what-public-servants/",
-        "date_utc": "2026-12-17T05:46:26Z",
-        "summary": "by Richard Prebble Christopher Luxon, with his Eveready Bunny optimism, […]"
-      },
-      {
-        "title": "The NZ Election Did Not Take Place",
-        "url": "https://realitycheck.radio/the-nz-election-did-not-take-place/",
-        "date_utc": "2026-12-17T03:46:15Z",
-        "summary": "by Nathan Smith Far too many people think that if […]"
-      },
-      {
-        "title": "CHRISTIAN WESTBROOK: Farmer, Researcher & Broadcaster: ‘Let’s Go Grow Food’: Building Alternatives to Vulnerable Supply Chains",
-        "url": "https://realitycheck.radio/episodes/christian-westbrook-farmer-researcher-broadcaster-lets-go-grow-food-building-alternatives-to-vulnerable-supply-chains/",
-        "date_utc": "2026-12-16T23:06:11Z",
-        "summary": ""
-      },
-      {
-        "title": "WEDNESDAY WEBINARS: The Great Kiwiana Christmas BBQ",
-        "url": "https://realitycheck.radio/episodes/wednesday-webinars-the-great-kiwiana-christmas-bbq/",
-        "date_utc": "2026-12-16T23:00:25Z",
-        "summary": ""
-      },
-      {
-        "title": "RODNEY’S TOP PICKS OF 2026: The Election Campaign That Made History",
-        "url": "https://realitycheck.radio/episodes/rodneys-top-picks-of-2026-the-election-campaign-that-made-history/",
-        "date_utc": "2026-12-16T22:04:25Z",
-        "summary": ""
-      },
-      {
-        "title": "Riding Shotgun – ep 74: Xmas and Assorted Nuts",
-        "url": "https://realitycheck.radio/riding-shotgun-ep-74-xmas-and-assorted-nuts/",
-        "date_utc": "2026-12-16T21:09:16Z",
-        "summary": "by Rachel Stewart Xmas and I don’t get along. Never […]"
-      },
-      {
-        "title": "LIFE IS MENTAL: Meagan McNamara with Jen Bainbridge: Can Legacy Media Really Claim To Be Unbiased?",
-        "url": "https://realitycheck.radio/episodes/life-is-mental-with-jen-bainbridge-meagan-mcnamara-can-legacy-media-really-claim-to-be-unbiased/",
-        "date_utc": "2026-12-16T20:47:53Z",
-        "summary": ""
-      },
-      {
-        "title": "WEBINAR – THE STATE OF OUR NATION pt 2: NZ Voting Apathy: Is Democracy Too Precious To Waste On Non-Voters?",
-        "url": "https://realitycheck.radio/episodes/webinar-the-state-of-our-nation-pt-2-nz-voting-apathy-is-democracy-too-precious-to-waste-on-non-voters/",
-        "date_utc": "2026-12-16T20:42:02Z",
-        "summary": ""
-      },
-      {
-        "title": "ASHLEY CHURCH: NZ Greens’ Coalition Dream: Can Ideology Survive the Political Reality?",
-        "url": "https://realitycheck.radio/episodes/ashley-church-nz-greens-coalition-dream-can-ideology-survive-the-political-reality/",
-        "date_utc": "2026-12-16T20:41:42Z",
-        "summary": ""
-      },
-      {
-        "title": "KATHRYN ENNIS-CARTER: NZ Council Secrets: 75% of Decisions Made Behind Closed Doors",
-        "url": "https://realitycheck.radio/episodes/kathryn-ennis-carter-nz-council-secrets-75-of-decisions-made-behind-closed-doors/",
-        "date_utc": "2026-12-16T20:41:26Z",
-        "summary": ""
-      },
-      {
-        "title": "RIDING SHOTGUN: With Rachel Stewart: Xmas and Assorted Nuts",
-        "url": "https://realitycheck.radio/episodes/riding-shotgun-with-rachel-stewart-xmas-and-assorted-nuts/",
-        "date_utc": "2026-12-16T20:16:34Z",
-        "summary": "Rachel Stewart shares her personal dislike of Christmas, questioning the pressure to conform to its commercialism, forced cheerfulness and expectations of family togetherness. She reflects on the stress, loneliness and sense of not belonging that the festive season can bring, arguing that it's perfectly okay to opt out and do things differently without [...] The post RIDING SHOTGUN: With Rachel Stewart: Xmas and Assorted Nuts appeared first on Reality Check Radio ."
+        "summary": "Talking with Maree Buscke, ACT Deputy Leader Nicole McKee discusses coalition negotiations, warning that a lengthy caretaker government would be unacceptable. She addresses growing cyber security threats, the protection of firearms licensing data, ACT’s opposition to current climate commitments and accountability over the Mount Maunganui tragedy. Discover more from Nicole McKee or find [...] The post NICOLE MCKEE: ACT Party Deputy Leader: Coalition Talks Hit Crunch Time appeared first on Reality Check Radio ."
       }
     ],
     "youtube": [
@@ -402,7 +402,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-18T03:40:17Z"
+      "newest_utc": "2026-12-19T09:20:14Z"
     },
     "rcr allepisodes rss": {
       "ok": true,
