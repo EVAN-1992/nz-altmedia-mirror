@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T01:35:13Z",
+  "generated_utc": "2026-12-24T10:42:36Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,18 @@
     ],
     "youtube": [
       {
+        "title": "🎄🕯️🎁 A Christmas message from Meagan McNamara!",
+        "url": "https://www.youtube.com/shorts/OhyXvJ0gCbc",
+        "date_utc": "2026-12-24T07:00:41Z",
+        "summary": "🎄🕯️🎁 A Christmas message from Meagan McNamara! Meagan thanks all the amazing people who contributed to RCR throughout the year, and looks forward to seeing where the wild ride takes us in 2027. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️ #RCRMedia"
+      },
+      {
+        "title": "🎄🕯️🎁 A Christmas message from Dr Matt Shelton of NZDSOS!",
+        "url": "https://www.youtube.com/shorts/lGfvURjXSk4",
+        "date_utc": "2026-12-24T06:30:39Z",
+        "summary": "🎄🕯️🎁 A Christmas message from Dr Matt Shelton of NZDSOS! Dr Matt thanks RCR for its journalism and for providing a platform for the medical freedom movement, and looks ahead to the important stories still to be told in 2027. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️ #RCRMedia"
+      },
+      {
         "title": "🎄🕯️🎁 A Christmas message from Jaspreet Boparai!",
         "url": "https://www.youtube.com/shorts/7QyECELCRSg",
         "date_utc": "2026-12-23T18:04:22Z",
@@ -202,18 +214,6 @@
         "url": "https://www.youtube.com/watch?v=qJIBfkvwsXc",
         "date_utc": "2026-12-21T05:15:41Z",
         "summary": "\"In late 2023 they received a letter from MFE advising them that the 8.5 climate planning scenario was already becoming implausible.\" - Kathryn Ennis-Carter, Council Watch Co-Host Kāpiti's coastal adaptation planning identified $2.6 BILLION in potential short-to-medium-term expenditure. Kathryn says the council was warned about the plausibility of its climate assumptions. If the projections were already being questioned, shouldn't the entire $2.6 billion planning estimate be put under the microscope? 🎥 Watch here: https://rcr.media/episodes/council-watch-special-is-your-council-hiding-how-it-spends-your-money #RCRMedia"
-      },
-      {
-        "title": "When you scan your rewards card or you interact with any of these programmes, associated with...",
-        "url": "https://www.youtube.com/shorts/OtNk4YC-iR0",
-        "date_utc": "2026-12-20T07:00:51Z",
-        "summary": "🇦🇺 \"When you scan your rewards card or you interact with any of these programmes, associated with that scan is all of your shopping habits, including the times and locations.\" - Paul Conlon, Author & Engineer 🇦🇺 Paul Conlon warns that loyalty programmes can track far more than your grocery bill. They can build a detailed picture of where, when and how you shop. Are those reward points really worth handing supermarkets (and third-parties) a detailed record of your everyday life? 🎥 Watch here: https://rcr.media/episodes/paul-conlon-author-engineer-the-privacy-risks-of-loyalty-programmes #RCRMedia"
-      },
-      {
-        "title": "\"Shame on you for never stopping to wonder what the immunological consequences might be\"",
-        "url": "https://www.youtube.com/shorts/wnfsGYjQ19Q",
-        "date_utc": "2026-12-20T06:45:29Z",
-        "summary": "\"Shame on you for never stopping to wonder what the immunological consequences might be\" - Dr Matt Shelton, NZDSOS Representative Five years on, Dr Matt Shelton isn't holding back. He questions why doctors aren't doing more to scrutinise the potential consequences of repeated COVID vaccination. Should doctors be expected to independently question the risks and benefits of every additional booster rather than relying solely on official guidance? 🎥 Watch here: https://rcr.media/episodes/matt-shelton-nzdsos-representative-doctors-still-paying-the-price-five-years-on #RCRMedia"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-23T18:04:22Z"
+      "newest_utc": "2026-12-24T07:00:41Z"
     },
     "platform youtube": {
       "ok": true,
