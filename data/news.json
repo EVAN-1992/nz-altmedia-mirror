@@ -1,13 +1,45 @@
 {
- "generated_utc": "2026-12-26T17:45:09Z",
+ "generated_utc": "2026-12-26T22:06:02Z",
  "note": "Headline feeds for the daily brief, newest first per feed. Google News rows carry the publishing outlet in `outlet`; their URLs are news.google.com redirects. Summaries are feed excerpts, not article text.",
  "sections": {
   "nz": [
    {
+    "title": "79-year-old Whangārei woman found safe after missing for days",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3370580/79-year-old-whangarei-woman-found-safe-after-missing-for-days",
+    "date_utc": "2026-12-26T20:50:14Z",
+    "summary": "Jenny Atunovic was transported to hospital as precaution once found as \"she had spent days in the elements\".",
+    "outlet": "RNZ National",
+    "feed": "RNZ National"
+   },
+   {
+    "title": "Flights cancelled as police respond to security incident at Auckland Airport",
+    "url": "https://www.rnz.co.nz/news/emergencies_local/3370968/flights-cancelled-as-police-respond-to-security-incident-at-auckland-airport",
+    "date_utc": "2026-12-26T20:32:43Z",
+    "summary": "At least five flights had been cancelled, while more than 20 had been delayed.",
+    "outlet": "RNZ National",
+    "feed": "RNZ National"
+   },
+   {
+    "title": "What it means to be a kaitiaki: The people embodying the world's most beautiful word",
+    "url": "https://www.rnz.co.nz/news/te-manu-korihi/3354255/what-it-means-to-be-a-kaitiaki-the-people-embodying-the-world-s-most-beautiful-word",
+    "date_utc": "2026-12-26T18:15:32Z",
+    "summary": "The people embodying the world’s most beautiful word.",
+    "outlet": "RNZ National",
+    "feed": "RNZ National"
+   },
+   {
+    "title": "Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained",
+    "url": "https://www.rnz.co.nz/news/emergency/3370145/live-hundreds-displaced-16-homes-destroyed-as-west-melton-fire-not-fully-contained",
+    "date_utc": "2026-12-26T18:02:07Z",
+    "summary": "West Melton residents were evacuated after the fire prepare to gather again on Sunday morning.",
+    "outlet": "RNZ National",
+    "feed": "RNZ National"
+   },
+   {
     "title": "West Melton fire will take 'possibly weeks' to control - Christopher Luxon",
     "url": "https://www.rnz.co.nz/news/emergency/3361170/west-melton-fire-will-take-possibly-weeks-to-control-christopher-luxon",
     "date_utc": "2026-12-26T17:26:34Z",
-    "summary": "The caretaker PM surveyed the damage from a helicopter on Saturday evening.",
+    "summary": "The caretaker PM visited the blaze site and witnessed the destruction during a helicopter flyover.",
     "outlet": "RNZ National",
     "feed": "RNZ National"
    },
@@ -16,14 +48,6 @@
     "url": "https://www.rnz.co.nz/news/emergencies_local/3364239/police-shoot-fugitive-dead-in-exchange-of-fire-near-warkworth",
     "date_utc": "2026-12-26T06:44:56Z",
     "summary": "“This incident was also incredibly distressing for members of the public and the attending officers, who are being provided the appropriate support.”",
-    "outlet": "RNZ National",
-    "feed": "RNZ National"
-   },
-   {
-    "title": "What it means to be a kaitiaki: The people embodying the world's most beautiful word",
-    "url": "https://www.rnz.co.nz/news/te-manu-korihi/3354255/what-it-means-to-be-a-kaitiaki-the-people-embodying-the-world-s-most-beautiful-word",
-    "date_utc": "2026-12-26T06:06:44Z",
-    "summary": "The people embodying the world’s most beautiful word.",
     "outlet": "RNZ National",
     "feed": "RNZ National"
    },
@@ -136,30 +160,6 @@
     "url": "https://www.rnz.co.nz/news/emergency/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
     "date_utc": "2026-12-25T11:28:36Z",
     "summary": "Fire and Emergency says they include firefighters and incident management staff, with additional crews taking over at daybreak for another full day of work.",
-    "outlet": "RNZ National",
-    "feed": "RNZ National"
-   },
-   {
-    "title": "Search underway for missing 79-year-old Whangārei woman Jenny Atunovic",
-    "url": "https://www.rnz.co.nz/news/emergency/3359607/search-underway-for-missing-79-year-old-whangarei-woman-jenny-atunovic",
-    "date_utc": "2026-12-25T08:39:16Z",
-    "summary": "Jenny Atunovic was reported missing from Whakapara and has not been seen since around 8pm yesterday.",
-    "outlet": "RNZ National",
-    "feed": "RNZ National"
-   },
-   {
-    "title": "Man arrested after pointing fake gun at passersby on Wellington's Willis Street",
-    "url": "https://www.rnz.co.nz/news/crime-and-justice/3359554/man-arrested-after-pointing-fake-gun-at-passersby-on-wellington-s-willis-street",
-    "date_utc": "2026-12-25T08:24:48Z",
-    "summary": "Police were called to reports of a man pointing what appeared to be a firearm at people on Willis Street about 3:20pm.",
-    "outlet": "RNZ National",
-    "feed": "RNZ National"
-   },
-   {
-    "title": "New Plymouth pet names give food for thought",
-    "url": "https://www.rnz.co.nz/news/community/3358567/new-plymouth-pet-names-give-food-for-thought",
-    "date_utc": "2026-12-25T02:37:50Z",
-    "summary": "Dog owners must've felt a little peckish when they registered their pooches in New Plymouth in 2026.",
     "outlet": "RNZ National",
     "feed": "RNZ National"
    },
@@ -300,6 +300,14 @@
     "feed": "RNZ Business"
    },
    {
+    "title": "Which businesses did not survive 2026?",
+    "url": "https://www.rnz.co.nz/news/business/3370204/which-businesses-did-not-survive-2026",
+    "date_utc": "2026-12-26T20:49:43Z",
+    "summary": "It was another tough year for a lot of businesses, particularly those in the service sector and retail.",
+    "outlet": "RNZ Business",
+    "feed": "RNZ Business"
+   },
+   {
     "title": "No timeframe for restoring New World, Pak'nSave sites after attempted hack",
     "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
     "date_utc": "2026-12-25T21:44:29Z",
@@ -420,12 +428,44 @@
     "feed": "RNZ Business"
    },
    {
-    "title": "Today is the busiest day to fly this summer - how you can make it easier",
-    "url": "https://www.rnz.co.nz/news/business/3077085/this-will-be-the-busiest-day-to-fly-this-summer-how-you-can-make-it-easier",
-    "date_utc": "2026-12-22T19:53:02Z",
-    "summary": "Air NZ is expecting 52,000 passengers to travel on 23 December, the busiest day of this year's holiday period.",
-    "outlet": "RNZ Business",
-    "feed": "RNZ Business"
+    "title": "'Security incident': Auckland Airport delays as passengers taken off flight",
+    "url": "https://www.1news.co.nz/2026/12/27/security-incident-auckland-airport-delays-as-passengers-taken-off-flight/",
+    "date_utc": "2026-12-26T21:26:37Z",
+    "summary": "Passengers have been taken off a Christchurch-bound Air New Zealand flight and had their bags sniffed by dogs after a \"security incident\" which has caused significant delays for flights at Auckland Airport. Police are responding to the incident, which has also led to diversions for some flights across the country this morning. An Auckland Airport spokesperson said there was a security incident on ",
+    "outlet": "1News",
+    "feed": "1News"
+   },
+   {
+    "title": "Final stretch of 7km Auckland walking and cycling path opens",
+    "url": "https://www.1news.co.nz/2026/12/27/final-stretch-of-7km-auckland-walking-and-cycling-path-opens/",
+    "date_utc": "2026-12-26T21:43:29Z",
+    "summary": "The completed section of a pathway at one of Tāmaki Makaurau's most scenic walking and cycling routes has already attracted thousands of users since it opened. By Torika Tokalau, Local Democracy Reporter The newest section of the Te Ara ki Uta ki Tai (the path of land and the sea) officially opened in December, helping connect the eastern suburbs to the city's waterfront. The 870m boardwalk comple",
+    "outlet": "1News",
+    "feed": "1News"
+   },
+   {
+    "title": "Visa executive sues hotel over jewellery lost during World Cup",
+    "url": "https://www.1news.co.nz/2026/12/27/visa-executive-sues-hotel-over-jewellery-lost-during-world-cup/",
+    "date_utc": "2026-12-26T20:15:26Z",
+    "summary": "A top FIFA executive's wife who works for Visa Inc. has sued a hotel chain, saying it refused to return US$100,000 ($186,000) in family heirlooms she left in a Manhattan hotel's room safe after claiming the jewellery was lost during hotel renovations. Emily McCall of Coral Gables, Florida, said in a December 16 lawsuit in Manhattan state court that she was on a work assignment at the FIFA World Cu",
+    "outlet": "1News",
+    "feed": "1News"
+   },
+   {
+    "title": "At least 115 dead in Kinshasa floods, more rain forecast",
+    "url": "https://www.1news.co.nz/2026/12/27/at-least-115-dead-in-kinshasa-floods-more-rain-forecast/",
+    "date_utc": "2026-12-26T19:02:49Z",
+    "summary": "Days of flooding in the Democratic Republic of Congo's capital have killed at least 115 people, authorities said. The flooding in Kinshasa, which began on Monday and continued throughout Thursday, was caused by heavy rainfall. A report by the Provincial Health Division, under the Ministry of Health, said 81 of the deaths occurred between Wednesday and Thursday. At least 5600 households have been a",
+    "outlet": "1News",
+    "feed": "1News"
+   },
+   {
+    "title": "Fears grow of US strike on Cuba as warship seen, planes sent to Florida",
+    "url": "https://www.1news.co.nz/2026/12/27/fears-grow-of-us-strike-on-cuba-as-warship-seen-planes-sent-to-florida/",
+    "date_utc": "2026-12-26T18:16:39Z",
+    "summary": "A US Navy warship has been spotted off the coast of Cuba by cruise ship passengers, as fears of a possible US military strike appear to be growing. Reuters reports that the video it verified shows the USS Hershel \"Woody\" Williams about 12km from Playa Covarrubias, a roughly 10-hour drive from Havana. The sighting follows recent US military drills in the Caribbean, including near its Guantanamo Bay",
+    "outlet": "1News",
+    "feed": "1News"
    },
    {
     "title": "How fears of an AI apocalypse broke into the mainstream in 2026",
@@ -548,44 +588,28 @@
     "feed": "1News"
    },
    {
-    "title": "Thieves cash in on AI boom with multimillion-dollar chip heists",
-    "url": "https://www.1news.co.nz/2026/12/26/thieves-cash-in-on-ai-boom-with-multimillion-dollar-chip-heists/",
-    "date_utc": "2026-12-26T04:00:38Z",
-    "summary": "The robberies have increasingly targeted the AI supply chain, mostly in California. Thieves are brazenly making off with millions of dollars' worth of supercomputer chips, servers and other components, often in stunningly straightforward operations. While the US federal government warns of sophisticated espionage targeting top artificial intelligence leaders in the United States, a spate of recent",
-    "outlet": "1News",
-    "feed": "1News"
+    "title": "Police board plane at Auckland Airport after ‘security incident’ as flights delayed, dogs search all passengers’ bags",
+    "url": "https://www.nzherald.co.nz/nz/auckland/auckland-airport-flights-disrupted-after-security-incident-on-aircraft/TSZ3Z7OTDRBYVMGY2TROLNHGK4/",
+    "date_utc": "2026-12-26T20:42:18Z",
+    "summary": "Flights have been cancelled after an incident on board an aircraft just after 7am.",
+    "outlet": "NZ Herald",
+    "feed": "NZ Herald"
    },
    {
-    "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-    "url": "https://www.1news.co.nz/2026/12/26/stampede-at-christmas-charity-event-in-nigeria-kills-at-least-19/",
-    "date_utc": "2026-12-26T03:30:15Z",
-    "summary": "A stampede in southern Nigeria killed at least 19 people on Friday as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah told The Associated Press. City Boy Movement is a youth-",
-    "outlet": "1News",
-    "feed": "1News"
+    "title": "Canterbury wildfires: Mark Mitchell condemns reports of fireworks being let off, hundreds still without power",
+    "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-16-homes-destroyed-as-west-melton-fire-crews-face-two-more-weeks/3CQ2FOKLXVHPNL75P7GC3GOSZE/",
+    "date_utc": "2026-12-26T21:31:45Z",
+    "summary": "Fire and Emergency NZ expects crews to remain at the fire for at least two weeks.",
+    "outlet": "NZ Herald",
+    "feed": "NZ Herald"
    },
    {
-    "title": "NeeDoh craze: The squishy toys sparking long queues and fights",
-    "url": "https://www.1news.co.nz/2026/12/26/needoh-craze-the-squishy-toys-sparking-long-queues-and-fights/",
-    "date_utc": "2026-12-26T02:30:41Z",
-    "summary": "It's the stocking stuffer that just won't quit. NeeDoh squishies are high on many Christmas wish lists for the second year in a row, showing unusual staying power for a trendy toy. Demand for the stretchy blobs – shaped like cubes, balls, foods and colourful creatures – is so intense that stores have seen hours-long lines and fights between customers hoping to snag one. \"They have sparked the type",
-    "outlet": "1News",
-    "feed": "1News"
-   },
-   {
-    "title": "Serbia to elect president in shadow of deadly factory blasts",
-    "url": "https://www.1news.co.nz/2026/12/26/serbia-to-elect-president-in-shadow-of-deadly-factory-blasts/",
-    "date_utc": "2026-12-26T02:00:28Z",
-    "summary": "Voters in Serbia will choose a new president this weekend in an election that has been overshadowed by recent blasts at an explosives factory outside Belgrade which killed 20 people and caused widespread destruction. Successive explosions on December 12 at the Prva Iskra factory in Baric — a rare European producer of TNT — also injured more than 1700 people, triggering speculation of alleged sabot",
-    "outlet": "1News",
-    "feed": "1News"
-   },
-   {
-    "title": "What is 'loud working' – and should you be doing it?",
-    "url": "https://www.1news.co.nz/2026/12/26/what-is-loud-working-and-should-you-be-doing-it/",
-    "date_utc": "2026-12-26T00:09:28Z",
-    "summary": "Sending out work emails at 1am. Messaging with colleagues on Sundays. Announcing your accomplishments at every team meeting. Some working people are displaying noticeable dedication to their jobs at a time of collective career anxiety. And the main point of their working through holidays and time off is to ensure colleagues and higher-ups spot the extra effort. While self-promotion in the workplac",
-    "outlet": "1News",
-    "feed": "1News"
+    "title": "The 10 most expensive New Zealand homes sold in 2026: A $56m sale, Jason Momoa and golden visas",
+    "url": "https://www.nzherald.co.nz/nz/the-10-most-expensive-new-zealand-homes-sold-in-2026-a-56m-sale-jason-momoa-and-golden-visas/premium/2IH3UAOBOFAY3EANEM3YM2KNZQ/",
+    "date_utc": "2026-12-26T16:00:00Z",
+    "summary": "Dare to dream: check out how the other half live in NZ's 10 most expensive homes of 2026.",
+    "outlet": "NZ Herald",
+    "feed": "NZ Herald"
    },
    {
     "title": "Warkworth SH1 incident: Man shot dead by police after gunfire erupts on highway",
@@ -596,18 +620,10 @@
     "feed": "NZ Herald"
    },
    {
-    "title": "Boxing Day test: Rain ruins opening day after Kyle Jamieson reaches special milestone",
-    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-rain-ruins-opening-day-after-kyle-jamieson-hits-special-milestone/FE44VGG3XJAQRDFLWJEBMFLMNU/",
-    "date_utc": "2026-12-26T06:13:50Z",
-    "summary": "The 31-year-old tied a Sir Richard Hadlee record, but only 29 overs were bowled.",
-    "outlet": "NZ Herald",
-    "feed": "NZ Herald"
-   },
-   {
-    "title": "The 10 most expensive New Zealand homes sold in 2026: A $56m sale, Jason Momoa and golden visas",
-    "url": "https://www.nzherald.co.nz/nz/the-10-most-expensive-new-zealand-homes-sold-in-2026-a-56m-sale-jason-momoa-and-golden-visas/premium/2IH3UAOBOFAY3EANEM3YM2KNZQ/",
-    "date_utc": "2026-12-26T16:00:00Z",
-    "summary": "Dare to dream: check out how the other half live in NZ's 10 most expensive homes of 2026.",
+    "title": "Psychic mediums and grief: What three people sought after losing loved ones",
+    "url": "https://www.nzherald.co.nz/lifestyle/psychic-mediums-and-grief-what-three-people-sought-after-losing-loved-ones/premium/M73YR5SXOFD47KEXG7MVLBTXBU/",
+    "date_utc": "2026-12-26T19:00:00Z",
+    "summary": "How three people sought connection with loved ones who died.",
     "outlet": "NZ Herald",
     "feed": "NZ Herald"
    },
@@ -644,31 +660,31 @@
     "feed": "NZ Herald"
    },
    {
-    "title": "NZ report card 2026: How the country fared in 30 key global and domestic rankings",
-    "url": "https://www.nzherald.co.nz/nz/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings/2ENJV7YNQFBLNPWSLRMHD3OGOY/",
-    "date_utc": "2026-12-26T17:00:00Z",
-    "summary": "OPINION: Unemployment reached 5.7%, or 174,000 people, in the September quarter.",
+    "title": "Gerry Brownlee’s last laugh: Former Speaker shuts the door on a colourful political career",
+    "url": "https://www.nzherald.co.nz/nz/politics/gerry-brownlees-last-laugh-former-speaker-shuts-the-door-on-a-colourful-political-career/premium/7SHNGROFPVCTPPW5DCRUA5GR2Y/",
+    "date_utc": "2026-12-26T21:00:00Z",
+    "summary": "What Gerry Brownlee told National as he walked away after 30 years in politics.",
     "outlet": "NZ Herald",
     "feed": "NZ Herald"
    },
    {
-    "title": "Letters: Our friends in the north, east and west?",
-    "url": "https://www.nzherald.co.nz/nz/letters-our-friends-in-the-north-east-and-west/premium/BCR7IWKNIVBC3H7URZ2B36ESIU/",
-    "date_utc": "2026-12-26T17:00:00Z",
-    "summary": "OPINION: Taking the middle ground in trading partners and friendship.",
-    "outlet": "NZ Herald",
-    "feed": "NZ Herald"
+    "title": "Flight evacuated at Auckland Airport as ‘security incident’ causes delays and diversions",
+    "url": "https://www.stuff.co.nz/travel/361074899/flights-delayed-after-security-incident-auckland-airport",
+    "date_utc": "2026-12-26T20:48:59Z",
+    "summary": "Just after 7am, flights experienced “some disruption” due to a security incident on board an aircraft.",
+    "outlet": "Stuff",
+    "feed": "Stuff"
    },
    {
-    "title": "Brent Clothier reflects on 50 years of water research and climate science",
-    "url": "https://www.nzherald.co.nz/the-country/news/brent-clothier-reflects-on-50-years-of-water-research-and-climate-science/IUKIEGNKHZEUHFPDF4JUKFHLWI/",
-    "date_utc": "2026-12-26T16:30:00Z",
-    "summary": "A failed physics exam didn't stop Brent Clothier from making a career out of science.",
-    "outlet": "NZ Herald",
-    "feed": "NZ Herald"
+    "title": "Missing 79-year-old found safe after Christmas Day and Boxing Day search",
+    "url": "https://www.stuff.co.nz/nz-news/361074793/search-missing-79-year-old-continue-christmas-night",
+    "date_utc": "2026-12-26T19:23:12Z",
+    "summary": "Police confirmed Jenny Atunovic was found safe on Saturday night, after her family contacted them just after 9pm to say she had been seen.",
+    "outlet": "Stuff",
+    "feed": "Stuff"
    },
    {
-    "title": "US warship spotted off coast of Cuba as Trump mulls military invasion",
+    "title": "US warship spotted off coast of Cuba as Trump mulls invasion",
     "url": "https://www.stuff.co.nz/world-news/361074891/us-warship-spotted-coast-cuba",
     "date_utc": "2026-12-26T17:15:58Z",
     "summary": "The US president has repeatedly refused to rule out military action against the Caribbean island.",
@@ -676,7 +692,7 @@
     "feed": "Stuff"
    },
    {
-    "title": "In the news quiz: Despite the absence of a new government, who was named NZ National’s deputy leader?",
+    "title": "In the news quiz: Despite the absence of a new government, who was named National’s deputy leader?",
     "url": "https://www.stuff.co.nz/quizzes/361074570/stuff-quiz-news-quiz-december-27-2026",
     "date_utc": "2026-12-26T15:14:42Z",
     "summary": "How well did you follow the news in the week of Dec 27, 2026?",
@@ -688,6 +704,14 @@
     "url": "https://www.stuff.co.nz/home-property/361064623/just-perfection-sleepy-village-transforms-summer-boom-town",
     "date_utc": "2026-12-26T15:00:00Z",
     "summary": "The population swells from just over 300 to thousands over the summer months.",
+    "outlet": "Stuff",
+    "feed": "Stuff"
+   },
+   {
+    "title": "Summer road trip: Auckland to Coromandel",
+    "url": "https://www.stuff.co.nz/travel/361072191/summer-road-trip-auckland-coromandel",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "It’s time for you to head off on holiday around New Zealand and put on your out-of-office.",
     "outlet": "Stuff",
     "feed": "Stuff"
    },
@@ -732,14 +756,6 @@
     "feed": "Stuff"
    },
    {
-    "title": "Summer road trip: Auckland to Coromandel",
-    "url": "https://www.stuff.co.nz/travel/361072191/summer-road-trip-auckland-coromandel",
-    "date_utc": "2026-12-26T15:00:00Z",
-    "summary": "It’s time for you to head off on holiday around New Zealand and put on your out-of-office.",
-    "outlet": "Stuff",
-    "feed": "Stuff"
-   },
-   {
     "title": "Stuff’s summer games: Day 3 - Higher or lower?",
     "url": "https://www.stuff.co.nz/games/361070837/stuffs-summer-games-day-3-higher-or-lower",
     "date_utc": "2026-12-26T15:00:00Z",
@@ -748,7 +764,7 @@
     "feed": "Stuff"
    },
    {
-    "title": "‘I panicked’: Ankit Sharma’s $40,000 kitchen blowout, and the questions he wishes he’d asked",
+    "title": "‘I panicked’: Ankit Sharma’s $40k kitchen blowout, and the questions he wishes he’d asked",
     "url": "https://www.stuff.co.nz/home-property/361071361/i-panicked-ankit-sharmas-40000-kitchen-blowout-and-questions-he-wishes-hed-asked",
     "date_utc": "2026-12-26T14:45:50Z",
     "summary": "Plus, the $50 fee that could save you tens of thousands on your renovation down the track.",
@@ -780,26 +796,10 @@
     "feed": "Stuff"
    },
    {
-    "title": "Watch: Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-    "url": "https://www.stuff.co.nz/world-news/361074879/ukrainian-soldiers-use-ground-robot-evacuate-4-civilians",
-    "date_utc": "2026-12-26T11:38:41Z",
-    "summary": "Ukraine has come to rely on such robots in the kill zone, where drones hunt anything that moves.",
-    "outlet": "Stuff",
-    "feed": "Stuff"
-   },
-   {
     "title": "Boxing Day Lotto draw makes one lucky Kiwi a millionaire",
     "url": "https://www.stuff.co.nz/nz-news/361074869/boxing-day-lotto-draw-makes-one-lucky-kiwi-millionaire",
     "date_utc": "2026-12-26T08:21:51Z",
     "summary": "One lucky Lotto player has become a millionaire on Boxing Day after winning $1 million with Lotto First Division.",
-    "outlet": "Stuff",
-    "feed": "Stuff"
-   },
-   {
-    "title": "Search continues for missing 79-year-old last seen on Christmas Eve",
-    "url": "https://www.stuff.co.nz/nz-news/361074793/search-missing-79-year-old-continue-christmas-night",
-    "date_utc": "2026-12-26T08:06:47Z",
-    "summary": "Jenny Atunovic was reported missing in Whakapara, north of Whangārei, and has not been seen since about 8pm on Christmas Eve.",
     "outlet": "Stuff",
     "feed": "Stuff"
    },
@@ -980,14 +980,6 @@
     "feed": "The Spinoff"
    },
    {
-    "title": "Everyone has a plan, until they get punched in the face - The Spinoff",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXpFY0FOUXAzcUhQR1Q1WU9UVlQ4dlBFZ1lnd2ZMRFpTOURzOW1FUmpmUFVxR2VRZEFZU3p4c051QlhyVDJlOThKRVhRNnBqZ2xmRUZfam5uMkNERFNfWmU0TnlaYUkyc3p2ZlJBZXNxREJIbUJZX3JfOXhObWhzU2lPWnNLLVBvUG4tYThoeTNuOFV2VF9NLXJqMjF6TWFoMHBESTJ4cw?oc=5",
-    "date_utc": "2026-12-26T16:04:28Z",
-    "summary": "Everyone has a plan, until they get punched in the face The Spinoff",
-    "outlet": "The Spinoff",
-    "feed": "The Spinoff"
-   },
-   {
     "title": "The orange juices of New Zealand supermarkets, ranked from worst to best - The Spinoff",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc1JxUGt2Z20tVDBsRzEzbWJVaERIWnc0OVMtaTdHSVdhUXY4OEtueGo4SHNNc2Zib0lmdGRKX2o1UEFzd3k0aGozazZ3anhHNU00YkU2NFhlVi1RY0NDaE9EbGV4dlZSaFNtLTFHS1hfVS01TFBwNS03ZTFLcGtaZTQwMEYyc1J3YmozLXUyYUpzRFZkOVpfWnp6RUVOS1hYYmZUelMtUVhlRWNMa3p5X0drVGpPRk0?oc=5",
     "date_utc": "2026-12-26T16:04:00Z",
@@ -1000,6 +992,22 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGZFMkNBdlFvQmZKbnVJS2ZZNXpteUpsVHVoMTNvU1BBMjRVU1A0NTBWOUF3WHhycUR3RHJwRFBUQl9FemltTnNPbVZ0MzNwQ3VwLVlJLW8xNUNfNXlwRXBsMWU5MGMxN280dmpZNWdtUW9JaXZvMkhjTmFIc0tTYnVqYU1HSThSWEYyM0wtNEI5NG1DUmtPZFR1NWd3TkEtUi1qdFNfUWQ?oc=5",
     "date_utc": "2026-12-26T16:04:00Z",
     "summary": "Please stop calling the Spanish consulate. It’s just Tasha The Spinoff",
+    "outlet": "The Spinoff",
+    "feed": "The Spinoff"
+   },
+   {
+    "title": "Everyone has a plan, until they get punched in the face - The Spinoff",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm5vc2M2SzRwUlRYaEp0MlBYMXFCM0phTkRHbFVkYlFNY29PWFZHT0UtZFFiRmJFeThpVDJiSEhPaXVaY1hicnhnLXZMR1BGTnljOTh6SVRnbmpHdVBwQXNFczlLX3hxemVsRElzV1lSLTZUVzVHMVVPWklQRlNGWVNTYnZHc0pWd2IwTVc0Qk1IYkc3SFJKam5kUHZQamRtN0Zv?oc=5",
+    "date_utc": "2026-12-26T16:04:00Z",
+    "summary": "Everyone has a plan, until they get punched in the face The Spinoff",
+    "outlet": "The Spinoff",
+    "feed": "The Spinoff"
+   },
+   {
+    "title": "Emma Gleason - The Spinoff",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YR2FXdTI5dTF5ckJvaXFla3JtV0JHWHRxa19ERVVuNVNjcVF6NEJrYXQzOVZXQm9id0Y2cElZODRHd2pGSE51NmpPWDBmVFdEOFdKZUhWZ0w?oc=5",
+    "date_utc": "2021-11-21T14:36:35Z",
+    "summary": "Emma Gleason The Spinoff",
     "outlet": "The Spinoff",
     "feed": "The Spinoff"
    },
@@ -1244,67 +1252,51 @@
     "feed": "Waatea News"
    },
    {
+    "title": "'Height of stupidity': Mitchell condemns reports of fireworks being let off amid wildfires - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWE5ab3ZiOWk1dzFGMVoxV2JFUThxdXR5U19Bd3dhZjBvWUg3V1BjWEZidmJobTdPaDlMNVhVaEN2WjFDTERWMzl2Mm92V2o2cjdIdUd3UERPZU9aOElUajV2dVRsMm1DdWhBTGlTZ0doQWhwQ2NzUmdOVXA5WDM1R3FZX2l2RDRDUFkySVlJV1gyUlZMMHFkeGFOVWhFdzFKWHNJUS1mcnpmMkM5TXBzYVl4LU9tWDBKa3dsSG9OS2dHNkRFRnFFN3VBVG5qa2N6S2EtUVJ1YXZGUEU?oc=5",
+    "date_utc": "2026-12-26T18:32:55Z",
+    "summary": "'Height of stupidity': Mitchell condemns reports of fireworks being let off amid wildfires NZ Herald Luxon says West Melton fire may take weeks to control ODT Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained RNZ ‘We’re OK, only just’: West Melton wildfire evacuees to return in stages Stuff Clutching her partner’s ashes, a fleeing West Melton resident feared she ",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "Flights cancelled as police respond to security incident at Auckland Airport - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUk9tbXR5RDE5U3BWWXBQZkxObDFOVXB1dUxZbnFWTGpfeHJRTW92UnBmR3Rqa0FSV3kyZEdTU1VNeHBLNVA2dVBUYXAyejlRVmwtTThKR3I4NmxFdGZHV0JJYUs5RWZhOXhfc3VyQ2o5VXduTUl5RkExd011ajFTQ1pkYWNzNTBZaUJ2RTh0ZmxiOTRrTnNmLW1vVjVNZ0lLVXAxZGVKMGNvdlBkN3J5SXRwOHQyUkN2T2xEX1BKWC1vbDhuWDZ4Uw?oc=5",
+    "date_utc": "2026-12-26T20:32:43Z",
+    "summary": "Flights cancelled as police respond to security incident at Auckland Airport RNZ Large police presence at Auckland Airport after 'security incident' on aircraft NZ Herald 'Security incident': Auckland Airport delays as passenger taken off flight 1News Flights delayed at Auckland Airport after ‘security incident’ on Air NZ flight Stuff Flights diverted, delays at Auckland Airport after 'security in",
+    "outlet": "RNZ",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "79-year-old Whangārei woman found safe after missing for days - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0F1VFFEVWVEQkZPcy1lN2R3cFNHbWlvMVdvXzlady1fcmE5em02N1pzdDdEWGFpdkNzdDlSTF9aalFETS1ON0NrbnJIdkRTa2ZRM2ZROWZhdUtxTl9udGRxODFtdGN6aUI4b1c0dURsTXRpc3JJNURIWWxiSTBSOTg1Y0ltRDZCbGREbGFKbGY0dkpvRWNTM21VaGdYQ2xBVWY1N2c0MmJvSmtyRDE0M2hOaWY?oc=5",
+    "date_utc": "2026-12-26T19:17:41Z",
+    "summary": "79-year-old Whangārei woman found safe after missing for days RNZ Missing 79-year-old woman found safe after days outdoors over Christmas NZ Herald Search for missing 79-year-old to continue into Christmas night Stuff The search for Jenny continues New Zealand Police Police appeal for sightings of Jenny, 79, last seen on Christmas Eve NZ Herald",
+    "outlet": "RNZ",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "Man fatally shot by police after exchange of gunfire in Warkworth - 1News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkR0ZVUwNDBHdWRxSFZlVFBpUDg1YzJUSFJBQ0ZrRzRjN0Fiam03WTZtSjh2OExoS09nZTZpbXBrbzlfQ1ZHMVQwR0YweW4xYW5zdUtyekZ1MmItbmdMb0dhUGhfck1TRm9EQmFNWm4wOVlHR25ldHI5Q1FDT0k3QQ?oc=5",
+    "date_utc": "2026-12-26T21:46:38Z",
+    "summary": "Man fatally shot by police after exchange of gunfire in Warkworth 1News Man shot dead by police after gunfire erupts during dramatic SH1 incident NZ Herald SH1 closed near Warkworth as police respond to incident, delays expected Stuff Police shoot fugitive dead in exchange of fire near Warkworth RNZ Police close state highway for 'serious incident' RNZ",
+    "outlet": "1News",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "New Zealand mayor vows to stop drinking at events after threatening journalist - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUk4ZXQ0UF9PZEZrT3BiVUw0bldlT2N2RFUzblZyZGZkR1pwZFNZcy1TTW1DcGJHZ25sc2xXanBKa3NUZlMyMXJ1bElWNjZmMUhBQzdLOWQxUGxwSkE3R0RGZFc3Nmdya21DaTZKSkZCRmZVZUYydGpjd0xNY3ltcFFLNUJwbS1FcHpuNllwNFFxbjA4YkhHRkZ5YnJHOGpJZk1OcU1UWVV0RGp0c19mVVVqUmJXUGNKU1RMbkhR?oc=5",
+    "date_utc": "2026-12-23T08:28:00Z",
+    "summary": "New Zealand mayor vows to stop drinking at events after threatening journalist The Guardian ‘Won’t be shedding any tears’: Stanford weighs in on Wayne Brown saga Stuff Turmoil aplenty for councils ODT Wellington Mayor on Auckland counterpart Wayne Brown's alleged behaviour NZ Herald Wayne Brown has ‘leapt off a precipice’ Newsroom",
+    "outlet": "The Guardian",
+    "feed": "Google News NZ top stories"
+   },
+   {
     "title": "‘Just perfection’: The sleepy village that transforms into a summer boom town - Stuff",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcG9FZGs5VFpfRnFhcXlFT29FMFdiODFIS0RwRzVpeDFyQ3Y3ams3LWxPN1dBMzFYSHd3T29MM3ZkNUdNT3lCMV81OVU3dXdxVW10dVh1MDNrTmYtSFlGX0pfZnlxdkNnZjFyZ05renlHQzI5N19WcDd1WGxkdkNOMXczbmdKQnR5WWlJRVVyal9qV2JfOTRpVUtMdjlDemZ0WjZCaUxYTHN6QQ?oc=5",
     "date_utc": "2026-12-26T15:00:00Z",
     "summary": "‘Just perfection’: The sleepy village that transforms into a summer boom town Stuff",
     "outlet": "Stuff",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Police shoot fugitive dead in exchange of fire near Warkworth - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3VMT1JpZ3p1T1FJUlQyZDlEZ0pkLXFSOGEwdmZ3TVJSWWQ1T1dNOUVxa1c5RDRIOFFQMUZyVzZLQWg0N0M0X3RJRXF6QjBFdUt4YUE2dXNmQmhmeWEyemJQNm1Ec1JEMm42Y2xWeHBjdGtrODdidElNaEEyRTNTenMtSTRDU0pVYUJOQVZyOTV2ODBHSUYtOFhIS2daaTNLSGxabmRrNnNPQ2RBY3dPVFE0cmI?oc=5",
-    "date_utc": "2026-12-26T06:44:56Z",
-    "summary": "Police shoot fugitive dead in exchange of fire near Warkworth RNZ Man shot dead by police after gunfire erupts during dramatic SH1 incident NZ Herald SH1 closed as police respond to serious incident near Warkworth Stuff Man fatally shot by police after exchange of gunfire in Warkworth 1News Police close state highway for 'serious incident' RNZ",
-    "outlet": "RNZ",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate - Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzlkc0NuNGNjQnRJVlB0eU5sTmtsTzMzRGdJejlsNUxCOW11N2c0bGxoYmVDT0JJV1R6dDNhREJyS01WSWdxeFZ3ZVJSZUR2Z0JUUG1vVEZrX1JXMVlELUVLU1NZWW9FbGpVOVA0TmVORVhSMEl0d2dPRlRmcHVySU1JeFMyU2RDMmpwWFJmelFVSmI3T0pWN2toQzM0SktQZkVvSjg0UF9VdmhI0gGyAUFVX3lxTE9kOTY3clA5aGJqX09BaFFod3BlZ0VtSk9xU00wQUlEWUt3N3c4S0xtcWhnaWxrMUxUU0EycXZoMFZEcTdmN1A2UnN6Q3lDNm1ldGN2eFhjNUo3VHZtbkdKb3dodnpGdkVYS19fLTFGS1hDV2l6cWhrUDdKOUxGRUFOdmREYW55enIyQnM3T0pSM3NsVDFhNGg0WGdLdHVBLVdRQ3dWRklVeC1vc1N0d29Kd1E?oc=5",
-    "date_utc": "2026-12-26T04:25:11Z",
-    "summary": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate Al Jazeera Live: Firefighters continue to battle West Melton blaze RNZ Clutching her partner’s ashes, a fleeing West Melton resident feared she would not escape the inferno The Press Luxon meets Canterbury families who lost everything in fire NZ Herald State of emergency for Christchurch and Selwyn as blaze continues 1News",
-    "outlet": "Al Jazeera",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Rain halts Black Caps' pursuit of more Aussie wickets at MCG - 1News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc3M4ejI5SGhpR1ZiajZjMDJYUUl6MjN1SlBuSkxycjFCY3h3RmR1c3I0Y3BRb1pZbmN0RjdlTDdjV0V1TFFkWmlMVDhyZjVrWUZscUJ1ZEhzWnVOd0pqX2trd0tab0VDd1psS09wcTFiMjFvWndhcWVUTi1YSlRsaHpTZWdzOUNaSHJfV3NsNGFjUlEyQlo1TGg1TQ?oc=5",
-    "date_utc": "2026-12-26T17:01:58Z",
-    "summary": "Rain halts Black Caps' pursuit of more Aussie wickets at MCG 1News Melbourne rain stalls Black Caps' progress in Boxing Day test RNZ MCG could be a defining Test for New Zealand, and Australia Cricinfo Kyle Jamieson equals Sir Richard Hadlee record before rain halts Black Caps’ Boxing Day charge against Australia Stuff Australia v New Zealand: third men’s cricket Test, day one – as it happened The",
-    "outlet": "1News",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Air NZ plane struck by aircraft at Vancouver airport - 1News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUxMX21ubVhxMjRqbGJtOW0tT0NUWktkOUZEbnlGQjJWX0ZlMnkwbWZKcmRIMkQtb1JxdDR4VGZkd3RMNWwwVlN0ZWNpZWV0OHgyVnFVSWxZYTFZLWl6eENzZ3BQRkJhRDRKakpiRGt3YVF1Tk50V2czSVB2UDFodXBZTDlIRmFYa3RzSk5Ua3BHZw?oc=5",
-    "date_utc": "2026-12-24T22:58:32Z",
-    "summary": "Air NZ plane struck by aircraft at Vancouver airport 1News Air Canada jet hits Air New Zealand plane on tarmac at Vancouver International Airport RNZ Air Canada plane clips Air New Zealand aircraft at YVR Richmond News Christmas flight disruptions after Air New Zealand plane struck by jet at Canada airport NZ Herald Air NZ flight to Auckland cancelled after Air Canada jet hits plane Stuff",
-    "outlet": "1News",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Search resumes for missing 79-year-old woman near Whangārei - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0V1cEcxTHVKM0ViRHA5UmM1aF9JNkdDUU4xVmdvNWlIdHNoMXdxbGF2SUJXMEh3amp6Sm5NN05jaHRveWM2enpNQllzT19GSlhJdFZmalFDZ2FzbW1fdHRtb0c0QS1qMmUyOGJ3WjBpbDRLRFN3LTNRNUxZNnBHS2FCcy1JeUlfSkZhZVltV1hFdnJ6RVVWdmd3VXNqdw?oc=5",
-    "date_utc": "2026-12-25T20:58:29Z",
-    "summary": "Search resumes for missing 79-year-old woman near Whangārei Stuff Search for missing 79-year-old to continue into Christmas night Stuff The search for Jenny continues New Zealand Police Police appeal for sightings of Jenny, 79, last seen on Christmas Eve NZ Herald Search underway for missing 79-year-old Whangārei woman Jenny Atunovic RNZ",
-    "outlet": "Stuff",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Why wildfires spread so fast and how we can help prevent them - 1News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWY0b05pdkVWN09kUEVIOWhubU1HaUctX1pvTE5UMU1rRlZ4d24tZEVId3V0cHpqdzdjOENCR3NDOHFMTUQ2UHVXMm5QWjhUSFh1MDByVHAzV201b2lpQ09TeXpucmRJQXNnWkZ3WnBfUlgyaXdJSW9vVC1CSVhxa0w5U3hEYndHeGZaSE5xVUllU1hZWXA5dDdxakVaZw?oc=5",
-    "date_utc": "2026-12-24T23:19:22Z",
-    "summary": "Why wildfires spread so fast and how we can help prevent them 1News El Niño weather roulette: Pack sunblock, watch the fire risk, don't forget the raincoat The Post NZ Outdoor fires restricted across Auckland and Tararua RNZ BOP faces heightened summer wildfire risk NZ Herald Full fire restrictions in force this week ODT",
-    "outlet": "1News",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Three die in Christmas Day incidents in Bay of Plenty - ODT",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakphV1d1WURMSkpKVGtuSmVCaWp6eGFtNGVQNlBadnpaMG1waENTTnc3Sy1UODdWdkdTeVJoZWhwaHRsMWp2OTJBdy1wOEphbGFJWWFuQmcxVUQ3TWFCbklrMVpPNzZ0QUY2SE9jdVhhc29taDR1czVfR0RlS2FlZDBtWjRjcWdUSDdkT3VESVgyZ2p2MEM1dU8wQS14elRuVGxQdkJ3SkZqVk5Ib0s0R2lSaDlHTTdjOV9xX1NKWXk?oc=5",
-    "date_utc": "2026-12-25T23:38:27Z",
-    "summary": "Three die in Christmas Day incidents in Bay of Plenty ODT Young child dies after water-related incident near Rotorua on Christmas Day Stuff Child dies after water-related incident in Rotorua RNZ Young child dies after water-related incident at Rotorua home on Christmas Day NZ Herald Young child dies in Christmas Day water incident near Rotorua 1News",
-    "outlet": "ODT",
     "feed": "Google News NZ top stories"
    },
    {
@@ -1316,35 +1308,51 @@
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "Beached whale catches fire at Porirua bay, left to smoulder - 1News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHdaMUJvX0kteFA3QzdVWlo0VkM0eUEzM1gzWkROOURXU1BaZ2VSQWw4X1FxejRjcUVnVTNCQjdTbkJWeTM0Wl9GUmEtR3FUelM3b1FaVUNhRDEyT08yZ0hFdXdpNzR2SzlHdmF4aWpQWjlpLU5SdjhJZ3RCNlJoOVFHQmNXV3JaTUw0WU9ncDRMTHVhYXRlMy1n?oc=5",
-    "date_utc": "2026-12-23T21:09:02Z",
-    "summary": "Beached whale catches fire at Porirua bay, left to smoulder 1News Beached whale on fire Stuff Washed up whale carcass on fire extinguishes itself RNZ 'Extremely dangerous': Authorities condemn beached whale fire in Porirua 1News Porirua Mayor suspects decomposing whale deliberately set alight NZ Herald",
-    "outlet": "1News",
+    "title": "A farming legacy that's lasted a century – and still counting - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTC1kX3ByN2kzdWpxb3RXY0lwLWpxUHJpMFQxRG14MWVETEVDejlaYjdwX2wwZEItX3VfY3NHMmdVTGtDMjRCSXhHdTlPb3R5eHFwUC1nVEhqbGI4bV9GRWdIRFVFbWp6MlVvSU05MXZZY0hjMkNPZ0FGaTE2aUFTR2dTVEd5VnRRUTJ2N0d1VndBUC02WEVfR1BVSGVHZF9jVlVEX1VwS000QktLaFo3b2E3c1JaNG9BcFQtUkt4WHViSlZ2bGIxVGZ0cWxhNnZwOVdQQmJmUkUydFdkRGo0MWVnWWZ1SjNaQjJWRjU4SndSMWtFVFhBSUVaaWl4cG5idUdVTHpsMEx6M1RV?oc=5",
+    "date_utc": "2026-12-26T20:37:30Z",
+    "summary": "A farming legacy that's lasted a century – and still counting NZ Herald",
+    "outlet": "NZ Herald",
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVl9Pa3FuanhkYnNCMVJGOTZvWkp4SEE1M04xTUl6ZURXWGwydEV3dWlPMlJ4UXpDNkJUZTQzX3gtU2NTQ18wQm1KWjRsQzVfdnJiWTU0OHdWYVNDUDdUa1JEb24yeWZFX2s3RW1yR3R1S0d2bmdaQzVoYnhzXy1FcHM3cGlHcTVRYUtnTHRTRWx3cVI0cWpuNlNKa2RsWUdZVlFNVkRkLWc?oc=5",
-    "date_utc": "2026-12-26T09:51:06Z",
-    "summary": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach Stuff Russia resumes strikes across Ukraine after ceasefire ends BBC Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends CNN Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says The Guardian Christmas in Kyiv is over: 48-hour truce ends with bla",
-    "outlet": "Stuff",
-    "feed": "Google News NZ top stories"
-   },
-   {
-    "title": "Gen Z embraces alcohol-free socialising, as drinking habits continue to shift - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUVQ4YlRQdjJvZ2pxU1RBZVJBbWVuU1MtVzVZbnppZTJ3ZGptcVRRU2RmcTNsNHRJTi1TcC1EMDU1Zl84WFY2djBtcm03OWo5NTEzUHlWbDRHN3FVcm1ScjFGRnZuY1pfVVQ0Q19IM1QwQ3FsaDRoOUc3NVBHeWcwQUVHekxNSHRQMGlmWW45OHJuWlNGZU9ZZTZ3b0lKbHJYQkNEcmVEV2gwbkFnYkNCbkVvbw?oc=5",
-    "date_utc": "2026-12-25T08:26:14Z",
-    "summary": "Gen Z embraces alcohol-free socialising, as drinking habits continue to shift RNZ Why young Australians are drinking less ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGJ4R1JUbDU3bk9TcVdtbDloT1J5TDU2WXFXX2czbGg0MGw0VmtuRy1KTU8zV1hia1kyV1NoQzR2S2N3VUVYbjQwdUxfMFdVZno2N2ZKUERiYkRSLTB2dzNVbjQ1MnZOMmRhazVNcXA2cXJob2F3WGJneVZUcmwyaUp1Rzhua19KaWpqR1hNanRGRDRmNTEtMHFIa29ERG9sQ3JGZ2lZNU95aTBOTTA1SzhzalM3NkxqMkhVRkdaNVJEaGNTZkpSTm95alVOUTZNLTdDQw?oc=5",
+    "date_utc": "2026-12-26T18:09:53Z",
+    "summary": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife RNZ",
     "outlet": "RNZ",
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
-    "date_utc": "2026-12-25T15:00:00Z",
-    "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
-    "outlet": "The Press",
+    "title": "'Committed to the city centre': A brighter future ahead for Tauranga - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYjl0S1FKemdyYXhnakI0NGFMNkl5a3J5V1czOVBHdnVmcko2ek54dDRWeTgxOWVwYzNsUHNESUtiWFpWekRraC1UMEtQakE4Qk9GZE4yUV9iUU1TaWh2OWlqemdkVjBVZHcwZmp0TjFxMlR2NEQ4VG1qZE14MXNadV9qSFJERmNpUmduN2FUbXhIcXFSOVRRUmpUbWEtQ1hkR0V6a2JoM2VrRXpERmtBN2Nld2dOYTZRLVNrT1pFSGZQVHhJZEVDZXY5aVA5UEJoRDF3NGVsS0Nyb205ZTFFRjJyZ1RjbkJuTFhzXzhHS2F4bk1z?oc=5",
+    "date_utc": "2026-12-26T19:02:12Z",
+    "summary": "'Committed to the city centre': A brighter future ahead for Tauranga NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "What it means to be a kaitiaki: The people embodying the world's most beautiful word - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWVQVjJ4TVBhTmpLemhBVnpYc0ZKTS1vX1RYQ0FFSFJ4akwweGpTdFBtTVlndVFKVkVRM1ltdUdvdmpCN003R1BuQUNiN3VLQk1Wb0ZLVTA2ZUpYNVFQXzVPR1c5XzBBWXNUZjNaOHdja0pKX1BFejNhTmFNczMxZ2xCN19pMy1TSlM1ZTNOVWVmZkdPZ3YzaFBnVGZHSmlCeHh5MEFQZzc3ZXZfdkljajJKTll0ajZJQ3BuMGxmbDRpSUI5MWlHUDdB?oc=5",
+    "date_utc": "2026-12-26T18:15:32Z",
+    "summary": "What it means to be a kaitiaki: The people embodying the world's most beautiful word RNZ",
+    "outlet": "RNZ",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "25 tonnes of venison, 161,000 meals: How a group of hunters is tackling hunger - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTnRfUnFGaHpLNHB2ZnVGcVgtRHdSdlVfamQ0UGtTVUw2M0JTMHNQZGhjbGNwSF9Hdl9BWmwzT0V3ZE9EWFBYcDlhUmUwTWFPYW9ROEZBX0tXb3ZTM0k5NEhlS0cxek5qLUN5TjV2SjBmZl9rU05zd0tSal9fWXgwS3RDY1RVX3cyeENJRHdSSURoWHJVR1ZvajVyNkJ5SEZhM3hkLXJhRlBoRTd3SDUzSFE1eXpwNlZVMEJVdHFvMjVhQllfT0R6RlFoTElvX25qLUxDNWhjV0kxdUFscXdOaW5aVG5WMmFNaGRXb0hjOXJ0dw?oc=5",
+    "date_utc": "2026-12-25T23:04:55Z",
+    "summary": "25 tonnes of venison, 161,000 meals: How a group of hunters is tackling hunger NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ top stories"
+   },
+   {
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - Stuff",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVl9Pa3FuanhkYnNCMVJGOTZvWkp4SEE1M04xTUl6ZURXWGwydEV3dWlPMlJ4UXpDNkJUZTQzX3gtU2NTQ18wQm1KWjRsQzVfdnJiWTU0OHdWYVNDUDdUa1JEb24yeWZFX2s3RW1yR3R1S0d2bmdaQzVoYnhzXy1FcHM3cGlHcTVRYUtnTHRTRWx3cVI0cWpuNlNKa2RsWUdZVlFNVkRkLWc?oc=5",
+    "date_utc": "2026-12-26T09:51:06Z",
+    "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 Stuff Christmas in Kyiv is over: 48-hour truce ends with blasts in Ukraine capital NZ Herald Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations Stuff Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor sa",
+    "outlet": "Stuff",
     "feed": "Google News NZ top stories"
    },
    {
@@ -1364,27 +1372,27 @@
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "Supermarket website outages leave shoppers with disabilities struggling to access groceries - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDVTMVVaeUVHTGx1UWdwTGdfMDZuWmhMUUt0OHR3NVYzdF9BQ1NUWUF4QzUyaWZqT09LMlVyRUtPUWlld1ZxLUxWSDJaQmJuazR5Q0ZiakRWMDEya2phRUtPeElhbjdoSDhSRklxMVVLREJTdVQ5VW45X2RpR3RidVF3UTI3MzVmbFp0SmpocFlNWGlYU1E4WlNrRGM5VW1JSFoyYkpqeDAxdC1yWVJ6bFZmMGZlX05SeVpWeUxlN1duTGFMTFFwYzl5c1BtemtYSHZpYy1oa0U4Q29aQkxJWUV3cw?oc=5",
-    "date_utc": "2026-12-26T05:16:45Z",
-    "summary": "Supermarket website outages leave shoppers with disabilities struggling to access groceries RNZ Another NZ grocery provider hit by cyber attack as Woolworths, Foodstuffs remain offline NZ Herald Pak’nSave, New World, Coastguard NZ websites down after Xmas cyber attacks; KiwiSaver accounts also accessed Newstalk ZB New World, Pak'nSave websites down over attempted cyber-breach 1News Pak’nSave, New ",
+    "title": "Which businesses did not survive 2026? - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0l2Ul9ZOWlRSC04S3oyOVhSMzgtcUk2T0hJUTRXTkJ6ODN1Q3I3RUJrWDBiVktKel9IWTQ3TTFSdFZwZEktcWp3c2lDZXZsYW9RQ3E5REJhRTNQYUVXdzYwb2EtdG94OWlUQVk0OE40cTlRc1NCNmNGNlJ6b3BrVkc2bHJVWFFW?oc=5",
+    "date_utc": "2026-12-26T20:49:43Z",
+    "summary": "Which businesses did not survive 2026? RNZ ‘Long slide’: Iconic Aussie brands unravel News.com.au",
     "outlet": "RNZ",
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "Retailers pin year's last hopes on Boxing Day rush - 1News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGNoeUp0SE5OSll3UUJ5cHRhamlXV3FFTjVMQ1FxQ2R2TDZpQVk0R29FZ0t1SXY4RTJBaE1NZFlsLTJXOHFHd2tRdlljQTQtajlQTTFHUVgybUVDbXpQeXprYl9Zb1J1TDBRZ0dWbUFUZzg1a21SR1ZPdk15cjhFV3FWWkdsZVFDSVMyVmF3?oc=5",
-    "date_utc": "2026-12-26T10:56:33Z",
-    "summary": "Retailers pin year's last hopes on Boxing Day rush 1News See more headlines and perspectives on Google News",
-    "outlet": "1News",
+    "title": "NZ’s busiest builders: Top 10 ranked by biggest jobs started in 2025 - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0RubGZzcjVDcS1uVWFwaWREbVZLckpNQ3I5UzZMUnliYzF2VWhSSlpBREp5b18tUmkzV3pLaGF3TkVCZkh2LThCcXpkbVpxbS10dnFjUmRsWkViWVVzQkZDeUdrVlZYNmZ2d0N1X0tIdnBqd3NOWEJFWTRCM19TVThmaU0wRmFHcXdXNEZ3VVR3SjNlX3NCdThsWmEyOWNYeEllT0xtNTBFM252WGdkdzZKTXNIWmNCOXdXSVpUdzJCZ0x6czhPS0ZKODRHUjhwVVJReA?oc=5",
+    "date_utc": "2026-12-26T16:00:21Z",
+    "summary": "NZ’s busiest builders: Top 10 ranked by biggest jobs started in 2025 NZ Herald",
+    "outlet": "NZ Herald",
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs - 1News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmNXejktQ1NmWEhSbkZUVTRLZWhHcFdOS2R3VFhlSm1uSVJsWlFQUkoxWVRLRmFORVlZdDc3N3ZTdlBoR1NtRVZobnp5LVNoQ0NRc192N1FOblZKdmNpNU54bnVBaDh3ZVBhb0p5a01NaEJON3hOLXU3aGh4dGxaeWh6VXhCMXE2U3NxTmVYekpudjllWktQS2dWY0lDeS1tUmFfWQ?oc=5",
-    "date_utc": "2026-12-26T17:36:03Z",
-    "summary": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs 1News",
-    "outlet": "1News",
+    "title": "Some of NZ's biggest vape shops list banned flavour names online - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVpmR3VjUFZUVlFOb0pUS3RpRW52WGNDLVlfV0E1QXF0QVY3WEVtTjJPYXloeGQ2OFVMTVc2UkRBTnhScno2WVFUVjFoOHBncjBBZHVjVEs1Nks1ano3ekhvbFNicEx3SEJqdVdmaHFOUzJ6cnYzRzhjM3lQdl90NnhtTjhPLVpTVk9KbzRsbFZBVGRoUGFFMDVOTkdnSGhlSU5hQ2RTWkx3SmFLbTU1cWVfc28waWpMSG5XZVJn?oc=5",
+    "date_utc": "2026-12-26T17:58:55Z",
+    "summary": "Some of NZ's biggest vape shops list banned flavour names online NZ Herald",
+    "outlet": "NZ Herald",
     "feed": "Google News NZ top stories"
    },
    {
@@ -1404,19 +1412,35 @@
     "feed": "Google News NZ top stories"
    },
    {
-    "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate - Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzlkc0NuNGNjQnRJVlB0eU5sTmtsTzMzRGdJejlsNUxCOW11N2c0bGxoYmVDT0JJV1R6dDNhREJyS01WSWdxeFZ3ZVJSZUR2Z0JUUG1vVEZrX1JXMVlELUVLU1NZWW9FbGpVOVA0TmVORVhSMEl0d2dPRlRmcHVySU1JeFMyU2RDMmpwWFJmelFVSmI3T0pWN2toQzM0SktQZkVvSjg0UF9VdmhI0gGyAUFVX3lxTE9kOTY3clA5aGJqX09BaFFod3BlZ0VtSk9xU00wQUlEWUt3N3c4S0xtcWhnaWxrMUxUU0EycXZoMFZEcTdmN1A2UnN6Q3lDNm1ldGN2eFhjNUo3VHZtbkdKb3dodnpGdkVYS19fLTFGS1hDV2l6cWhrUDdKOUxGRUFOdmREYW55enIyQnM3T0pSM3NsVDFhNGg0WGdLdHVBLVdRQ3dWRklVeC1vc1N0d29Kd1E?oc=5",
-    "date_utc": "2026-12-26T04:25:11Z",
-    "summary": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate Al Jazeera Live: Firefighters continue to battle West Melton blaze RNZ Clutching her partner’s ashes, a fleeing West Melton resident feared she would not escape the inferno The Press Luxon meets Canterbury families who lost everything in fire NZ Herald State of emergency for Christchurch and Selwyn as blaze continues 1News",
-    "outlet": "Al Jazeera",
+    "title": "'Height of stupidity': Mitchell condemns reports of fireworks being let off amid wildfires - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWE5ab3ZiOWk1dzFGMVoxV2JFUThxdXR5U19Bd3dhZjBvWUg3V1BjWEZidmJobTdPaDlMNVhVaEN2WjFDTERWMzl2Mm92V2o2cjdIdUd3UERPZU9aOElUajV2dVRsMm1DdWhBTGlTZ0doQWhwQ2NzUmdOVXA5WDM1R3FZX2l2RDRDUFkySVlJV1gyUlZMMHFkeGFOVWhFdzFKWHNJUS1mcnpmMkM5TXBzYVl4LU9tWDBKa3dsSG9OS2dHNkRFRnFFN3VBVG5qa2N6S2EtUVJ1YXZGUEU?oc=5",
+    "date_utc": "2026-12-26T18:32:55Z",
+    "summary": "'Height of stupidity': Mitchell condemns reports of fireworks being let off amid wildfires NZ Herald Luxon says West Melton fire may take weeks to control ODT Live: Hundreds displaced, 16 homes destroyed as West Melton fire not fully contained RNZ ‘We’re OK, only just’: West Melton wildfire evacuees to return in stages Stuff Clutching her partner’s ashes, a fleeing West Melton resident feared she ",
+    "outlet": "NZ Herald",
     "feed": "Google News NZ"
    },
    {
-    "title": "Police shoot fugitive dead in exchange of fire near Warkworth - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3VMT1JpZ3p1T1FJUlQyZDlEZ0pkLXFSOGEwdmZ3TVJSWWQ1T1dNOUVxa1c5RDRIOFFQMUZyVzZLQWg0N0M0X3RJRXF6QjBFdUt4YUE2dXNmQmhmeWEyemJQNm1Ec1JEMm42Y2xWeHBjdGtrODdidElNaEEyRTNTenMtSTRDU0pVYUJOQVZyOTV2ODBHSUYtOFhIS2daaTNLSGxabmRrNnNPQ2RBY3dPVFE0cmI?oc=5",
-    "date_utc": "2026-12-26T06:44:56Z",
-    "summary": "Police shoot fugitive dead in exchange of fire near Warkworth RNZ Man shot dead by police after gunfire erupts during dramatic SH1 incident NZ Herald SH1 closed as police respond to serious incident near Warkworth Stuff Man fatally shot by police after exchange of gunfire in Warkworth 1News Police close state highway for 'serious incident' RNZ",
+    "title": "79-year-old Whangārei woman found safe after missing for days - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0F1VFFEVWVEQkZPcy1lN2R3cFNHbWlvMVdvXzlady1fcmE5em02N1pzdDdEWGFpdkNzdDlSTF9aalFETS1ON0NrbnJIdkRTa2ZRM2ZROWZhdUtxTl9udGRxODFtdGN6aUI4b1c0dURsTXRpc3JJNURIWWxiSTBSOTg1Y0ltRDZCbGREbGFKbGY0dkpvRWNTM21VaGdYQ2xBVWY1N2c0MmJvSmtyRDE0M2hOaWY?oc=5",
+    "date_utc": "2026-12-26T19:17:41Z",
+    "summary": "79-year-old Whangārei woman found safe after missing for days RNZ Missing 79-year-old woman found safe after days outdoors over Christmas NZ Herald Search for missing 79-year-old to continue into Christmas night Stuff The search for Jenny continues New Zealand Police Police appeal for sightings of Jenny, 79, last seen on Christmas Eve NZ Herald",
     "outlet": "RNZ",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "'Security incident': Auckland Airport delays as passenger taken off flight - 1News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcGpBdG1qRGJfYjlMVUYyTW9UYUlHYUZaM3ItN3QyZ2NjUFVFUmhvSFMyclZ1LWZXczIyb2pvaGt6TkQxU1hRX2xVVzlvdEtiWjJPRkRLUXRZMktYUmpjZkFRWE45NFJXOTMyd0tnelZtYUQxMkM4LTAzYmpwSEZ5aGRZYjhGVXVDR0lnN3pWcTlocDBIRm56alZQMVVBVjk1cGs0azJEd21tblk?oc=5",
+    "date_utc": "2026-12-26T21:15:38Z",
+    "summary": "'Security incident': Auckland Airport delays as passenger taken off flight 1News Police board plane at Auckland Airport after 'security incident', dogs search all passengers' bags NZ Herald Flights delayed at Auckland Airport after ‘security incident’ on Air NZ flight Stuff Flights cancelled as police respond to security incident at Auckland Airport RNZ Flights diverted, delays at Auckland Airport",
+    "outlet": "1News",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Man fatally shot by police after exchange of gunfire in Warkworth - 1News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkR0ZVUwNDBHdWRxSFZlVFBpUDg1YzJUSFJBQ0ZrRzRjN0Fiam03WTZtSjh2OExoS09nZTZpbXBrbzlfQ1ZHMVQwR0YweW4xYW5zdUtyekZ1MmItbmdMb0dhUGhfck1TRm9EQmFNWm4wOVlHR25ldHI5Q1FDT0k3QQ?oc=5",
+    "date_utc": "2026-12-26T21:46:38Z",
+    "summary": "Man fatally shot by police after exchange of gunfire in Warkworth 1News Man shot dead by police after gunfire erupts during dramatic SH1 incident NZ Herald SH1 closed as police respond to serious incident near Warkworth Stuff Police shoot fugitive dead in exchange of fire near Warkworth RNZ Police close state highway for 'serious incident' RNZ",
+    "outlet": "1News",
     "feed": "Google News NZ"
    },
    {
@@ -1428,30 +1452,6 @@
     "feed": "Google News NZ"
    },
    {
-    "title": "Police appeal for sightings of Jenny, 79, last seen on Christmas Eve - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUW41RnRqNjJWanZGOEFxdmFDcmVycmxHTXNCMjAzRXFMWlIzbFR2Z2JtQnJUUE5DTk9DSi1NNENITG1mM2J6Nmt6SXB4a0F2cGZYSHBtbDI4NUN6TXIzdVJ3ZWZvRzRmcVlJblBXUkk3UzMzNW5XS1k1S1BwMG9iWmxhd1BVV1h5Q255aG9hNE5EeHZWVHVkY3hjZURTNTgtNkZPNmlaOTc5TUdFOTYwSng0RmJ2X05lakhLVlVzb1JIWEh2b3ozZ044ejZfTFVuOHktVGR5LTZ0VDRNY2lDT0diTQ?oc=5",
-    "date_utc": "2026-12-25T01:38:09Z",
-    "summary": "Police appeal for sightings of Jenny, 79, last seen on Christmas Eve NZ Herald Search for missing 79-year-old to continue into Christmas night Stuff The search for Jenny continues New Zealand Police Search underway for missing 79-year-old Whangārei woman Jenny Atunovic RNZ Search to continue today for missing 79-year-old Jenny Atunovic New Zealand Police",
-    "outlet": "NZ Herald",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "Why wildfires spread so fast and how we can help prevent them - 1News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWY0b05pdkVWN09kUEVIOWhubU1HaUctX1pvTE5UMU1rRlZ4d24tZEVId3V0cHpqdzdjOENCR3NDOHFMTUQ2UHVXMm5QWjhUSFh1MDByVHAzV201b2lpQ09TeXpucmRJQXNnWkZ3WnBfUlgyaXdJSW9vVC1CSVhxa0w5U3hEYndHeGZaSE5xVUllU1hZWXA5dDdxakVaZw?oc=5",
-    "date_utc": "2026-12-24T23:19:22Z",
-    "summary": "Why wildfires spread so fast and how we can help prevent them 1News El Niño weather roulette: Pack sunblock, watch the fire risk, don't forget the raincoat The Post NZ Outdoor fires restricted across Auckland and Tararua RNZ BOP faces heightened summer wildfire risk NZ Herald Full fire restrictions in force this week ODT",
-    "outlet": "1News",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "Three die in Christmas Day incidents in Bay of Plenty - ODT",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakphV1d1WURMSkpKVGtuSmVCaWp6eGFtNGVQNlBadnpaMG1waENTTnc3Sy1UODdWdkdTeVJoZWhwaHRsMWp2OTJBdy1wOEphbGFJWWFuQmcxVUQ3TWFCbklrMVpPNzZ0QUY2SE9jdVhhc29taDR1czVfR0RlS2FlZDBtWjRjcWdUSDdkT3VESVgyZ2p2MEM1dU8wQS14elRuVGxQdkJ3SkZqVk5Ib0s0R2lSaDlHTTdjOV9xX1NKWXk?oc=5",
-    "date_utc": "2026-12-25T23:38:27Z",
-    "summary": "Three die in Christmas Day incidents in Bay of Plenty ODT Young child dies after water-related incident near Rotorua on Christmas Day Stuff Child dies after water-related incident in Rotorua RNZ Young child dies after water-related incident at Rotorua home on Christmas Day NZ Herald Young child dies in Christmas Day water incident near Rotorua 1News",
-    "outlet": "ODT",
-    "feed": "Google News NZ"
-   },
-   {
     "title": "We’re nine meals away from anarchy. And we’ve lost the skills to farm for ourselves - Stuff",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMEU4TVBtVXVfRmFTaUhKZU1MeTdWdm5tbV9RS2FoSVBENThHVUt4SmxMcXVxQXRkWlBoOHhCdUJnSC1wYVdKeXhLYzFkZlNINGhUdzZfeXMyNUN6Nmgzekc1ZGQ0b2NYOEx6MHdOWTF2QnFHb3ZWNDJ6eHU0NU44alFZS19RWVVPSzZ6Mi10MzZ3S21vWDRIVXZrdUgwMmVWS1BPdjRVN0lQQQ?oc=5",
     "date_utc": "2026-12-26T15:00:00Z",
@@ -1460,18 +1460,90 @@
     "feed": "Google News NZ"
    },
    {
-    "title": "Beached whale catches fire at Porirua bay, left to smoulder - 1News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHdaMUJvX0kteFA3QzdVWlo0VkM0eUEzM1gzWkROOURXU1BaZ2VSQWw4X1FxejRjcUVnVTNCQjdTbkJWeTM0Wl9GUmEtR3FUelM3b1FaVUNhRDEyT08yZ0hFdXdpNzR2SzlHdmF4aWpQWjlpLU5SdjhJZ3RCNlJoOVFHQmNXV3JaTUw0WU9ncDRMTHVhYXRlMy1n?oc=5",
-    "date_utc": "2026-12-23T21:09:02Z",
-    "summary": "Beached whale catches fire at Porirua bay, left to smoulder 1News Beached whale on fire Stuff Washed up whale carcass on fire extinguishes itself RNZ 'Extremely dangerous': Authorities condemn beached whale fire in Porirua 1News Porirua Mayor suspects decomposing whale deliberately set alight NZ Herald",
+    "title": "A farming legacy that's lasted a century – and still counting - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTC1kX3ByN2kzdWpxb3RXY0lwLWpxUHJpMFQxRG14MWVETEVDejlaYjdwX2wwZEItX3VfY3NHMmdVTGtDMjRCSXhHdTlPb3R5eHFwUC1nVEhqbGI4bV9GRWdIRFVFbWp6MlVvSU05MXZZY0hjMkNPZ0FGaTE2aUFTR2dTVEd5VnRRUTJ2N0d1VndBUC02WEVfR1BVSGVHZF9jVlVEX1VwS000QktLaFo3b2E3c1JaNG9BcFQtUkt4WHViSlZ2bGIxVGZ0cWxhNnZwOVdQQmJmUkUydFdkRGo0MWVnWWZ1SjNaQjJWRjU4SndSMWtFVFhBSUVaaWl4cG5idUdVTHpsMEx6M1RV?oc=5",
+    "date_utc": "2026-12-26T20:37:30Z",
+    "summary": "A farming legacy that's lasted a century – and still counting NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGJ4R1JUbDU3bk9TcVdtbDloT1J5TDU2WXFXX2czbGg0MGw0VmtuRy1KTU8zV1hia1kyV1NoQzR2S2N3VUVYbjQwdUxfMFdVZno2N2ZKUERiYkRSLTB2dzNVbjQ1MnZOMmRhazVNcXA2cXJob2F3WGJneVZUcmwyaUp1Rzhua19KaWpqR1hNanRGRDRmNTEtMHFIa29ERG9sQ3JGZ2lZNU95aTBOTTA1SzhzalM3NkxqMkhVRkdaNVJEaGNTZkpSTm95alVOUTZNLTdDQw?oc=5",
+    "date_utc": "2026-12-26T18:09:53Z",
+    "summary": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife RNZ",
+    "outlet": "RNZ",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "'Committed to the city centre': A brighter future ahead for Tauranga - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYjl0S1FKemdyYXhnakI0NGFMNkl5a3J5V1czOVBHdnVmcko2ek54dDRWeTgxOWVwYzNsUHNESUtiWFpWekRraC1UMEtQakE4Qk9GZE4yUV9iUU1TaWh2OWlqemdkVjBVZHcwZmp0TjFxMlR2NEQ4VG1qZE14MXNadV9qSFJERmNpUmduN2FUbXhIcXFSOVRRUmpUbWEtQ1hkR0V6a2JoM2VrRXpERmtBN2Nld2dOYTZRLVNrT1pFSGZQVHhJZEVDZXY5aVA5UEJoRDF3NGVsS0Nyb205ZTFFRjJyZ1RjbkJuTFhzXzhHS2F4bk1z?oc=5",
+    "date_utc": "2026-12-26T19:02:12Z",
+    "summary": "'Committed to the city centre': A brighter future ahead for Tauranga NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Person dies after quad bike crash in Whakatāne - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU4xR3JaRmp0VUtVdldKU2lRNHNHNExhVl83YjNYQzhfc2ZidHc0alhlcU90QTNuUzZCd01YSlFQMlpYZHRYX1dOSUx5OER5V3NaUnRtT0w1NUlXRHI4OEFZUWpfOXJfX0UzQzJNaTJObU14YTN5YTVWbGxaQnNYeG5uMmo4aW83Z190azNwT2M0amI0Z0NNa0IxcEdBRGh6?oc=5",
+    "date_utc": "2026-12-25T19:38:13Z",
+    "summary": "Person dies after quad bike crash in Whakatāne RNZ Quad bike rider dies in Christmas Day crash near Whakatāne Stuff",
+    "outlet": "RNZ",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Young child dies in Christmas Day water incident near Rotorua - 1News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjkzYU9qUWtlY3U1eS1OX2lCaUNWazg4bDRwalpNcU1DS1p0Ym96bU1aalpyeEtGV2l0cTNadTJsQnY5T29TTzFoVTlpY1QzejNfOGx2czlKWUxmdWJ4aW9NYXdvYlBmZUlob2JQQTkxV19jWWQxM3Z5Qk9kMTVFUWJGbHhFMkdKVDRpTW5pN1V3aDQwTjlUcUpqMjJDQQ?oc=5",
+    "date_utc": "2026-12-26T20:45:04Z",
+    "summary": "Young child dies in Christmas Day water incident near Rotorua 1News Young child dies after water-related incident near Rotorua on Christmas Day Stuff Three die in Christmas Day incidents in Bay of Plenty ODT Child dies after water-related incident in Rotorua RNZ Young child dies after water-related incident at Rotorua home on Christmas Day NZ Herald",
     "outlet": "1News",
     "feed": "Google News NZ"
    },
    {
-    "title": "Stuff Quiz: The Really Hard Word: December 26, 2026 - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWVoOE5lRGt4aVF5cVI4WEU1cERuMnFoQlpPS1JxV0ljNHY4dUM0c28xeVVUTmRGUXctdS04VnRqNVV3aHFQd1FqMnktRl9pMXYydGhOaklRZWxiMWJicUZmdjc1MW9xRW5lTGhrYjdkbUFmX1c4eVZlWENCWlRyVGRXS0ZkWWplNTJMVHZiQQ?oc=5",
-    "date_utc": "2026-12-26T02:00:00Z",
-    "summary": "Stuff Quiz: The Really Hard Word: December 26, 2026 Stuff Stuff quiz: Morning trivia challenge: December 25, 2026 Stuff Stuff Quiz: The Hard Word: December 25, 2026 Stuff Stuff quiz: Morning trivia challenge: December 23, 2026 Stuff",
+    "title": "The beaches keeping NZ's surf lifeguards busiest this summer - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUEyUzhJaHdkTzYxU09hczVIQnZpckFiZUNKMWFkUVl3Umd0SFExdC1HUldIcmFnajM1SVFsSEJidTlvNnRHTll4dHVTd2l4Rm51Z0xRMko2Y2JLaWlENDMwNEFEWVY5eFhQMFFaaWNnNTlRNUstWUg3ZTB0eGxRanJud3dMdnU1dFZQb2JLWjUyS0t1VG9pdEprZG5xdUNhb3pOTmZJZGFEM0JNbkNXczl6YVFMcmFsOTlRd3hHUTFrc3pT?oc=5",
+    "date_utc": "2026-12-26T16:16:56Z",
+    "summary": "The beaches keeping NZ's surf lifeguards busiest this summer NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Summer toilet trouble: Seven public loos closed across Far North as tourists arrive - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNM0dPZmRtTEFjZ3o1aExaaWdEclFocktlTG80d3lBcU9HWE52TS1vU3VPUk1tYjRRNEdJemZtUlNoMG1pMlBFcGgyQUI1V1BHWnpWTFA3MUVqaUF2MVM2akNhZUlzNXRlSHNRT3N2Q2FjajVfOFFFQ3lzQ053SG01VnFtYWVrVUgteVNzd1FnVVR0b3Rob3k3QVZIb2lpZnl6XzRONWI5WG9OaGdOU0pXTEsxeks4WG5qbGY1bVZKaWc0NGtKcklQV1diVWRSa1hMN3B6ZG5PQTJOaEVkb1czQmRfNUYyT2JoR2VIOVFnd2U?oc=5",
+    "date_utc": "2026-12-26T16:48:40Z",
+    "summary": "Summer toilet trouble: Seven public loos closed across Far North as tourists arrive NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Beached whale catches fire at Porirua bay, left to smoulder - 1News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHdaMUJvX0kteFA3QzdVWlo0VkM0eUEzM1gzWkROOURXU1BaZ2VSQWw4X1FxejRjcUVnVTNCQjdTbkJWeTM0Wl9GUmEtR3FUelM3b1FaVUNhRDEyT08yZ0hFdXdpNzR2SzlHdmF4aWpQWjlpLU5SdjhJZ3RCNlJoOVFHQmNXV3JaTUw0WU9ncDRMTHVhYXRlMy1n?oc=5",
+    "date_utc": "2026-12-23T21:09:02Z",
+    "summary": "Beached whale catches fire at Porirua bay, left to smoulder 1News Washed up whale carcass on fire extinguishes itself RNZ 'Extremely dangerous': Authorities condemn beached whale fire in Porirua 1News Porirua Mayor suspects decomposing whale deliberately set alight NZ Herald Washed up whale carcass on fire to be extinguished by ocean The Post NZ",
+    "outlet": "1News",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "A lifetime immersed in water research - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVhpVDA2aGszR0FKY1B0MFhNeW05RmhJWTVHZkZQMXVNa0FINmx5dXd3dGtfTFRLc2hveDdHYWUtTHpHc0tBNW9uYUVLRkFWLW5IQnZqSXA5NFhGTE1qRjVzTlgwU1dEUEhpOTF2blJtMnR1WHMzN2VXNUZoalJ3S0xtMzBpckNYZHZGMVJsYzN0M0xrUVIzMERsZ3h2bE84cGk4UzJ6ZGY0UDRwWnFNeGxYVmFBVUg1TVoybFFXMXlNbGo3VmI3MWs5bkVRdXhyU1Z5MFVFWGMzZVFMNVE?oc=5",
+    "date_utc": "2026-12-26T16:35:34Z",
+    "summary": "A lifetime immersed in water research NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "New Whale Trail shelter dedicated to ‘a great Marlburian’ who ‘got on and did the job’ - The Press",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3lDZ1IzWVluN0RrQzNWUUl1VHk0c3BiYk1FVS1IXzZoVy1XSEhxTEJ2a0s0TS1IblBlMUE3S2FWYUY1bTRha3IxLTlTZlBzOENqVUt4enpYckpyV3FLVkxaS19TSjNvenFyQVZ1YU1aVU5BS25aMDl5V1E4emZOYmtvWnd0SnJqTmgxaUl0dVFxcUhkOVMyc3BydG54MXlBU3ZIQVJGSXJzV0tuSndCRm1TamtCZw?oc=5",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "New Whale Trail shelter dedicated to ‘a great Marlburian’ who ‘got on and did the job’ The Press",
+    "outlet": "The Press",
+    "feed": "Google News NZ"
+   },
+   {
+    "title": "Summer road trip: Auckland to Coromandel - Stuff",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWVjM3FVRUFTVWpfSXluaWJ5UkxNUmg4c2Jld3dTUVJYWHZTTUloUUd5V1dmVGI0aUlDdGFpZWVyTGQ5M3ljTm1YZHNyc3hDMDlDSGlxU01fOTF6a2hUOGh5dmd2Q1VsdmdiMWRhZjRvUk9VYzlFNzJjVE9BdzVVRzY2Yw?oc=5",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "Summer road trip: Auckland to Coromandel Stuff",
     "outlet": "Stuff",
     "feed": "Google News NZ"
    },
@@ -1484,22 +1556,6 @@
     "feed": "Google News NZ"
    },
    {
-    "title": "Homicide probe launched after Christchurch assault victim dies - ODT",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnhRVXRIYVRYVHpKMmNhUDF1dFNFRFNnUVBVNWdpdF9zVDVxUC1MaWVTZHhsRDFMbE85UkJCTTlndHVEOHlNd3E4ZENhRzJCRHRESEdSWk1lbW5RNWVlM01nZ2hYbTFRZVRSREIwaHBIaUdqMjY0bmJXSWlhdWY4MTNhYWItMmJIdUdhTE1RN2pQUjRpTW5mTlNZN19RTll0cTRhOS1HQ2ZSeldEZFYyNU5jazJwc180?oc=5",
-    "date_utc": "2026-12-24T18:28:43Z",
-    "summary": "Homicide probe launched after Christchurch assault victim dies ODT Christchurch assault now a homicide after man dies in hospital 1News Three arrested over suspected linked Christchurch shootings NZ Herald Police launch homicide investigation after Christchurch assault victim dies RNZ Dallington shooting victim dies in hospital, homicide investigation launched Chris Lynch Media",
-    "outlet": "ODT",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "Person dies after quad bike crash in Whakatāne - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU4xR3JaRmp0VUtVdldKU2lRNHNHNExhVl83YjNYQzhfc2ZidHc0alhlcU90QTNuUzZCd01YSlFQMlpYZHRYX1dOSUx5OER5V3NaUnRtT0w1NUlXRHI4OEFZUWpfOXJfX0UzQzJNaTJObU14YTN5YTVWbGxaQnNYeG5uMmo4aW83Z190azNwT2M0amI0Z0NNa0IxcEdBRGh6?oc=5",
-    "date_utc": "2026-12-25T19:38:13Z",
-    "summary": "Person dies after quad bike crash in Whakatāne RNZ",
-    "outlet": "RNZ",
-    "feed": "Google News NZ"
-   },
-   {
     "title": "Mixed bag for Christmas Day weather across Aotearoa - Stuff",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0FzSVBvN21XRWdPWWpmYUdiYXpETFUwSURBQl9fVXJndWpTSUUzeUlVcU5JZEtKbHNNeWw3bHpHZGhQZHZoSWd5dlZQcEFUWGluUzRSalhlMEh1SERwa2ttVDQzOEdTSUU4VXR1cThnSWlmOTZWNjVOMjN4UXMwSDJveDQ5WFVMVTNHaTRaUXJMd1E?oc=5",
     "date_utc": "2026-12-24T22:20:53Z",
@@ -1508,59 +1564,11 @@
     "feed": "Google News NZ"
    },
    {
-    "title": "Biblical image inspires 50-year career in nursing and midwifery - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbUlValA5TkFPcUlRWkhxdUM2YVJRSDhkZVo2WTFrTnA4UWZ6ZUt6SnBpX09hN21ibTFISkczOE9ia1UxalAzQnN1OTVQakpidk45Sng2d1RHazUzR2gtZFpyWEtIQTd4aUE3aC1fRFREbzlJck9mQVJ3NmR0a3VVOG1XQ2tQX0ZkOVRtZW0tb2c3a3Jfc2podVBPMmp4MHBjVWlFMzNtOUk?oc=5",
-    "date_utc": "2026-12-26T03:28:51Z",
-    "summary": "Biblical image inspires 50-year career in nursing and midwifery RNZ",
+    "title": "Live: Auckland Council holds extraordinary meeting on Mayor Wayne Brown's conduct - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEpVU01jNWxPTm9Hd3EwS1VQMUF0WVRTNUszTkxMWkUtUmdDSHF6UFJiajNGUDBxa2x2NGl0X052VEk1cUFLdHhWRnRnUGFYbGZ5a3NBcE1Ca1daODFjbXIyV3J3elFLREltbVhFbXNRV291NEZ0bTh5NE1TdUQ5LUk0ancteTF1MU4zZ1NFMDhSd0NGbHFoVEg0M3pSQ19JT2E3NFM0aUZCSkFOaVBrMlhmM2Z5VWxBWlZvd1l4dmRRaGNieUM2Z1BEMnA?oc=5",
+    "date_utc": "2026-12-23T01:12:08Z",
+    "summary": "Live: Auckland Council holds extraordinary meeting on Mayor Wayne Brown's conduct RNZ New Zealand mayor vows to stop drinking at events after threatening journalist The Guardian Wayne Brown has ‘leapt off a precipice’ Newsroom Turmoil aplenty for councils ODT Wellington Mayor on Auckland counterpart Wayne Brown's alleged behaviour NZ Herald",
     "outlet": "RNZ",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "Wayne Brown vows no alcohol at public events as council weighs censure - 1News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1GeEk3SjA5WmNpYUQtYWVOZXBjSS0xUW5YYnhJR0tmaGY2NlBvcXFxZzBUczZCS3ZObmUzUVVlX0J3WFFGZEQtWHRWX3dqYVBrLWQxV0FGMC0tdkZpLXF2VDhEalRjR3ltYVdCdmFJODEzZ3JkS0llX3U3aXAzdUlKM1NZN3pfb2ZHQTZnUzFJMFF0d2p2UmhEblZSdzEzUTE3V0tPTkhoUQ?oc=5",
-    "date_utc": "2026-12-22T22:44:12Z",
-    "summary": "Wayne Brown vows no alcohol at public events as council weighs censure 1News New Zealand mayor vows to stop drinking at events after threatening journalist The Guardian Wayne Brown has ‘leapt off a precipice’ Newsroom Live: Auckland Council holds extraordinary meeting on Mayor Wayne Brown's conduct RNZ Turmoil aplenty for councils ODT",
-    "outlet": "1News",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "'Imprisoned in his body': Man paralysed after random street-stomping attack - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdHlTOGJXUHdCa1AyUDVUdUlPUTVWYm5XdFZRVDVxTzVqSDFPc18tRW42VzhlZEJfcjYxM2x3N1ZGQTdlendJY0E3bWpLbFcwcWJfSE9CSG1PbTVRc2hNcU1FTkxDdU1hbmViWmJDbVZTV21sX0dQejFvSzNVbVVUbl9DYjNGNTBxVlY2ZTE4X0dSRnMxMEw2VGJXN284TUNIYllxRXZCZ3dxUXVfXzlWTFRldWxXYnZYaHZDN0xYaDhRQUxuYUxaOUE5Z3g5U0VwMG9XaEUzdnFvOXZPalYwTGt3?oc=5",
-    "date_utc": "2026-12-25T22:00:25Z",
-    "summary": "'Imprisoned in his body': Man paralysed after random street-stomping attack NZ Herald",
-    "outlet": "NZ Herald",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "‘That’s it, I’m gone’: The Saturday morning that changed Georgie’s life - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0ZaWGo4MnVINmVLNTJaVmoxWWxmYlY2NXoxQjRxQ19KYnVBcWo3TURURmJXWllGSUpEX0JZMGhrSFpuWDBQX0FPbWpyaEZscV8xZFdPc25nZzBSQTluZlhaN2lFN1g5NnJ5dGhhNk1IaGw1UDV5QVdVZlBFM25KYmZuUTNmek5id2dvTm9yQkl0MlNtQzFDa2JrZlJkUQ?oc=5",
-    "date_utc": "2026-12-23T15:00:00Z",
-    "summary": "‘That’s it, I’m gone’: The Saturday morning that changed Georgie’s life Stuff",
-    "outlet": "Stuff",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "As it happened: National caucus meets, Mark Mitchell elected deputy - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaS1zY3dkLTRDMThqeUVWQTFhcG1FNFdJU1N4a3htV1dYeG5PT005RXQwcnk5QVV4ZEVYaXAxejczOGtLbzNaUmcwOUZBV2dndnRJZV8yejdUbEZvemlTMUo1dmNxaUtQMjY3VUhmTVFLT3ZLVzQ0ZDhOZXdTZlBVVS1iUE1TdWRYRFF6RTFLRHhFWXBrUWhTQlZFTTdGUXhjdHg5TThhNlB0bnlfMlE?oc=5",
-    "date_utc": "2026-12-22T00:06:39Z",
-    "summary": "As it happened: National caucus meets, Mark Mitchell elected deputy RNZ Live: National caucus meets, Mark Mitchell elected deputy RNZ Matthew Hooton: Mark Mitchell is National’s heir apparent The Post NZ Arson and shrapnel: National's new deputy leader Mark Mitchell's health battles NZ Herald Andrew Dickens: Luxon has picked the best deputy on the ranch Newstalk ZB",
-    "outlet": "RNZ",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "No Govt for Christmas: Luxon confirms ‘real progress’ but no deal done yet - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGc0b2ZSdGUzNDIxWW1aVG5sdk1SbEZGVDY0YWI1TFA4cFRiU1BQbmdNWFlTVzdyTGtsNWRNWk5YeUNYSzVxWmRLMDVrbC1Uby0wNUM3WDRCanJkdXZrNTNMMlB0M3lWQmFGbHhSQllMYkdFSGxoSmN1eVRRUUFIazZENnV4YmtYWXpmTk1zTEJBUW1Mb3pnNGtPVGNRanNIQm9UVDFpWm1EbVN2ODBzamJOV0F5cVZSMEFxSjlzT2doOTRJb19NeEE4ZzdxMDM4U3VTd2xza3NQRWZLMVZSaA?oc=5",
-    "date_utc": "2026-12-23T18:51:06Z",
-    "summary": "No Govt for Christmas: Luxon confirms ‘real progress’ but no deal done yet NZ Herald 'We should have started sooner': Seymour's coalition talks regret as Christmas looms without deal NZ Herald Christopher Luxon on why coalition deal couldn’t be done by Christmas Stuff The dilemmas and pitfalls awaiting the class of 2020 ODT No govt by Xmas: Luxon, Seymour say 'important', 'difficult' issues remain",
-    "outlet": "NZ Herald",
-    "feed": "Google News NZ"
-   },
-   {
-    "title": "Flames, smoke pour from abandoned Rotorua motel as crews battle fire - 1News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVFNSEtDNC1TNkMzMFBaSEtwZjVvN3dxS1htMl8tMWdnMHFmTzg2bUhnRFFfMTRmYmZOSUlVZDh0QWFNSUJEN2RBQlpyWHp0TFRoMEhhME1iaE1BQkFTazRqNTd4SnVQU3Z2SnNRSzEzRm9BeEJKUUNLWHEyQzFfa1hQY3ZGeFBPX1ZVMXBydF81YXRKODA1QkE2MnRsSWh4RG83LTlR?oc=5",
-    "date_utc": "2026-12-24T04:01:22Z",
-    "summary": "Flames, smoke pour from abandoned Rotorua motel as crews battle fire 1News",
-    "outlet": "1News",
     "feed": "Google News NZ"
    }
   ],
@@ -1574,18 +1582,10 @@
     "feed": "RNZ World"
    },
    {
-    "title": "China's MERS cases: Everything we know so far",
-    "url": "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far",
-    "date_utc": "2026-12-23T08:37:25Z",
-    "summary": "The Ministry of Health said the risk to New Zealand remains low for Middle Eastern Respiratory Syndrome (MERS).",
-    "outlet": "RNZ World",
-    "feed": "RNZ World"
-   },
-   {
-    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "date_utc": "2026-12-26T13:05:14Z",
-    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "outlet": "BBC World",
     "feed": "BBC World"
    },
@@ -1598,10 +1598,34 @@
     "feed": "BBC World"
    },
    {
-    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "date_utc": "2026-12-26T15:19:58Z",
-    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "date_utc": "2026-12-26T21:38:10Z",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "outlet": "BBC World",
+    "feed": "BBC World"
+   },
+   {
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "date_utc": "2026-12-26T19:03:59Z",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "outlet": "BBC World",
+    "feed": "BBC World"
+   },
+   {
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "date_utc": "2026-12-26T18:27:47Z",
+    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "outlet": "BBC World",
+    "feed": "BBC World"
+   },
+   {
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "date_utc": "2026-12-26T20:45:16Z",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
     "outlet": "BBC World",
     "feed": "BBC World"
    },
@@ -1610,6 +1634,14 @@
     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
     "date_utc": "2026-12-26T16:14:23Z",
     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "outlet": "BBC World",
+    "feed": "BBC World"
+   },
+   {
+    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "date_utc": "2026-12-26T15:19:58Z",
+    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
     "outlet": "BBC World",
     "feed": "BBC World"
    },
@@ -1710,36 +1742,76 @@
     "feed": "BBC World"
    },
    {
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "date_utc": "2026-12-24T20:54:43Z",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "outlet": "BBC World",
-    "feed": "BBC World"
+    "title": "Poland and Finland report new Russian military airspace violations",
+    "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+    "date_utc": "2026-12-26T21:25:48Z",
+    "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
    },
    {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "date_utc": "2026-12-24T16:40:54Z",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "outlet": "BBC World",
-    "feed": "BBC World"
+    "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+    "date_utc": "2026-12-26T21:21:51Z",
+    "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
    },
    {
-    "title": "Rescuers search for survivors after deadly Ecuador landslides",
-    "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-    "date_utc": "2026-12-26T03:50:18Z",
-    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-    "outlet": "BBC World",
-    "feed": "BBC World"
+    "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+    "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+    "date_utc": "2026-12-26T20:47:28Z",
+    "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
    },
    {
-    "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-    "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-    "date_utc": "2026-12-24T19:53:56Z",
-    "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-    "outlet": "BBC World",
-    "feed": "BBC World"
+    "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+    "date_utc": "2026-12-26T20:22:46Z",
+    "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
+   },
+   {
+    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+    "date_utc": "2026-12-26T19:31:34Z",
+    "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
+   },
+   {
+    "title": "Can the US block China’s access to AI chips?",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+    "date_utc": "2026-12-26T19:04:00Z",
+    "summary": "Trump says he will sign a bill tightening export controls.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
+   },
+   {
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "date_utc": "2026-12-26T18:44:12Z",
+    "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
+   },
+   {
+    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "date_utc": "2026-12-26T17:54:47Z",
+    "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
+   },
+   {
+    "title": "Peruvians fight on Christmas Day to settle disputes",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+    "date_utc": "2026-12-26T17:24:30Z",
+    "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+    "outlet": "Al Jazeera",
+    "feed": "Al Jazeera"
    },
    {
     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
@@ -1826,78 +1898,6 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
     "date_utc": "2026-12-26T14:30:37Z",
     "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-    "date_utc": "2026-12-26T13:42:22Z",
-    "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-    "date_utc": "2026-12-26T13:13:59Z",
-    "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "What to expect as Serbia heads to key presidential election?",
-    "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-    "date_utc": "2026-12-26T13:00:57Z",
-    "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-    "date_utc": "2026-12-26T12:38:46Z",
-    "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "As the US threatens Cuba, what are the possible scenarios?",
-    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-    "date_utc": "2026-12-26T12:17:42Z",
-    "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-    "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-    "date_utc": "2026-12-26T11:50:13Z",
-    "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "Ebola death toll surpasses 7,000 in DR Congo",
-    "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-    "date_utc": "2026-12-26T11:35:49Z",
-    "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "India’s women Gen Z protesters fighting for change",
-    "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-    "date_utc": "2026-12-26T11:30:00Z",
-    "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-    "outlet": "Al Jazeera",
-    "feed": "Al Jazeera"
-   },
-   {
-    "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-    "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-    "date_utc": "2026-12-26T10:31:39Z",
-    "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
     "outlet": "Al Jazeera",
     "feed": "Al Jazeera"
    },
@@ -2033,7 +2033,7 @@
     "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
     "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
     "date_utc": "2026-12-26T02:14:08Z",
-    "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statem",
+    "summary": "Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism. In a statem",
     "outlet": "The Guardian World",
     "feed": "The Guardian World"
    },
@@ -2144,48 +2144,104 @@
    {
     "title": "Boxing Day rain saves Australia from another probing batting exam - ABC News & Headlines – Australian Broadcasting Corporation",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzVYYkE3UW1tMXpLTDFlV3pzR3FpUzNYd184MFZJUURZQlJBb3Z0NjBteXktcVYyRHhvcGhKVE5ndzV6amJXeFBrcU1VYjA2aUtNU1BPbEVhVFY2aHMxVGt2cUtFTmxEdEVjc200VHpmdEEyaVpwUF8tOF9uLWRQd1lmU3ZlM2RFbkZpWFFraF90RXFzcjB1cm1SNEo3dy11ZUVTMGVR?oc=5",
-    "date_utc": "2026-12-26T07:06:29Z",
+    "date_utc": "2026-12-26T07:17:47Z",
     "summary": "Boxing Day rain saves Australia from another probing batting exam ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
-    "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28 - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTJUb3h6czBBYk1CQUtWVUpwb0xfNGRuVXVDT1FvejNIbmZVT19vTjJIN3BuUDZjaFJkQUdwZTFaQTJvYkZFQUV4S2E4bmx0XzQwY3RCMFBCR05mdkM5VENwaGFHNWk0QzZXSl8yMF9CZVRNZTJib2NzTjJIUV9CMjNGNXJmXzZYLTUzV2hGRQ?oc=5",
-    "date_utc": "2026-12-25T19:59:46Z",
-    "summary": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28 ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "'What about your partner?': Travellers say going solo still brings scrutiny - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTVGVEg3VFFmcXIyZGhCb1NFNXJVYllCQkszQjlkN0l2SENhem95eXA1NkhOcFJ2VmppdmM3SXpNM1VlOU9jQ1llcGxrVm1mLVBKczRaUUtua1UzdzF0Ny12VEFUYUdxTmhNVWlScjcyTzBuT3pZcUd5ZHpvM2IxSFR4SnhLY3k2NjBYQXRsRVBoUDNPRWFZMQ?oc=5",
+    "date_utc": "2026-12-26T18:52:40Z",
+    "summary": "'What about your partner?': Travellers say going solo still brings scrutiny ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
     "title": "Pope Leo urges world to 'wake up' in Christmas message - ABC News & Headlines – Australian Broadcasting Corporation",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGpKNFRydklkTnUxWDlNTVVGeUxnbUFsV1JOTGxiNTRUNE5sUkRYaEhfdlh5SWFucWk2dDFmWDBkTnlkQWZRN1JjSndvZ3ZZUDBJaGpndEd3WWh1Y1U0YTRYM0FMSEZOdmlWeTBzYUZNb005d0QwNUozRkQtUldFaFM1YnVXUVlxLVduRzhSY2JaT1BLZVBpbGo2TW1DNW5OQVBjMHp1TkVaWWN2VUhJ?oc=5",
-    "date_utc": "2026-12-26T07:43:34Z",
+    "date_utc": "2026-12-26T07:46:10Z",
     "summary": "Pope Leo urges world to 'wake up' in Christmas message ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
-    "title": "Electrolux says credit card-skimming code affected websites since September - ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "Electrolux says credit card-skimming code affecting its websites since September - ABC News & Headlines – Australian Broadcasting Corporation",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjJLWnB3THhNU01PaTA4QW8xNU1tVWR0RHZISzg0RXlLeFJ0czlCZkhxTDlFSGd6RmdfUFNmWDVCVGhLd2ZOUldoUTV5TDJieUYzMVljVFFTY1hzVXNsbFJmMnNNVlNaWkQydGtyNkFsdnVaYV9MRGxTanVvek4wbkJyYTFzMlhGOVF1a2h2S3phQjQ0ZjFOUEJhY0EtTU1LQUc4d3ZxMnVaUkhJZFE?oc=5",
-    "date_utc": "2026-12-26T05:45:50Z",
-    "summary": "Electrolux says credit card-skimming code affected websites since September ABC News & Headlines – Australian Broadcasting Corporation",
+    "date_utc": "2026-12-26T05:47:26Z",
+    "summary": "Electrolux says credit card-skimming code affecting its websites since September ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "'My heart sank': Family loses $7k in Booking.com scam - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0JFcnBTRmkxQ0MxeHRNMHNLZHlibnJCR1dlR0piQ1R5OV9CcHJnZ1FrQjBRV1BhcDR1anRsQ21UelZXYXFxdlN5SmVFUUZKdU00LS1GcHpueVFNVjFHZV9tUlkxRXdfcjFFYUt2STdrQk1FZXZEcll4WFc4ZHh5TEhDR25ESDJxRUFGazEtU3hNWE5DQURz?oc=5",
+    "date_utc": "2026-12-26T18:42:33Z",
+    "summary": "'My heart sank': Family loses $7k in Booking.com scam ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "Eight of the best podcasts to listen to this summer - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXNtcVlUZXo3Y1d3aGxIcmwteDN4S2NaSDBiNXF6VkJGeGVDREQwRC1XZFpGSWRZWm1qZWk5NHFkaGs1Z2owT1ktbjZYdW1UOFh1Qkk2SDNNWVJMeTNMUDFOWE5RbnA5N0FsRjVJa1RXTWRTZFNONGZZQW82a0liNEMzR3B1T0R2VktSRUNRRlJxWWE3RGJiWDM5QUMxM3dQYnZNZWx6Zw?oc=5",
+    "date_utc": "2026-12-26T17:30:00Z",
+    "summary": "Eight of the best podcasts to listen to this summer ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
     "title": "LeBron James faces son on Christmas Day in NBA first - ABC News & Headlines – Australian Broadcasting Corporation",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0FJaVluUnd1djhKQ1lzQ2pBOVJleGtVZmZ5Y1dubFI0TFNjanhpQlFRY2pGa0tWSmJ3UGxCOEhBMTl4RGE2cWRXaUhDU0syNlZIcVV6S1E5NU8td1dHT2pvcC1IeTY2eGppN1FtYWtqQ09LRC1xMVE3SDdvY1ZoakVJcWZwV3RfTXE4Q1JVcDRuczlpd1NHQlY0RW56WDRWSGQ0?oc=5",
-    "date_utc": "2026-12-26T01:59:17Z",
+    "date_utc": "2026-12-26T01:55:02Z",
     "summary": "LeBron James faces son on Christmas Day in NBA first ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
-    "title": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJ5aXRFYXQ2R0xCN1dJS2cyQ0V0QjVhTEExaWFIZnJLSjJzN1hTWGE4ZU1PRTZOS0VOc2E2QU9tc3dWTHc2aFZzOXVwYm9Pb0FUTExqQ1VyXy0xNlVZLXlPcVlSWjQycjJYU0pLdHpwRm16ZXJQdFJpa1N6UUVqMXVkQjAwODFoUHRfMVBnWk5kTW5hMmdaVDNyM2s3Ujc4?oc=5",
-    "date_utc": "2026-12-25T18:52:11Z",
-    "summary": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "Defending line honours champ leads Sydney to Hobart fleet - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDhTdkJKR0YtZzNBS0hHeFNwSHFyNnUwcDRNQnh3NFBDcXdTSFltV0h0OWExOTE5S2swRTZWOTBpT2U2WXFSZDVwbHk1RVR3R2xlMW1CWEhhR2FJMkwzbTFuc212VkFXTWJXTjkxS1MwUE11aG9KZDRWOGRsa3Z1Q0xSa2FRQTl0NThSZw?oc=5",
+    "date_utc": "2026-12-26T20:34:58Z",
+    "summary": "Defending line honours champ leads Sydney to Hobart fleet ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "Soft plastics recycling 'crisis' as processors face raw material shortage - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFUzV0RxeVM5Y1M0dnVaSURUbmN0Rk9hX2hIeWJJMWRZUjFEN2ZINmxuaDF0ZDFwckZEU0hNSnNBbnEzMFpuZmJBUkdLNWN3cW1hYXhzMHVqcVVWRDR5TlVYZUpSam41QzBxenlDTGlhVS13bmo2cnotT0FlUlJRREtSM3BoYVltSnZVa1BXMkdfOTVlcHl5Q3NOUWRlLVd0RE5OaUJHNWVIQkFWTkxr?oc=5",
+    "date_utc": "2026-12-26T18:57:58Z",
+    "summary": "Soft plastics recycling 'crisis' as processors face raw material shortage ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcG81MmtldkhoUk5OZktFUGJfaDQ2MFVxZUpuaks1RzMxdW8tVDA4dzZZX1c5QzgtbzNEN25ZUk5KbnlDaVJiR1EtT0RyVjdqVFd3V2lZZXZsZHB0YUFobnJqRUJGdzVWaXoxT3d2Rm1XRUFUOE1vR3NWdTZFQ1RhRnFwQVVVRGpsT3dUX2tiZUUtOWpHbEpGUjgxYWs2bjdoUXotSUZRdGxJZkI2cmQ4?oc=5",
+    "date_utc": "2026-12-26T12:09:19Z",
+    "summary": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "What Labor's summer of discontent means for Albanese - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnhjMHFxYkFlTUxHWkRhdDBxa2tab1pvNXFSTW05MUFEajRreTgzSFFHVUFlNm9FeDV0d2RRek10MTl3YjdFYVlYcnE2SFFnV1RWdDNPN2tNNTRaZkRtZHRvaW0yc0Y1Q3Z6WkphMC1IbFhVMDZDVUk4eG9uRjVDbWdRejhuV0daWXdmYmQ1QlUzdWJHSjNnYmFKWUN3MUlU?oc=5",
+    "date_utc": "2026-12-26T18:44:54Z",
+    "summary": "What Labor's summer of discontent means for Albanese ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "It's Hard Quiz tournament time - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMncza3RhVVlITlZJYThfQVMzT2RadzN1aGx5dTdsa0hVc0J5NTQ3TkZleGpJeUVWb09PYy1LVWFHY1VvQVhEY29BQndnWVllOGpBY0VmUTI2Y0ExZk1UcmEwTXc5SHdVd1lxbVZoTjRGZVM5dm9Xb1VQcTFUMFhoQTFadDhndTRxN3JCWFlnOUxHT0RySzNKZDM1cw?oc=5",
+    "date_utc": "2026-12-26T18:30:00Z",
+    "summary": "It's Hard Quiz tournament time ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "My music habits were getting stale. So I listened to 500 albums this year - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3BFRmprUGxBemZEOU9EdGtDcmctWVA5RzdVRDlIMDB5MlFUVG1nM2VmUmNickVPMXdFTFA4bDVVRHZycUxFNnBKX1BfZW5EMjN6T2ZnSV9TR1NHQ0NRSG8xcEFZTk9uY0VYaTJPZ2Y1N1F3Tk4tS2dvRDBoYktzUzlPbkowNlhGQ0tKOGJfRlBjU3p1TWVFZS1uQjE?oc=5",
+    "date_utc": "2026-12-26T18:00:00Z",
+    "summary": "My music habits were getting stale. So I listened to 500 albums this year ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
@@ -2194,6 +2250,14 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmZXY3ZDODlZWEhkV3Z6S3ptWEFSd1VmMGRPRFc3eGkwMkdIRjR2cUVlajkycGYxd2psMWswQTBmajF2S081VDduWGVZWXZHSURQeHhrUEdjZU1mRVRPSjQtNWFLRkUtam9NREdJcWR2WnFuU2huNWd5MVoxa3VXMEVETnVORmJHMW1JTUNJWk50dkZWc1o0YUU5VWluWEx1QVk5UlA0ZEE?oc=5",
     "date_utc": "2026-12-26T08:21:33Z",
     "summary": "Police recover body after car drives over Darwin wharf ABC News & Headlines – Australian Broadcasting Corporation",
+    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "feed": "ABC (AU)"
+   },
+   {
+    "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2lNSzc4OWp6RkhudHdEazBpcGszazBrUDZsTUlLTDVNRzhOb3IwVkZ1M2tRcVhpTW9ldzFQTW1JTWh3V0toaXI3MHFNNFJqd3hxRy1hSUE4YzYtV1dkUGloaGc2ejhibjE4SVBHWVZ4VzBfaEcyV2k4NXRaSzg2SmtMN2xfaHE4LUpPek9HbEIyLWpOVlhPbHFNRnpsQWhRR2pDeGlzOHhrd0E?oc=5",
+    "date_utc": "2026-12-26T19:48:05Z",
+    "summary": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
@@ -2214,18 +2278,18 @@
     "feed": "ABC (AU)"
    },
    {
-    "title": "Melbourne to Hobart yacht race course re-routed - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWRHOHJxWmQ2YUtKcmhqMHFycUFXcHlVTmRjVFY1RWlIZTByNEpUcHNCX2lSZ2k3THNiOGJlY2JZMGpYdDRJVy1MUzhhZFdJZUVQSXpHaHkyckNxM2d0Ty1BUndBMEtITnZ1Z2tZOURwRTE1MEZYM1lTZ0JaSkF5UEpVSERPZkFBRm16aFRwM3pCY3VNT1E?oc=5",
-    "date_utc": "2026-12-26T05:32:01Z",
-    "summary": "Melbourne to Hobart yacht race course re-routed ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDAyWW1wNWRJbk00ZVR1Y3hXNUFvQ2VuNWpPSHNXdEZSVy1jbmZlU3VhRTlYNjNYU0dTMXRndDJmdUlyREhCZzFicDVCMlZFUmtZX3JUTUc3cGdBY2YyZE83ZlhOaUtkZzc2VFlhamhwYmtrVlMwa00tTUhiTmhFbFNBS3FxbG9iSFlOSUdOUFZvSnQ1eEJ0bkpwNkJrUDMyanBtc2oweGJLdUh5?oc=5",
+    "date_utc": "2026-12-26T06:37:11Z",
+    "summary": "Shehbaz Singh identified as Gunnamatta Beach drowning victim ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
    {
-    "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVmwtVkRLWm54ZW5KMzVKbm10NkFFaTdHWXlZMmNBU3BhNDkwUzIweHl0OXRlTEtfeW96V3lJY080SDI4dW9fSVJIVmpQcnFPaFdPOF9WVllidVl2cWNwdFo2cDdDQ1pRWm1XS0hzVXk2U21JUmxZVmh6c2k5V0VLV2UyaEd3V0pGS001LTlWdXZVVGpfTHB0WUZvU0djVThGZWhN?oc=5",
-    "date_utc": "2026-12-25T21:24:17Z",
-    "summary": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "Melbourne to Hobart yacht race course re-routed - ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWRHOHJxWmQ2YUtKcmhqMHFycUFXcHlVTmRjVFY1RWlIZTByNEpUcHNCX2lSZ2k3THNiOGJlY2JZMGpYdDRJVy1MUzhhZFdJZUVQSXpHaHkyckNxM2d0Ty1BUndBMEtITnZ1Z2tZOURwRTE1MEZYM1lTZ0JaSkF5UEpVSERPZkFBRm16aFRwM3pCY3VNT1E?oc=5",
+    "date_utc": "2026-12-26T05:32:01Z",
+    "summary": "Melbourne to Hobart yacht race course re-routed ABC News & Headlines – Australian Broadcasting Corporation",
     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed": "ABC (AU)"
    },
@@ -2238,75 +2302,19 @@
     "feed": "ABC (AU)"
    },
    {
-    "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDAyWW1wNWRJbk00ZVR1Y3hXNUFvQ2VuNWpPSHNXdEZSVy1jbmZlU3VhRTlYNjNYU0dTMXRndDJmdUlyREhCZzFicDVCMlZFUmtZX3JUTUc3cGdBY2YyZE83ZlhOaUtkZzc2VFlhamhwYmtrVlMwa00tTUhiTmhFbFNBS3FxbG9iSFlOSUdOUFZvSnQ1eEJ0bkpwNkJrUDMyanBtc2oweGJLdUh5?oc=5",
-    "date_utc": "2026-12-26T06:31:02Z",
-    "summary": "Shehbaz Singh identified as Gunnamatta Beach drowning victim ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk5rbTROWWRJOXJ0MVktYjllSVBlODVaQmREc1YzOUhqSnc0ZXhqSXlWU0FvZUhXc0RBbkV3bW5RRHhHVTR4azRpYW9jVXJYelFQMWE3TWNDZm9HR1k2S1N3VlpPVC1pZWptX1NoN21sazU3NHAzNWxDSDMxWmFxaXh1VjFXMWNuUFludzR4cXZpNFg1YUs0SzA5bXBvUQ?oc=5",
-    "date_utc": "2026-12-26T00:52:28Z",
-    "summary": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "Firefighters praised for saving town on Christmas Day - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3NRM01XNk9KR1NIeGpjRklDUXJYcWJJTHJYeUtPbXR4V0F6MXRKdVNaNy0tX05ZMW1rMGtiVTJkYmxMRk9rTTAteHNVWWZDM1pYTFFFeW9xRXU3RkJaai1LNTg0R3dKREVuS3p4Y0YxQW5jdDlIaS1TOHlzN3FBY1VULUg5b3pubEJQaTBfaWtuOVBqekRlMzc1NC1uRjdvZnltVw?oc=5",
-    "date_utc": "2026-12-26T02:23:38Z",
-    "summary": "Firefighters praised for saving town on Christmas Day ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1I5VlNaTXpZeVJERU5vcXlaS3ZGMUxlRWlRM29fSTlmWi1TaFp6LWYxNWJzVDBucjhXbG9uVmNIenNOOWdpR29za0tzWlE0NkdiSTZZdGhTVW9fOE56RVlMTWtjcnF5aVdlM1VaRjdXbmdmaGpUbXFlUExOV2RIRnlIY2I4dnY2TWZOMGJUX1pHR1U?oc=5",
-    "date_utc": "2026-12-25T22:52:10Z",
-    "summary": "Melbourne to Hobart yacht race cancelled due to dangerous weather ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "Runners hit back at proposed trail plan that would 'decimate' their community - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMC1iellWeTBIX0FhNkQzTVEyb3RQTVZHRWFzVU0wVmJWUWlDYmdla0FCUV9PbmozV3dTRjdfQnA3LWVPQXF0RS1SNDBXSnZQcjBYTjJFSm42MFQwdHFjZllYTXR5aW5FR0ZjXzRoSGtGV2tMemtPVHFuYWx5c0kxWkw5Wi1mQVhQOXUySDd4UkZBQmJJb0xmTHBha1ZaQW5wVHZxYzRHd1pRbVpfNVRqUEpR?oc=5",
-    "date_utc": "2026-12-26T00:08:49Z",
-    "summary": "Runners hit back at proposed trail plan that would 'decimate' their community ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "Pet sitters for dogs with special needs are in demand - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlNFYkNYQ184UnRibG9DU2I2NTVkVVJxanVtZ2xZckJ2aGhveXZEVFA4ZEsxN1UtZUVzR0xNSW83S0hvVmNBZjVSVVQyN2ZFeU03YThXSlRXLVNaNUw2anhreWJOM1R1eC1DY2paUmN6Uko5a2Q0bmxZaHg2amRidFd4empBbS15VmRkcDV1RmNNUEU3c19BT3pVaDFnWFE?oc=5",
-    "date_utc": "2026-12-26T03:57:37Z",
-    "summary": "Pet sitters for dogs with special needs are in demand ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVG1FQzFaLWk1NEdSTk1pQ18wdmpHbElHVVd0QXlTeHFKdGlDeE5NemVLQ3ZCS0p4QnQ5NjFRUy1EY0M5SnRsdEJFX095dm5IZXdnVVBGQ19rV01fMVNSRWJad1JLWWkwRERFNGZ1MVRhd3lZOGFBWng1dlU2alVuX1RZYmdRVmhYX0l1b1lrY1c0MzdQT0JILTJBSkNWU1ZCZ19lNDliWVU?oc=5",
-    "date_utc": "2026-12-25T21:24:17Z",
-    "summary": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
-    "title": "39yo allegedly struck police officer with car in Alice Springs - ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjZCMlJ1a19lTHJYZVU2dnF3aE5EZUswaGJwdzlsbEp1Y2dEYUQta1pBcFFMLWxLRHdUQmpUa09WVGctZ2U0SDRHSC1mNFdfMjhoQ2JEdWkzRVhLMHZwMEZFWG5COEU4OEk0UkdYSlFCWXFHTXhZY0VpX0dhVUMyX2RZY1phOUdBNG1RWm8tdFBnQUJWeWhaWnFGQmI0TVAtMkxDSnNUTE9mQQ?oc=5",
-    "date_utc": "2026-12-26T01:08:26Z",
-    "summary": "39yo allegedly struck police officer with car in Alice Springs ABC News & Headlines – Australian Broadcasting Corporation",
-    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "feed": "ABC (AU)"
-   },
-   {
     "title": "Chinese Juncao technology empowers women in Fiji - Xinhua",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45bV8xNFF2ajBrcG5pdTZUb1dTT3dpalctSHloX1RSbmRSV1JfMHlLQ0Yxekt4LWxTWjNvSHFSNkY1clZRYUxFdFJtYVdZeWRYWTVpS0ZQODhJMTRMaGdRSll5WnlhWHlXME1GVmNzaFBhRS0zRjQ2ZzQwVlA?oc=5",
     "date_utc": "2026-12-26T07:16:33Z",
     "summary": "Chinese Juncao technology empowers women in Fiji Xinhua",
     "outlet": "Xinhua",
+    "feed": "Google News Pacific"
+   },
+   {
+    "title": "Sponsored | Pasefika Motors and Kontiki Finance making car ownership more accessible - Samoa Observer",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01SEVTTmtqa3IwOVNENTdqX1F4SU96MXVRSlVndGJ1emZ4aDB1bjBoVl9YeGU0YllfV2ktV0VMY2xGZ0ZUYnJ2a29STlRKdk1nZFROYnFzdS1FRzZqMDFrcUN4aFA?oc=5",
+    "date_utc": "2026-12-26T19:00:29Z",
+    "summary": "Sponsored | Pasefika Motors and Kontiki Finance making car ownership more accessible Samoa Observer",
+    "outlet": "Samoa Observer",
     "feed": "Google News Pacific"
    },
    {
@@ -2318,14 +2326,6 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Toxic chemical sold as meth in Auckland revives concerns over substandard drugs circulating in Tonga - Kaniva Tonga News",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmIzemtCa25XdWNYNDJCdWRQNFY5XzVybXlrNURBdnVheHRscmZ0dXdMR3J6bjNBd0QyT2hUeWNrZVl3SS0zVGk5NjNqc2NQOFpyc2t0bVlXWlN3eGxtZEY1TFFSckQzRUJGS3hfbkdQSWxQdUYxRFVyVUEyQl82SjRwanVHcFNlZXZ3SjFMcFJRSVdGSkhhOGZIbnphREhwU1k3NF95QkVhVUxsNGdCUUdZUUUzMkdMcUxCTm9yRW9EYzBqUUw3bEljb0UtWFEt?oc=5",
-    "date_utc": "2026-12-25T22:52:00Z",
-    "summary": "Toxic chemical sold as meth in Auckland revives concerns over substandard drugs circulating in Tonga Kaniva Tonga News",
-    "outlet": "Kaniva Tonga News",
-    "feed": "Google News Pacific"
-   },
-   {
     "title": "Fiji - Indigenous, Melanesian, Polynesian - Britannica",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBieXcwaWg1VlN4cHo4ODlCY20xMkVhdC14ZnJrSmtmdTFCZDg1RlhkWnA5STZLd0dLTHlzbTc1X2dqRlZjV0R4bXBKS1VTUERQU3VZRk1rQ054S3BiS2ZSQ25WNzJ2UmFJWkVlaDVLN0RqWm1kV3c?oc=5",
     "date_utc": "2026-12-25T08:00:00Z",
@@ -2334,11 +2334,27 @@
     "feed": "Google News Pacific"
    },
    {
+    "title": "Toxic chemical sold as meth in Auckland revives concerns over substandard drugs circulating in Tonga - Kaniva Tonga News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmIzemtCa25XdWNYNDJCdWRQNFY5XzVybXlrNURBdnVheHRscmZ0dXdMR3J6bjNBd0QyT2hUeWNrZVl3SS0zVGk5NjNqc2NQOFpyc2t0bVlXWlN3eGxtZEY1TFFSckQzRUJGS3hfbkdQSWxQdUYxRFVyVUEyQl82SjRwanVHcFNlZXZ3SjFMcFJRSVdGSkhhOGZIbnphREhwU1k3NF95QkVhVUxsNGdCUUdZUUUzMkdMcUxCTm9yRW9EYzBqUUw3bEljb0UtWFEt?oc=5",
+    "date_utc": "2026-12-25T22:52:00Z",
+    "summary": "Toxic chemical sold as meth in Auckland revives concerns over substandard drugs circulating in Tonga Kaniva Tonga News",
+    "outlet": "Kaniva Tonga News",
+    "feed": "Google News Pacific"
+   },
+   {
     "title": "Fiji safe as Category 3 TC Xavier tracks across Pacific - FBC News",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSUdFOG9JSmZDczdZLWluX1RaZU00ZWRJbUZpTkN5Q3dOU1RjVi1HdC1LY0t1THFtTkJpMGkyU2gyb3A4TGhxYTh5SEt1Q0tvbnZTd1dzbGliYkFDRGdKV1ZHNVF4cVo2REhXcndfN0xiaDNLY0J0SkZJbHVtWWtReGxmZzdKU2JZenlWVERQOHlBdw?oc=5",
     "date_utc": "2026-12-26T05:46:42Z",
     "summary": "Fiji safe as Category 3 TC Xavier tracks across Pacific FBC News",
     "outlet": "FBC News",
+    "feed": "Google News Pacific"
+   },
+   {
+    "title": "Hawaiʻi-based US Coast Guard Cutter Harriet Lane conducts inaugural joint patrols in Solomon Islands - Maui Now",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnRveERwQTdoQWFxdm1ISGFhS3ZYQlZNYzZXQWlBc0tsT1RISEt5UmNJWWZFX0xhWTNIbUhSbmtXWWpNZGRseU5jVGFyRGt4WTE1aWtjU2NFQzBIM1JLYnBGQVlGM3p3X1huQVExb0l4aGVTN0E4VW04b25XUDFqZl91RUFwb3BFOHlOcmhBVk9mMEVrSi1ibm5vNEU3NFJUaWZOeGxmLUM3dG5yOGp2dm1uVWJQZlNtRXRIV2dnVk1MajUyOTIwS1NPLTR6OFdvWTVr?oc=5",
+    "date_utc": "2026-12-26T20:00:00Z",
+    "summary": "Hawaiʻi-based US Coast Guard Cutter Harriet Lane conducts inaugural joint patrols in Solomon Islands Maui Now",
+    "outlet": "Maui Now",
     "feed": "Google News Pacific"
    },
    {
@@ -2358,11 +2374,11 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Fiji PGA confirms 14 tournaments worth $185,000 for 2027 - Fiji Sun",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1Z1eFBIVXBPNkFoVEFVQ0lfTlJQWFBMMlRWMVI3blQ4dkpLS2lYNzJqc2d3RjFXa05OZHNKb2NsTUFKMnhZbUNrb05NZ0ZIcXBob1RiZXR2VExXRng5RjZHempiYzBBZUtfbEMyUmt0NnhseHN5R2lKWV93TDR5OGwwSkc2cDlENnlMU2dMZXVMLWc?oc=5",
-    "date_utc": "2026-12-26T04:48:01Z",
-    "summary": "Fiji PGA confirms 14 tournaments worth $185,000 for 2027 Fiji Sun",
-    "outlet": "Fiji Sun",
+    "title": "‘They can hit anywhere’: Penny Wong warns China will fight back after Pacific treaty losses - The Australian",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVk4xcjcwVUZrQXp6Zlp5SlNNYzZaZU5heTg2dlNlUGk0TEN0OGhOdE5rZVRlLWVYZ0xBNnY2TzNDb2o5R2RPYmc5bEVYNExBUTZqc3RBbF9MYmtzUmlfVm01LUdSX0w4LWJaVm1ZT2prRVQtenFvcUR5OGdZenkwczRobE9CTmpkdG54ZkcxRDl1a0hTWVFwX08zXzVrcGNDSjU2cE8xcGxKZkRWQ2VtRTNoM0duZEJEalMybkVkZHZmeWYtVFFudmZOVG01SHNETGN1S0NGNGJidEw2UUh4SUNwZGxkOWtVdmln?oc=5",
+    "date_utc": "2026-12-25T09:21:00Z",
+    "summary": "‘They can hit anywhere’: Penny Wong warns China will fight back after Pacific treaty losses The Australian",
+    "outlet": "The Australian",
     "feed": "Google News Pacific"
    },
    {
@@ -2374,27 +2390,11 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Over 300 communities remain off-grid - FBC News",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RM3pXdjhOeEZuVHF4QkstZXkzLWNpb1F0V1dMN3k2M3gybUJmY0VlQ3MwVWVYQ19ac25TSzNuWEJiMmNrX0FPN0JRVGFaczRycTJLWFhTUEZRekxyRXRmN2t4a2hUX3luR2xpX0o2V0NuSTNudXd2Ug?oc=5",
-    "date_utc": "2026-12-26T11:27:55Z",
-    "summary": "Over 300 communities remain off-grid FBC News",
-    "outlet": "FBC News",
-    "feed": "Google News Pacific"
-   },
-   {
-    "title": "A$640,000 underpayment case exposes risks in Australian labour scheme employing 2,830 Tongans - Kaniva Tonga News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGNCRm1vdGVuejFjUFRUU3FpTkZ3emtMSEFIN1d6RTJMc2wyNlpmNXZiN3V1VXZCNzlSNW5oWV9nSGhVWDd6SUYzSFA3YmREa3VrVWprUHo2Z1ZWZE0wQ0JTOFJVaVlxZUZWZ0hmX3Y2TVJVVDZfUFZ2SWVWR0NZYmVLY0ZFNkJiZmpsNTYzZ1JvU3gtZzFfbjVqT0pVNnFMbG1NblFqTWNkcDRwcUVFVk83S3pzTEY3M2d4R1pDam1ZT0E?oc=5",
-    "date_utc": "2026-12-24T19:17:06Z",
-    "summary": "A$640,000 underpayment case exposes risks in Australian labour scheme employing 2,830 Tongans Kaniva Tonga News",
-    "outlet": "Kaniva Tonga News",
-    "feed": "Google News Pacific"
-   },
-   {
-    "title": "McGechan and Reddy claims Mr/Ms Fiji title - FBC News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMi1lNm9rVnRHdUNRQ0UzcVlReEtyeE5PSk1FckxtUWIyb29nVkFCUWlRckh2ZE1xRFdjS2I3bkNUcmkwRnhzeHM3TndIUHpxUG0ycnhnLTM5bE92YWctRkdQMmN0NE1jd1dpal9ENGZsZWlxSUtDdTJjTFhxTkZwVzZCWQ?oc=5",
-    "date_utc": "2026-12-26T11:55:12Z",
-    "summary": "McGechan and Reddy claims Mr/Ms Fiji title FBC News",
-    "outlet": "FBC News",
+    "title": "Fiji PGA confirms 14 tournaments worth $185,000 for 2027 - Fiji Sun",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1Z1eFBIVXBPNkFoVEFVQ0lfTlJQWFBMMlRWMVI3blQ4dkpLS2lYNzJqc2d3RjFXa05OZHNKb2NsTUFKMnhZbUNrb05NZ0ZIcXBob1RiZXR2VExXRng5RjZHempiYzBBZUtfbEMyUmt0NnhseHN5R2lKWV93TDR5OGwwSkc2cDlENnlMU2dMZXVMLWc?oc=5",
+    "date_utc": "2026-12-26T04:48:01Z",
+    "summary": "Fiji PGA confirms 14 tournaments worth $185,000 for 2027 Fiji Sun",
+    "outlet": "Fiji Sun",
     "feed": "Google News Pacific"
    },
    {
@@ -2402,6 +2402,14 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTFVHcDAxaDBmSm1kaFVWQXFIaDVOS2NqMkZTNDBlZEVhRXZnWEI4LUxPNGNCTnozOEE3c212UFlpVjM1cmtfLUQ0R3BTNzJEc0NQejFGOVNEVjYxWFVraVJsZllNUllWU2ptTzZNZjRRWUM2ZERXV3FPZjhRMmtOMEdn?oc=5",
     "date_utc": "2026-12-26T07:17:33Z",
     "summary": "Growing interest in Fiji’s agarwood industry FBC News",
+    "outlet": "FBC News",
+    "feed": "Google News Pacific"
+   },
+   {
+    "title": "Over 300 communities remain off-grid - FBC News",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RM3pXdjhOeEZuVHF4QkstZXkzLWNpb1F0V1dMN3k2M3gybUJmY0VlQ3MwVWVYQ19ac25TSzNuWEJiMmNrX0FPN0JRVGFaczRycTJLWFhTUEZRekxyRXRmN2t4a2hUX3luR2xpX0o2V0NuSTNudXd2Ug?oc=5",
+    "date_utc": "2026-12-26T11:27:55Z",
+    "summary": "Over 300 communities remain off-grid FBC News",
     "outlet": "FBC News",
     "feed": "Google News Pacific"
    },
@@ -2414,10 +2422,10 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Three uncapped players named in Flying Fijians squad - FBC News",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb3F1U3ltdUVaTE1ONG5tckowWXFkenRCU2RpaktNTDFacUFFRnY4eGFUbXpmS0dqZnRobEFNUlBCZ1lEN0pNYlN0MUR2YThPeDdtalpKbHdPRjdiTy1vMkR3UGJxNFhoRFNGWmhSS2dENnlhTHljczloUlFUb1Z3bzJNNFdKMG55dlc0ZThRUmRPSlNjLTlKZA?oc=5",
-    "date_utc": "2026-12-26T03:18:09Z",
-    "summary": "Three uncapped players named in Flying Fijians squad FBC News",
+    "title": "Natadola named Fiji’s best Family Resort - FBC News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcnViRnlyX2hTdXFDQkFiVG90Ym9jR3JqMXpGQURhdDRwV0c2SEl2X1EydUg0NXNLNFNuNS05Rm82Vkl4Tzh4T0p6UTBmeW1RcWJMM1lFT0xMNjBMdHU1Q0VDT3VGa29KS012T2JsOTdWeHFFeGhkOFNMaDA?oc=5",
+    "date_utc": "2026-12-26T05:14:10Z",
+    "summary": "Natadola named Fiji’s best Family Resort FBC News",
     "outlet": "FBC News",
     "feed": "Google News Pacific"
    },
@@ -2438,14 +2446,6 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Fiji names seven debutants for opening SVNS rounds - FBC News",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGY2OUxLbmU0emtmQ2lScWhEdVMwSkJDQUJmZkZBYWhRRlpTeEx1b0VaVHBWb0F6c3k3NlF2RUg3dUx3cU0ycG01dm9GZnJWNHlxcHhzdk9LV2VWVDRQMEc1ZnZUck9ESXpTZWtIUGZOTjZ5UWJBZzdoTDRrb0VMZjNDeVJmMmM5N3NaV3N1WmR0Q2N0d0E?oc=5",
-    "date_utc": "2026-12-26T09:39:19Z",
-    "summary": "Fiji names seven debutants for opening SVNS rounds FBC News",
-    "outlet": "FBC News",
-    "feed": "Google News Pacific"
-   },
-   {
     "title": "Government urges caution on Agarwood - FBC News",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11MDN3Z0JRamF4eElpVGVnb0lUaDcwOXNhUDE2MGNHQkVUOVpHTmhoZnBiaTJPRUxWdnlvdlBpVlJ4M0FIZk5jNFI2aFlBQlY3QjUzRWFDeE5vNEpYaU9WSzZ3?oc=5",
     "date_utc": "2026-12-26T05:49:58Z",
@@ -2454,35 +2454,35 @@
     "feed": "Google News Pacific"
    },
    {
-    "title": "Businessman guilty in passport fraud plot - FBC News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xc2FkQnpoQUhCaEJKZmU2OHZ6dlVlRUVpak9lX2pPbGVWeFBjQ3VIMS1qR1hDZ05QcXljS1NwY0dXTEVscEhyUzh5alhQZDFXbi14a0xvZEFrQ0dYX2Y4cW5SOWRETXVzOFN5cUg3RmFfUktkejZzdENDWWVSQ3M?oc=5",
-    "date_utc": "2026-12-26T00:02:33Z",
-    "summary": "Businessman guilty in passport fraud plot FBC News",
+    "title": "The woman keeping Fiji Airways moving - FBC News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13R3hCby15X3A5Q2FoRWs5TFdRMlh0bFRPdy1lSk9DMlpWNVh4a3V4cGM2aVZBME5KOHkyR2ZyYW5ncVg2Y01namtNN2lkTldPZW1MVDlFRXcyVE5mZFJrczR3dVg0bGRIM0JvS1NMMzdYcXpDdjAzb2Z3?oc=5",
+    "date_utc": "2026-12-25T05:40:45Z",
+    "summary": "The woman keeping Fiji Airways moving FBC News",
     "outlet": "FBC News",
     "feed": "Google News Pacific"
    },
    {
-    "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVl9Pa3FuanhkYnNCMVJGOTZvWkp4SEE1M04xTUl6ZURXWGwydEV3dWlPMlJ4UXpDNkJUZTQzX3gtU2NTQ18wQm1KWjRsQzVfdnJiWTU0OHdWYVNDUDdUa1JEb24yeWZFX2s3RW1yR3R1S0d2bmdaQzVoYnhzXy1FcHM3cGlHcTVRYUtnTHRTRWx3cVI0cWpuNlNKa2RsWUdZVlFNVkRkLWc?oc=5",
-    "date_utc": "2026-12-26T09:51:06Z",
-    "summary": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach Stuff Russia resumes strikes across Ukraine after ceasefire ends BBC Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends CNN Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says The Guardian Christmas in Kyiv is over: 48-hour truce ends with bla",
-    "outlet": "Stuff",
-    "feed": "Google News World"
-   },
-   {
-    "title": "Gen Z embraces alcohol-free socialising, as drinking habits continue to shift - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUVQ4YlRQdjJvZ2pxU1RBZVJBbWVuU1MtVzVZbnppZTJ3ZGptcVRRU2RmcTNsNHRJTi1TcC1EMDU1Zl84WFY2djBtcm03OWo5NTEzUHlWbDRHN3FVcm1ScjFGRnZuY1pfVVQ0Q19IM1QwQ3FsaDRoOUc3NVBHeWcwQUVHekxNSHRQMGlmWW45OHJuWlNGZU9ZZTZ3b0lKbHJYQkNEcmVEV2gwbkFnYkNCbkVvbw?oc=5",
-    "date_utc": "2026-12-25T08:26:14Z",
-    "summary": "Gen Z embraces alcohol-free socialising, as drinking habits continue to shift RNZ Why young Australians are drinking less ABC News & Headlines – Australian Broadcasting Corporation",
+    "title": "What it means to be a kaitiaki: The people embodying the world's most beautiful word - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWVQVjJ4TVBhTmpLemhBVnpYc0ZKTS1vX1RYQ0FFSFJ4akwweGpTdFBtTVlndVFKVkVRM1ltdUdvdmpCN003R1BuQUNiN3VLQk1Wb0ZLVTA2ZUpYNVFQXzVPR1c5XzBBWXNUZjNaOHdja0pKX1BFejNhTmFNczMxZ2xCN19pMy1TSlM1ZTNOVWVmZkdPZ3YzaFBnVGZHSmlCeHh5MEFQZzc3ZXZfdkljajJKTll0ajZJQ3BuMGxmbDRpSUI5MWlHUDdB?oc=5",
+    "date_utc": "2026-12-26T18:15:32Z",
+    "summary": "What it means to be a kaitiaki: The people embodying the world's most beautiful word RNZ",
     "outlet": "RNZ",
     "feed": "Google News World"
    },
    {
-    "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
-    "date_utc": "2026-12-25T15:00:00Z",
-    "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
-    "outlet": "The Press",
+    "title": "25 tonnes of venison, 161,000 meals: How a group of hunters is tackling hunger - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTnRfUnFGaHpLNHB2ZnVGcVgtRHdSdlVfamQ0UGtTVUw2M0JTMHNQZGhjbGNwSF9Hdl9BWmwzT0V3ZE9EWFBYcDlhUmUwTWFPYW9ROEZBX0tXb3ZTM0k5NEhlS0cxek5qLUN5TjV2SjBmZl9rU05zd0tSal9fWXgwS3RDY1RVX3cyeENJRHdSSURoWHJVR1ZvajVyNkJ5SEZhM3hkLXJhRlBoRTd3SDUzSFE1eXpwNlZVMEJVdHFvMjVhQllfT0R6RlFoTElvX25qLUxDNWhjV0kxdUFscXdOaW5aVG5WMmFNaGRXb0hjOXJ0dw?oc=5",
+    "date_utc": "2026-12-25T23:04:55Z",
+    "summary": "25 tonnes of venison, 161,000 meals: How a group of hunters is tackling hunger NZ Herald",
+    "outlet": "NZ Herald",
+    "feed": "Google News World"
+   },
+   {
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - Stuff",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVl9Pa3FuanhkYnNCMVJGOTZvWkp4SEE1M04xTUl6ZURXWGwydEV3dWlPMlJ4UXpDNkJUZTQzX3gtU2NTQ18wQm1KWjRsQzVfdnJiWTU0OHdWYVNDUDdUa1JEb24yeWZFX2s3RW1yR3R1S0d2bmdaQzVoYnhzXy1FcHM3cGlHcTVRYUtnTHRTRWx3cVI0cWpuNlNKa2RsWUdZVlFNVkRkLWc?oc=5",
+    "date_utc": "2026-12-26T09:51:06Z",
+    "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 Stuff Christmas in Kyiv is over: 48-hour truce ends with blasts in Ukraine capital NZ Herald Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations Stuff Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor sa",
+    "outlet": "Stuff",
     "feed": "Google News World"
    },
    {
@@ -2491,6 +2491,14 @@
     "date_utc": "2026-12-23T23:21:16Z",
     "summary": "Kiwi psychologist caught trading sex abuse material involving toddlers pleads guilty Stuff NZ psychologist in US admits receiving child sexual abuse material 1News",
     "outlet": "Stuff",
+    "feed": "Google News World"
+   },
+   {
+    "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
+    "date_utc": "2026-12-25T15:00:00Z",
+    "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
+    "outlet": "The Press",
     "feed": "Google News World"
    },
    {
@@ -2518,35 +2526,67 @@
     "feed": "Google News Business"
    },
    {
-    "title": "Supermarket website outages leave shoppers with disabilities struggling to access groceries - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDVTMVVaeUVHTGx1UWdwTGdfMDZuWmhMUUt0OHR3NVYzdF9BQ1NUWUF4QzUyaWZqT09LMlVyRUtPUWlld1ZxLUxWSDJaQmJuazR5Q0ZiakRWMDEya2phRUtPeElhbjdoSDhSRklxMVVLREJTdVQ5VW45X2RpR3RidVF3UTI3MzVmbFp0SmpocFlNWGlYU1E4WlNrRGM5VW1JSFoyYkpqeDAxdC1yWVJ6bFZmMGZlX05SeVpWeUxlN1duTGFMTFFwYzl5c1BtemtYSHZpYy1oa0U4Q29aQkxJWUV3cw?oc=5",
-    "date_utc": "2026-12-26T05:16:45Z",
-    "summary": "Supermarket website outages leave shoppers with disabilities struggling to access groceries RNZ Another NZ grocery provider hit by cyber attack as Woolworths, Foodstuffs remain offline NZ Herald Pak’nSave, New World, Coastguard NZ websites down after Xmas cyber attacks; KiwiSaver accounts also accessed Newstalk ZB New World, Pak'nSave websites down over attempted cyber-breach 1News Pak’nSave, New ",
+    "title": "Which businesses did not survive 2026? - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0l2Ul9ZOWlRSC04S3oyOVhSMzgtcUk2T0hJUTRXTkJ6ODN1Q3I3RUJrWDBiVktKel9IWTQ3TTFSdFZwZEktcWp3c2lDZXZsYW9RQ3E5REJhRTNQYUVXdzYwb2EtdG94OWlUQVk0OE40cTlRc1NCNmNGNlJ6b3BrVkc2bHJVWFFW?oc=5",
+    "date_utc": "2026-12-26T20:49:43Z",
+    "summary": "Which businesses did not survive 2026? RNZ ‘Run out of patience’: Aussie brands in ruins News.com.au",
     "outlet": "RNZ",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "NZ’s busiest builders: Top 10 ranked by biggest jobs started in 2025 - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0RubGZzcjVDcS1uVWFwaWREbVZLckpNQ3I5UzZMUnliYzF2VWhSSlpBREp5b18tUmkzV3pLaGF3TkVCZkh2LThCcXpkbVpxbS10dnFjUmRsWkViWVVzQkZDeUdrVlZYNmZ2d0N1X0tIdnBqd3NOWEJFWTRCM19TVThmaU0wRmFHcXdXNEZ3VVR3SjNlX3NCdThsWmEyOWNYeEllT0xtNTBFM252WGdkdzZKTXNIWmNCOXdXSVpUdzJCZ0x6czhPS0ZKODRHUjhwVVJReA?oc=5",
+    "date_utc": "2026-12-26T16:00:21Z",
+    "summary": "NZ’s busiest builders: Top 10 ranked by biggest jobs started in 2025 NZ Herald",
+    "outlet": "NZ Herald",
     "feed": "Google News Business"
    },
    {
     "title": "Retailers pin year's last hopes on Boxing Day rush - 1News",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGNoeUp0SE5OSll3UUJ5cHRhamlXV3FFTjVMQ1FxQ2R2TDZpQVk0R29FZ0t1SXY4RTJBaE1NZFlsLTJXOHFHd2tRdlljQTQtajlQTTFHUVgybUVDbXpQeXprYl9Zb1J1TDBRZ0dWbUFUZzg1a21SR1ZPdk15cjhFV3FWWkdsZVFDSVMyVmF3?oc=5",
-    "date_utc": "2026-12-26T10:56:33Z",
+    "date_utc": "2026-12-25T23:06:55Z",
     "summary": "Retailers pin year's last hopes on Boxing Day rush 1News See more headlines and perspectives on Google News",
     "outlet": "1News",
     "feed": "Google News Business"
    },
    {
-    "title": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs - 1News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmNXejktQ1NmWEhSbkZUVTRLZWhHcFdOS2R3VFhlSm1uSVJsWlFQUkoxWVRLRmFORVlZdDc3N3ZTdlBoR1NtRVZobnp5LVNoQ0NRc192N1FOblZKdmNpNU54bnVBaDh3ZVBhb0p5a01NaEJON3hOLXU3aGh4dGxaeWh6VXhCMXE2U3NxTmVYekpudjllWktQS2dWY0lDeS1tUmFfWQ?oc=5",
-    "date_utc": "2026-12-26T17:36:03Z",
-    "summary": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs 1News",
-    "outlet": "1News",
+    "title": "Why Auckland's billion-dollar agent Richard Thode always doubles down - OneRoof",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTlFemxqSUxXR0pJRkwzOFMtWEhiNTE4VS1FdmsxazFPeUM4bzJ0LWp6Rm12OUxMTFlUZXRnRElHTlVfV2hEYWtpb05VY29kQUtlOFRBWnF6d3hkS0RRNzhwYTd3eDh1M1Z0c09xUkxZTVNmODhNRXluNnYySGZtQlhPY1RJbVdoTTZLei10bUZyQXdQUVVnR2YxcHo0bm9YdE5Sb1RVVWI?oc=5",
+    "date_utc": "2026-12-26T20:05:05Z",
+    "summary": "Why Auckland's billion-dollar agent Richard Thode always doubles down OneRoof",
+    "outlet": "OneRoof",
     "feed": "Google News Business"
    },
    {
     "title": "Christmas gift fails: Thousands search online for unwanted presents - 1News",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUJJS1NBTlJEM2FXb2ZhVWZOQ3d2VElRdEE5a09JYUhobGpMLS1BQ3JkRHhRQlhTMkF1VHJBeUdkY1VTY1VUTDM4ZDdhTEV0TmM3ZWJITE05eGxSaldUZ203TmRvQUxmYWpJTzQ2cHBuTU1VZ2hxYU55SURxN2RjelMxLURUS2pnQ25nQ1F1aHU4ZHp0bWRxSERvN2ZxWkZtQVBodw?oc=5",
-    "date_utc": "2026-12-26T16:34:53Z",
-    "summary": "Christmas gift fails: Thousands search online for unwanted presents 1News",
+    "date_utc": "2026-12-26T01:15:14Z",
+    "summary": "Christmas gift fails: Thousands search online for unwanted presents 1News What to do with unwanted Christmas gifts – Diana Clement NZ Herald Not even Nicolas Cage is safe from the Boxing Day Trade Me purge Stuff What should we do with all the junk Christmas leaves behind? 1News",
     "outlet": "1News",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "Ask Gill: Moving in together in the New Year? These are the money talks you need to have - Stuff",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEg2MWlSbmhrWmlQYWRUdUhQc3VVMld1V21qbjhjdW5lOW5ZWHlQSzJxWkJVQjRURHBJTndkNnp5dVFGR00zRUZQQ0d1U2gwak5kNk5iRGtSRFRXampOb244Qzg3bTVQNEVJMnNpTFdBT0s1alpYVWEtem1ZNHJnalU3bm40NTBxVEw0azZibThPN0Z1MDN0WVBUbHRLdkNORDVwNUpEaFphY09FTWc?oc=5",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "Ask Gill: Moving in together in the New Year? These are the money talks you need to have Stuff",
+    "outlet": "Stuff",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs - 1News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmNXejktQ1NmWEhSbkZUVTRLZWhHcFdOS2R3VFhlSm1uSVJsWlFQUkoxWVRLRmFORVlZdDc3N3ZTdlBoR1NtRVZobnp5LVNoQ0NRc192N1FOblZKdmNpNU54bnVBaDh3ZVBhb0p5a01NaEJON3hOLXU3aGh4dGxaeWh6VXhCMXE2U3NxTmVYekpudjllWktQS2dWY0lDeS1tUmFfWQ?oc=5",
+    "date_utc": "2026-12-26T20:36:12Z",
+    "summary": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs 1News See more headlines and perspectives on Google News",
+    "outlet": "1News",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "A generator, a container and a world-class wave: the unlikely formula behind a Taranaki summer favourite - The Post NZ",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUlDMzdLYzE2YWlrek8zLVJWRldJRFVZNW84ZmxMV0luQlF0VlVVMlZtVGFiaFozSHZyQ093RUZaTFBZeWZveTZ2WXdfUnZJUmdBb2dobVJPM2J6eVp2Ty1xNjZ5SXpPTXh1YVM3MHpaQ2RteVBqbEEwRGhrdmtSSGxILTUxSGdRRmMtWUN0bHR6NlJ4dUFMZXhqM1VBRmtGdUZQMTBVOE9FdDlUY0twd05LclRxVkR2ZVhUWGZhS3llT1ZUXzZGUnVKRlVwdw?oc=5",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "A generator, a container and a world-class wave: the unlikely formula behind a Taranaki summer favourite The Post NZ",
+    "outlet": "The Post NZ",
     "feed": "Google News Business"
    },
    {
@@ -2558,27 +2598,11 @@
     "feed": "Google News Business"
    },
    {
-    "title": "Safety system for abused children taking extra time and money to build - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmc0Q3JtLW05dWVOOC0yaElaRjFlRXpOelVCZ1lMLXNBN2dhbnZ2bFotTTVObHlzWWJ1dVJXdzhEX3ZPWGVlMUowUW8yaVFpdno1NURjTEZ3VVdxVlh4OEoyOFFRX0E2MTZaYkJjNEpmZ1dYV1I5Y2xPUXUzeHVLTVVmdnRyXzYtazFBOGtGWFFIeG5BRnkwN3dyTHdrUTRYQlQ3UXcteTB3WEFySGxXcV9sMTY?oc=5",
-    "date_utc": "2026-12-26T02:44:49Z",
-    "summary": "Safety system for abused children taking extra time and money to build RNZ",
-    "outlet": "RNZ",
-    "feed": "Google News Business"
-   },
-   {
     "title": "The happy blunder that led to one of NZ’s most iconic inventions - Stuff",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTdsX2lnU19IUFVDdFlMSWNXQzJ0MGR6OE85Sk9RZkZVLWZHcVVWdWl4ZC1WSEtjLTE0ZnJNVFhRTmZHSGlldk44SllCUkdJdFV6TE1oRjBOTHZWdXR2aS1ETm5zdXB0MmZ4dm5DTnVzV1o1MHktMmYwbUVEeXpIWlZoZENpeHlGQ2NaWmJZSmgyYnM0?oc=5",
     "date_utc": "2026-12-24T15:00:00Z",
     "summary": "The happy blunder that led to one of NZ’s most iconic inventions Stuff",
     "outlet": "Stuff",
-    "feed": "Google News Business"
-   },
-   {
-    "title": "Call to give free dental care to young Kiwis - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlhnazR3aGdSQUpDaTlKNURpZ21kMGlsVF96amtBQVZXYU1MblUyMXlBZUVmejBHbEhLaVNYcDdwZ2NVeHloNi1QTktmZHNvZkVZa1RNSjdzU3I5VndFTkhOb1pERllxV0YzZ0ZqczJvWjBiZ1oyaDFaTjJ4VnY2NTFGWVFrNFNya2lMNmZ4MA?oc=5",
-    "date_utc": "2026-12-25T18:29:05Z",
-    "summary": "Call to give free dental care to young Kiwis RNZ",
-    "outlet": "RNZ",
     "feed": "Google News Business"
    },
    {
@@ -2590,11 +2614,35 @@
     "feed": "Google News Business"
    },
    {
-    "title": "Ask Gill: My first $50k goes straight to childcare. Should I even go back to work? - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYThOai1FSmNUbnMzREhaclRybjAzWVhoVGczR2lwWm11c2UzSGlSZW5qLWkyQlhrQVZkVVdjempiSllOUG1NZE1MbzRLdk01Tld2WlZZOEhrZVZmR1BBbklWQmVRVkxuNzV3VmhLNVhxR3h4UXVoeW9QdVEyTUFXcjZ0WHQyU2t5N0k0bUk0a0RmRmQ2Vk5jczNSRGxCZUpzRmtlazM3VmNUaFpOV0NCNmtn?oc=5",
-    "date_utc": "2026-12-25T15:00:00Z",
-    "summary": "Ask Gill: My first $50k goes straight to childcare. Should I even go back to work? Stuff",
-    "outlet": "Stuff",
+    "title": "Call to give free dental care to young Kiwis - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlhnazR3aGdSQUpDaTlKNURpZ21kMGlsVF96amtBQVZXYU1MblUyMXlBZUVmejBHbEhLaVNYcDdwZ2NVeHloNi1QTktmZHNvZkVZa1RNSjdzU3I5VndFTkhOb1pERllxV0YzZ0ZqczJvWjBiZ1oyaDFaTjJ4VnY2NTFGWVFrNFNya2lMNmZ4MA?oc=5",
+    "date_utc": "2026-12-25T18:29:05Z",
+    "summary": "Call to give free dental care to young Kiwis RNZ",
+    "outlet": "RNZ",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "Supermarket website outages leave shoppers with disabilities struggling to access groceries - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDVTMVVaeUVHTGx1UWdwTGdfMDZuWmhMUUt0OHR3NVYzdF9BQ1NUWUF4QzUyaWZqT09LMlVyRUtPUWlld1ZxLUxWSDJaQmJuazR5Q0ZiakRWMDEya2phRUtPeElhbjdoSDhSRklxMVVLREJTdVQ5VW45X2RpR3RidVF3UTI3MzVmbFp0SmpocFlNWGlYU1E4WlNrRGM5VW1JSFoyYkpqeDAxdC1yWVJ6bFZmMGZlX05SeVpWeUxlN1duTGFMTFFwYzl5c1BtemtYSHZpYy1oa0U4Q29aQkxJWUV3cw?oc=5",
+    "date_utc": "2026-12-26T05:16:45Z",
+    "summary": "Supermarket website outages leave shoppers with disabilities struggling to access groceries RNZ See more headlines and perspectives on Google News",
+    "outlet": "RNZ",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "Safety system for abused children taking extra time and money to build - RNZ",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmc0Q3JtLW05dWVOOC0yaElaRjFlRXpOelVCZ1lMLXNBN2dhbnZ2bFotTTVObHlzWWJ1dVJXdzhEX3ZPWGVlMUowUW8yaVFpdno1NURjTEZ3VVdxVlh4OEoyOFFRX0E2MTZaYkJjNEpmZ1dYV1I5Y2xPUXUzeHVLTVVmdnRyXzYtazFBOGtGWFFIeG5BRnkwN3dyTHdrUTRYQlQ3UXcteTB3WEFySGxXcV9sMTY?oc=5",
+    "date_utc": "2026-12-26T02:45:05Z",
+    "summary": "Safety system for abused children taking extra time and money to build RNZ",
+    "outlet": "RNZ",
+    "feed": "Google News Business"
+   },
+   {
+    "title": "'It feels like we stepped into a trap': Buyers count cost of property slump - NZ Herald",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUW1KYmNheDQwa1lhUWFlR3BNQjV4NmFxMEYtUnpJRVZQTzFwV0FpVlBINjVKbElJbzZKYzk5LVRzaDRmeVdjTm5jemNDdVR1RHViR3NhUVBMdG1rTlZxcXlLa2JJUDBQdTJjSExYdFdLc0tJR2ktdGwxX09LRDVTbHdOTVM4dXNPbGoyWWdiMFhTb3ZDOUplVXRsbmJIOFk5YzdYcUZCS05xaVVNeWEzZWk2SHdQYmRfMkV5SG9PYVBmMHFKTlVQUWNRUmdKWGZuamdPMnc3cVhZdw?oc=5",
+    "date_utc": "2026-12-25T19:00:28Z",
+    "summary": "'It feels like we stepped into a trap': Buyers count cost of property slump NZ Herald Bought a house in Auckland 10 years ago? You might want to sit down Stuff Auckland house prices lagging behind rest of country RNZ",
+    "outlet": "NZ Herald",
     "feed": "Google News Business"
    },
    {
@@ -2606,35 +2654,19 @@
     "feed": "Google News Business"
    },
    {
-    "title": "'I'm not scared of you anymore': CEO guilty in $1.5m money laundering case - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVBRZUdtR25DR2htUGhJQUJIUzVIUmhyeXVVMnpydDNiRVJXUUtfbW1EZ1M2dkl1QmEtU3ZMckVGNmhNTkNWQl9qc0NnR0F6ZHNaTVJsbUJ0a05hTGtNXzRSdFFkMmtRdFdkRWk5X0F3RHFiRVp0Rlc4ZlBZUzVpWVpFd3VvT1UzWG0wX21JcGd1emtDcFI4eERGVTlmMklrdmhIdV9SSWp1WUFVVmt0UzNub1FMcFFvcXN0OV9TMi1vOU5GaGNVYkEwaEJGN0ZYRGV6NUpyczg?oc=5",
-    "date_utc": "2026-12-24T19:53:40Z",
-    "summary": "'I'm not scared of you anymore': CEO guilty in $1.5m money laundering case NZ Herald",
-    "outlet": "NZ Herald",
-    "feed": "Google News Business"
-   },
-   {
     "title": "'Some days I eat nothing at all': What a beneficiary spends at the supermarket - 1News",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMy1XOUNSTDBVX0VqdU10TlRHdk5SSXBIRVlwQXNnUFVmZG1KS1YzZktKaVExWVNHdTJsVFhwaURMT0ZBMDhsV2dJYk5MX0FDRktEZFZIVkV2WHVHR2V1NkR3Mjhxa0lZME9qeUg3NkhHSVJwdFQyanRUMTE1b2VXTEpwc2xfaFI0UFEwUFA3aDlXeXFJaUxWSG12bWswTVB5UExhU3VyTXp6YjFPblBLRA?oc=5",
-    "date_utc": "2026-12-25T17:04:15Z",
+    "date_utc": "2026-12-26T20:40:48Z",
     "summary": "'Some days I eat nothing at all': What a beneficiary spends at the supermarket 1News",
     "outlet": "1News",
     "feed": "Google News Business"
    },
    {
-    "title": "Our 8000 rows of data: What the hacked supermarket giant had on my family - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObTV0eFB2WXdQZm1uVlR5dHVScy1jcXdjUzQyNXF1Q19tc0pLYnl0MXRLeWhMX1ZkVHNPbU5tOGMyM19kS2R4U2RSdFJnbGNjeXI0OW1xeEdyUlJDamtVVjNPRWVyajFGVFo1eDQ3UWpUS1ItN0FVY0dJRWY5UXduV0xHTWQtWjJwOTVReXNBaTgxR2h0TnZyMFhfYktyeGlCblVhU3d5ZWF5TGVpZTU5cVdYXzIwdXh5R1hrbUlyVHFTdnFtM3BXem1fWTgzVV9fYTFPSVRpckFuRjRNajh1enNGcFU5c01h?oc=5",
-    "date_utc": "2026-12-24T04:52:27Z",
-    "summary": "Our 8000 rows of data: What the hacked supermarket giant had on my family NZ Herald 8000 rows of data: What the hacked supermarket giant had on my family RNZ",
-    "outlet": "NZ Herald",
-    "feed": "Google News Business"
-   },
-   {
-    "title": "ODT quiz: December 26 - ODT",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNczlLZ3JacnpJS2J3YU1MSzJqMUNzWEthUUt4SXl6a1VCRDZJaUk2VWFQNEJKclFxNzBybWpudWh6RTFYUjFDdEREdTlsMzBYMmFYUlNWckVhbkloZFhfV1lVWWZCcWNPMVpnZHl0ZGs4OGhLRjFUZGt6bk5nLVNTdQ?oc=5",
-    "date_utc": "2026-12-25T16:30:57Z",
-    "summary": "ODT quiz: December 26 ODT",
-    "outlet": "ODT",
+    "title": "The new preppers bracing for ‘digital disaster’ - The Post NZ",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUk2RVhSbmdsZnlHM2gwejZnUldpbFRDYmFQU3RJQkk4blg4RzVMbE9lTDE3SndrQnFaY09hUHVRRnk4M3NRbVZQV1BDODMzOUg4UTl3OV9oaTlTcHBMT05kVGlMX090cXU0WUFFajFudEZNMHFPQ205MHl2NU05MFctNVMzQVRZ?oc=5",
+    "date_utc": "2026-12-26T15:00:00Z",
+    "summary": "The new preppers bracing for ‘digital disaster’ The Post NZ Cash comeback: What's happened to the Reserve Bank's push for more ATMs? NZ Herald",
+    "outlet": "The Post NZ",
     "feed": "Google News Business"
    },
    {
@@ -2643,30 +2675,6 @@
     "date_utc": "2026-12-24T15:00:00Z",
     "summary": "What my father taught me about real estate, and what he got wrong Stuff",
     "outlet": "Stuff",
-    "feed": "Google News Business"
-   },
-   {
-    "title": "What’s it like inside a data centre? I went to China to find out - Stuff",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3NOZHV0dFFYaFE0WGpEa1Y1YmxuWFFsVGRZUGRHdUtiVFVtQ0IxM3VFLU1teXpxU1QwVXpXQVFram56MzJRNHBJc3FFaU1mZjVONmdTMGJDNmJaajczWXFhZjIzNnQwbG5ZdFpEQi1FZmdsMUE0ejdnQ1lTazJLbVFWQVB0bDJMNG40RjAwMmwycGRHdmZ3MUt6SQ?oc=5",
-    "date_utc": "2026-12-25T15:00:00Z",
-    "summary": "What’s it like inside a data centre? I went to China to find out Stuff",
-    "outlet": "Stuff",
-    "feed": "Google News Business"
-   },
-   {
-    "title": "'No cowboys!': Being a debt collector and other unusual jobs - RNZ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFdxeXNNZFpTUXNLMWJ5OWZONmZVUWhDdWRBNHhiNmRjR2p5dHI2Q0pIeVZiU2cwdG5MbjE1Qk8wQ2VENGNRNmNWNHVoQ3h3YUNBSmJEWThza0xhekZMcmw4dm1UN3Ffd1AyX0FJV2MyNVBYRHh6aUpEbDZjSU1TNWloRDZ0bXc5ZkxsUXplM1RjS3pmNUUzNUhramxhcWYwU0E?oc=5",
-    "date_utc": "2026-12-25T02:21:43Z",
-    "summary": "'No cowboys!': Being a debt collector and other unusual jobs RNZ",
-    "outlet": "RNZ",
-    "feed": "Google News Business"
-   },
-   {
-    "title": "Tree removal sparks dispute over destroyed garden and disturbed pet graves - NZ Herald",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQWxUNjNQTktJLVc1Nl9objNqZi16YXktWk9PN2FRTlJDQmRHd0tGRm1FeFN6X1FZbEdvRWtqLWJXYUhHMWhGcGdtRnBJRVE5dk1IWDE2WVU0WEZyVFVHWEQ2MUY2cDNHN18wblZJS01iakdMczRiMkd3YXRoMlJMNXlJZFNWdmdzZEZLZU1xMExoTUJsU1RONy10Z3NXVDRtaGlVMERDV1J1OElpc2MtQ3h2c05Xc0pUM05zcW9yZEEzd2VTdnNkU3VrUWF4Z0lTR29F?oc=5",
-    "date_utc": "2026-12-25T01:03:07Z",
-    "summary": "Tree removal sparks dispute over destroyed garden and disturbed pet graves NZ Herald",
-    "outlet": "NZ Herald",
     "feed": "Google News Business"
    }
   ],
@@ -2750,6 +2758,22 @@
     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
     "outlet": "The Verge AI",
     "feed": "The Verge AI"
+   },
+   {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "date_utc": "2026-12-26T21:30:32Z",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "outlet": "TechCrunch AI",
+    "feed": "TechCrunch AI"
+   },
+   {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "date_utc": "2026-12-26T18:25:12Z",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "outlet": "TechCrunch AI",
+    "feed": "TechCrunch AI"
    },
    {
     "title": "2026 was the year AI pace-quitting became a thing",
@@ -2892,22 +2916,6 @@
     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
     "date_utc": "2026-12-21T19:30:00Z",
     "summary": "Pricing will remain the same for both models.",
-    "outlet": "TechCrunch AI",
-    "feed": "TechCrunch AI"
-   },
-   {
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "date_utc": "2026-12-21T18:13:37Z",
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "outlet": "TechCrunch AI",
-    "feed": "TechCrunch AI"
-   },
-   {
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "date_utc": "2026-12-21T18:05:35Z",
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
     "outlet": "TechCrunch AI",
     "feed": "TechCrunch AI"
    },
@@ -3154,9 +3162,25 @@
    {
     "title": "OpenAI's Sam Altman warns AI has reached turning point - 1News",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-    "date_utc": "2026-12-26T12:11:10Z",
+    "date_utc": "2026-12-26T21:15:15Z",
     "summary": "OpenAI's Sam Altman warns AI has reached turning point 1News",
     "outlet": "1News",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5",
+    "date_utc": "2026-12-26T21:00:00Z",
+    "summary": "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI Fortune",
+    "outlet": "Fortune",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "Amazon Holds Talks With OpenAI and Meta on AI Shopping Agents - ClashReport",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakhRSHRwS3FiamVYN1c5Y2ZwYTNDNlJIdnRNY09xcnRVZTRxeXdUcFg3MmlHS2lQU3htSjlaMVlUVnl5aE05dHhWM01NcU1WRlRXa0FvSjMxRkRSdWFJOFpodVVyT1AtNlZEdnEzd3J2Wm1ZRTJoX0NJT3FQcUtOcjV4d1cwWXZUMnR2UHN6dTIwaHhLY0NnUFdjdmtCNzZZSlpiUkFQaEc4ZE9oVTZYX3VZcWtva0dMRzVxWU1PM0w?oc=5",
+    "date_utc": "2026-12-26T19:40:00Z",
+    "summary": "Amazon Holds Talks With OpenAI and Meta on AI Shopping Agents ClashReport",
+    "outlet": "ClashReport",
     "feed": "Google News AI"
    },
    {
@@ -3168,27 +3192,27 @@
     "feed": "Google News AI"
    },
    {
-    "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
-    "date_utc": "2026-12-26T17:33:32Z",
-    "summary": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It WSJ",
-    "outlet": "WSJ",
+    "title": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too - Arageek",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUNHZkRwcHl0ZXVPZlV6VG1aUy0wdFFUdzB6R0JHclJXcVVnc0xYOTJGZnJ0dUhuejJSOTdWdzd4M2FmRV9LQkJid0FzVExVUmRkWVR6V3oxX29MRDRLM2RfYXRDMzVHWjFSeWlWNjNsVGZieXRmZDM1UGNFVUpyYmtVSEcyUmdMQ1BPcVNBaHZfQ0dCRzZUMGwtUlpoYVJadTV3R3I1eVJkd3d0SzI1UXlLRlZqdkxUV3c0?oc=5",
+    "date_utc": "2026-12-26T20:38:57Z",
+    "summary": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too Arageek",
+    "outlet": "Arageek",
     "feed": "Google News AI"
    },
    {
-    "title": "OpenAI, Anthropic and Other AI Labs See at Least 16 Exits in 2026 - ClashReport",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUENuc2F4U2ZJcWVKYjE0NmtlX0dDRGFLYWFqQVAxRjhmb0RiNVNnVjFMWDd1a0pPeDNsRkp1YzM3dWtRSHZfTEwyLVBnSWVWUHRyNmdtUzdqRmZUYXh6bTRrMkFnNFlXRFlxWFZqVkNTa2ROSWdPOUhIQmRGM0xSRDJ0d2dHY0pBdkphSzRTTjFyZjk5d0RuV0NRS1dfOTBhY3l5T01Rb1dHYklsVHZoR1UwaHJLazNmZW91VS1KWGp6cGp0?oc=5",
-    "date_utc": "2026-12-26T13:38:00Z",
-    "summary": "OpenAI, Anthropic and Other AI Labs See at Least 16 Exits in 2026 ClashReport",
-    "outlet": "ClashReport",
+    "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work - The Decoder",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM244QVFab01uVHB3OTFtN1dZeEphWE9zdEo3R2M2U1IzeTcySnZuYXd4QjVVSmpSVnQ0OEJkeGpBMGl3NzAxU0pvRUdtdU9Ya0ZIR2k3RTI0UktYSEtjcmxoY3BLWmJFQmk1TEdCdW1Id2VvWXRpNFBNTDhqWGJuTTU1Nmc3Qms5VTJLa2ZwaDNSYWNqU3hOamZ2QVJuU3ZwSkZRNE1zOA?oc=5",
+    "date_utc": "2026-12-26T19:10:36Z",
+    "summary": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work The Decoder",
+    "outlet": "The Decoder",
     "feed": "Google News AI"
    },
    {
-    "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
-    "date_utc": "2026-12-26T15:27:37Z",
-    "summary": "Andy Jassy says Amazon is 'pretty far along' with some AI agents The Next Web",
-    "outlet": "The Next Web",
+    "title": "Anthropic researcher says Claude’s silent data edits are unintended and hit its own training data too - CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9URFFNOFJmaHVsU20xZVUzdXJ3R3VPZVVrcE9zeHJvZXZieVZrWW1YRWZhaThkeHVKRWVLd0dGSjJwLTFKOWVIR3h2Q0p4MW44M1FRT0dDMFlMUjhTU3V5UUJneHRLNE9wZ2ZnYTRSV0FISjE0Y2g0b0ZZSzJ2UQ?oc=5",
+    "date_utc": "2026-12-26T21:33:54Z",
+    "summary": "Anthropic researcher says Claude’s silent data edits are unintended and hit its own training data too CASRAI",
+    "outlet": "CASRAI",
     "feed": "Google News AI"
    },
    {
@@ -3200,11 +3224,51 @@
     "feed": "Google News AI"
    },
    {
+    "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
+    "date_utc": "2026-12-26T15:27:37Z",
+    "summary": "Andy Jassy says Amazon is 'pretty far along' with some AI agents The Next Web",
+    "outlet": "The Next Web",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "Where Will Anthropic Stock Be in 5 Years? - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
+    "date_utc": "2026-12-26T09:19:01Z",
+    "summary": "Where Will Anthropic Stock Be in 5 Years? The Motley Fool",
+    "outlet": "The Motley Fool",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "How fears of an AI apocalypse broke into the mainstream in 2026 - 1News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXNDNjdtelpkVjNsY1lPYkhvMTJwamY0N3pwaVgzSXRQSi0wSEZGN3hVUk1jUHBFOUFDLXFKSURiR1lsQlNQMFhMY2VCTTdXODFDelJtdG8waHJrbHlkbFlXQmdUalcyMDVsanp0b2tLWVdLMWM5MU10eVlfejZidlA1dzJMYUxrOTJvRlZpMW8zVVBjNlZYZG9HVjIxR3lR?oc=5",
+    "date_utc": "2026-12-26T20:57:21Z",
+    "summary": "How fears of an AI apocalypse broke into the mainstream in 2026 1News",
+    "outlet": "1News",
+    "feed": "Google News AI"
+   },
+   {
     "title": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test - Kingy AI",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVnhwOGt2a1RTc0Nual9iUHRDVWFvdlNmOHRJM0swVlRrajAtb2VuSEdhazUtN3BkMUZ6YUg0cjk5QnlHOFN2ZjVrd2pYZ0VjaG8zSWNzbW9xOHhLckZTYWNGWE5EQ25rUUtKMXVVV1ZUMXBn?oc=5",
     "date_utc": "2026-12-26T14:58:36Z",
     "summary": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test Kingy AI",
     "outlet": "Kingy AI",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "OpenAI Skydive reaches Windows with tighter Fastest limits - Quasa.io",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmJfRXlKYWl4LXF4aDItZDNORTBXOGJLYkxoVERrOVh4Vmw5T1g1ZExVeWZTWXJlY3NsRE9IYTE0X01zbF9Jd2FQTUNyU1MxQU0tUlExRFRXVnhYd0RRc3FIQWpHTnBfNWpRR29lWE9qbkhqbnJ6WjQzT0FLZzZIMHlyWnVfUl8xUXlodkxLa3NySV82MllsUzdLcEwzRGphR1E?oc=5",
+    "date_utc": "2026-12-26T21:29:00Z",
+    "summary": "OpenAI Skydive reaches Windows with tighter Fastest limits Quasa.io",
+    "outlet": "Quasa.io",
+    "feed": "Google News AI"
+   },
+   {
+    "title": "OpenAI Unveils 71 Unions of Its AI Agents - Brief IA",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONzFRamsyU3lGemdJNGJLaVJOZjhpejY1NGhJc0RySFV3UkdQOHFLWFNPRTBVVUtuRDUzTXpwNUR0RTNxdTVyZkNwWWFtSy1TOElFU1NHeS14RTZxdEg3MnhMV0k3Y2lJUzJyWjNKZGMyN2pTb0owQU9TMmRtaUpBTGYtOERHUQ?oc=5",
+    "date_utc": "2026-12-26T13:15:00Z",
+    "summary": "OpenAI Unveils 71 Unions of Its AI Agents Brief IA",
+    "outlet": "Brief IA",
     "feed": "Google News AI"
    },
    {
@@ -3224,51 +3288,19 @@
     "feed": "Google News AI"
    },
    {
-    "title": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTFsZDlsUWMwZ1F1dno0R05rRDNISm16WkJVYWxDWldvdjd2TW1PeE1Vd2FxcVVRVU1tbTVpOWZrcy1icWhrNXhBUGF6S0tsSXVZMEk4c3lXOGl0YU5ZVnFyTFZZLWhub0NFbnFXa0MxcTJQMWxMdTl4MnJGSFFseXdVZGx5aURFNVBNWm8xWnFITkhiX2JGMXB3N0NCR0U?oc=5",
-    "date_utc": "2026-12-26T15:23:00Z",
-    "summary": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s 24/7 Wall St.",
-    "outlet": "24/7 Wall St.",
+    "title": "OpenAI, Anthropic and Other AI Labs See at Least 16 Exits in 2026 - ClashReport",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUENuc2F4U2ZJcWVKYjE0NmtlX0dDRGFLYWFqQVAxRjhmb0RiNVNnVjFMWDd1a0pPeDNsRkp1YzM3dWtRSHZfTEwyLVBnSWVWUHRyNmdtUzdqRmZUYXh6bTRrMkFnNFlXRFlxWFZqVkNTa2ROSWdPOUhIQmRGM0xSRDJ0d2dHY0pBdkphSzRTTjFyZjk5d0RuV0NRS1dfOTBhY3l5T01Rb1dHYklsVHZoR1UwaHJLazNmZW91VS1KWGp6cGp0?oc=5",
+    "date_utc": "2026-12-26T13:38:00Z",
+    "summary": "OpenAI, Anthropic and Other AI Labs See at Least 16 Exits in 2026 ClashReport",
+    "outlet": "ClashReport",
     "feed": "Google News AI"
    },
    {
-    "title": "World's richest man Elon Musk says he started OpenAI as a \"side hustle\" - Billionaires.Africa",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHlKQ25FSWVNQ2lRMFp2TWhsSkp0LU1pUG5YMlpzb1p2UHRKT3E5U0NCUUZoVnpQaUd2eWZ5VVdDd0ZpQTFpc0lPQlNDR0pGbXJqLXNCeTd3bWtyM1FlZFNGWDV0ZXU4NFFXbUxmNWg1QmRQSWEyQmtkSGtqZlo4djNURW0wOVNUQmJmOF9ISk1XdFhfZDhITEJEQzJEcEtBX0pMSWV4QThoTUh1SDZnbWJn?oc=5",
-    "date_utc": "2026-12-26T11:53:17Z",
-    "summary": "World's richest man Elon Musk says he started OpenAI as a \"side hustle\" Billionaires.Africa",
-    "outlet": "Billionaires.Africa",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "Amazon CEO Andy Jassy Personally Ordered Studio to Drop OpenAI Film 'Artificial,' WSJ Reports - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqdDFKdldLOWNmTnppSFpVb29VS1lvS0ZSNVdGOC1ldHVBRmZuYl9YWkNLbGpSX1lvZ20tS0dndWtZNlYtZWdTYU82U3hIN0RLRHBfa1ZCM3V5YldQWGlPc2FjQ0Vkd0JvUHloSTM5OWh0cW5USlE?oc=5",
-    "date_utc": "2026-12-26T15:25:00Z",
-    "summary": "Amazon CEO Andy Jassy Personally Ordered Studio to Drop OpenAI Film 'Artificial,' WSJ Reports BigGo Finance",
-    "outlet": "BigGo Finance",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "Western public opinion towards AI defined by distrust, survey finds - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5",
-    "date_utc": "2026-12-26T08:10:00Z",
-    "summary": "Western public opinion towards AI defined by distrust, survey finds The Guardian",
-    "outlet": "The Guardian",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnlPV3diX1VlV3hFbmRPT0NiSkdoZk5hR3NqRjh5eWwzSUoxS2g3Q1JpS3dXMFgyRUZuc1FQd1N5NEJ2YmNGRjlSX25TM1YtQkFyT180dEo5a25ZYXU2cWtaQzBRV0JtTHk4MDNpaE5zMEpOOG5UZURrSUhHZjRPcVoxYVV6SnhsUnV4aTRTVGg?oc=5",
-    "date_utc": "2026-12-26T13:00:00Z",
-    "summary": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture Fortune",
-    "outlet": "Fortune",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "OpenAI has a new plan to change how your office works - TheStreet",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUlIWjV6Mm5VMmJDTWYySTE2LWFqMmx1U1BqMV94UTZ0NmxsM3pBSkVpejlJU25CdVl3bGhFMXRQR3hqTThjUVh1bjJkakpLUTNOVW5STzZlSXV3UlZzTDNqYXRsa3VUN04xOTktNTVDeHA0Q1ZsRmlqNW1uZklyS2oxRk1MUDktZ0V6N28tNHY2bHNLZU00bEhRZEEwVXk4RE1yNWpMN0I?oc=5",
-    "date_utc": "2026-12-26T14:11:44Z",
-    "summary": "OpenAI has a new plan to change how your office works TheStreet",
-    "outlet": "TheStreet",
+    "title": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk9NZkFVbmhzZzFwOTNyQ0txek5tc0VpRkFFUUt1RjBfVmUteFlSWWRQMC1kZmtTNF9UaERfVWF6NnJ6eDRkVGtmODZHMFZYZFhycFl1eXJpeHpVQkhwMnF0ckVRc1pZYzJBYUtNUXdhSXNsVm5abFY3Y3JCY05xaUJOT2JaZXNaV0NDSlJ0UnFQUmtFcE1GczN3?oc=5",
+    "date_utc": "2026-12-26T15:23:31Z",
+    "summary": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s Yahoo Finance",
+    "outlet": "Yahoo Finance",
     "feed": "Google News AI"
    },
    {
@@ -3286,35 +3318,11 @@
     "summary": "OpenAI Is Planning Its Own Retail Stores to Sell AI Devices, Job Listings Reveal Yahoo Finance",
     "outlet": "Yahoo Finance",
     "feed": "Google News AI"
-   },
-   {
-    "title": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IWmlRX1lqSG9rMmhpWU1uSkJGYlNVT0VvcEJpZ2NOMmRVTDdTRER3N0w5QW0wY3VQY2piaTRrVGlJSDhYLWdxQ3JEWGJOeWpsTExUQTU1ZXFFRmJ4M2Y4TzlDNHlXWUQwRDZHX0lUZ2FZTnA3XzB5RmhPTQ?oc=5",
-    "date_utc": "2026-12-26T09:39:00Z",
-    "summary": "Where Will Anthropic Stock Be in 5 Years? Nasdaq",
-    "outlet": "Nasdaq",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "It Turns Out That Amazon Dropped “Artificial” Because It Didn’t Want to Trash Its Business Partners at OpenAI - Futurism",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHlxR09DSFpBNENENkNyM1NhQVl4Z1VNUXJhbGJFYVpZbUdxT3JscDMxVzhOeFhqc29XbTB4OE1JT0xtWGtZMFMzT1JnSFZTUW5UUlVDRTQzSjZlRkRCTVVzc05xdzhZMlpBZnlySFVMMTRCN3hxQmFFMkhhc18zWGdkT1liS2hodnNFZ2hUM2hhZXA5WXJLUlhkRUp1RnYzdjZV?oc=5",
-    "date_utc": "2026-12-26T14:50:00Z",
-    "summary": "It Turns Out That Amazon Dropped “Artificial” Because It Didn’t Want to Trash Its Business Partners at OpenAI Futurism",
-    "outlet": "Futurism",
-    "feed": "Google News AI"
-   },
-   {
-    "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI? - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVl1TUhwUzd3WmVQWGo5cFV5eC1rVmdzeVQ1SFdWNW5RT1VyaDlmVEFJSUNiWU1BTG5IMVFqM2pSbHpCMFRhT2dSSWs3QnU0RDFMTzRaaGxSb3VJbmRVWnJPd1pLN1pzUDB0OHVNS2N1V2FYRTFKUlFoZDFaSzlKb1pHTXpQbHFZOEdFZGRaZTRUcnZTa2RoZXNRVUJDNlU?oc=5",
-    "date_utc": "2026-12-26T13:09:07Z",
-    "summary": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI? Yahoo Finance",
-    "outlet": "Yahoo Finance",
-    "feed": "Google News AI"
    }
   ]
  },
  "counts": {
-  "nz": 195,
+  "nz": 196,
   "world": 138,
   "ai": 80
  },
@@ -3323,7 +3331,7 @@
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:26:34Z"
+   "newest_utc": "2026-12-26T20:50:14Z"
   },
   "RNZ Political": {
    "ok": true,
@@ -3335,25 +3343,25 @@
    "ok": true,
    "error": null,
    "items": 17,
-   "newest_utc": "2026-12-26T05:17:55Z"
+   "newest_utc": "2026-12-26T20:49:43Z"
   },
   "1News": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:00:29Z"
+   "newest_utc": "2026-12-26T21:43:29Z"
   },
   "NZ Herald": {
    "ok": true,
    "error": null,
    "items": 10,
-   "newest_utc": "2026-12-26T17:00:00Z"
+   "newest_utc": "2026-12-26T21:31:45Z"
   },
   "Stuff": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:15:58Z"
+   "newest_utc": "2026-12-26T20:48:59Z"
   },
   "Newsroom": {
    "ok": true,
@@ -3364,8 +3372,8 @@
   "The Spinoff": {
    "ok": true,
    "error": null,
-   "items": 7,
-   "newest_utc": "2026-12-26T16:04:28Z"
+   "items": 8,
+   "newest_utc": "2026-12-26T16:04:00Z"
   },
   "interest.co.nz": {
    "ok": true,
@@ -3383,31 +3391,31 @@
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:36:03Z"
+   "newest_utc": "2026-12-26T21:46:38Z"
   },
   "Google News NZ": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T15:00:00Z"
+   "newest_utc": "2026-12-26T21:46:38Z"
   },
   "RNZ World": {
    "ok": true,
    "error": null,
-   "items": 2,
+   "items": 1,
    "newest_utc": "2026-12-24T23:17:38Z"
   },
   "BBC World": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T16:48:08Z"
+   "newest_utc": "2026-12-26T21:38:10Z"
   },
   "Al Jazeera": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:05:04Z"
+   "newest_utc": "2026-12-26T21:25:48Z"
   },
   "The Guardian World": {
    "ok": true,
@@ -3425,25 +3433,25 @@
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T08:37:57Z"
+   "newest_utc": "2026-12-26T20:34:58Z"
   },
   "Google News Pacific": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T11:55:12Z"
+   "newest_utc": "2026-12-26T20:00:00Z"
   },
   "Google News World": {
    "ok": true,
    "error": null,
-   "items": 6,
-   "newest_utc": "2026-12-26T09:51:06Z"
+   "items": 7,
+   "newest_utc": "2026-12-26T18:15:32Z"
   },
   "Google News Business": {
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:36:03Z"
+   "newest_utc": "2026-12-26T20:49:43Z"
   },
   "The Verge AI": {
    "ok": true,
@@ -3455,7 +3463,7 @@
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-25T23:25:29Z"
+   "newest_utc": "2026-12-26T21:30:32Z"
   },
   "Ars Technica AI": {
    "ok": true,
@@ -3473,7 +3481,7 @@
    "ok": true,
    "error": null,
    "items": 20,
-   "newest_utc": "2026-12-26T17:33:32Z"
+   "newest_utc": "2026-12-26T21:33:54Z"
   }
  }
 }
