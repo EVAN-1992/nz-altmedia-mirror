@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T01:23:11Z",
+  "generated_utc": "2026-12-26T10:21:05Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,24 @@
     ],
     "youtube": [
       {
+        "title": "🇦🇺 \"The measure of a man is integrity, honesty, honour, and the ability to turn up.\" - Graham Hood",
+        "url": "https://www.youtube.com/watch?v=PxrNJ17kzK4",
+        "date_utc": "2026-12-26T07:01:47Z",
+        "summary": "🇦🇺 \"The measure of a man is integrity, honesty, honour, and the ability to turn up.\" - Graham “Hoody” Hood - Former Qantas Pilot, Club Grubbery Founder @Club-Grubbery and new RCR Australia-based host. 🇦🇺 Hoody delivers a powerful reminder that real masculinity isn't about appearances or swagger. It's about character, courage and being there when it matters. Are we teaching young men to build impressive bodies while neglecting the character and integrity that actually define them? 🎥 Watch here: https://rcr.media/episodes/under-the-hood-with-graham-hoody-hood-what-defines-a-real-man #RCRMedia #UnderTheHood"
+      },
+      {
+        "title": "\"Why they want to gift that, basically giving away $21.5 million of ratepayer assets?\"",
+        "url": "https://www.youtube.com/watch?v=Ymxz7bz_-Cw",
+        "date_utc": "2026-12-26T06:01:46Z",
+        "summary": "\"Why they want to gift that, basically giving away $21.5 million of ratepayer assets?\" - Kathryn Ennis-Carter, Council Watch Co-Host Kathryn Ennis-Carter questions Kāpiti Coast District Council's reported plan to transfer its older persons' housing portfolio while also committing millions to a new social housing development. Should councils be allowed to transfer millions in publicly owned housing assets without first giving ratepayers a full explanation of the financial consequences? 🎥 Watch here: https://rcr.media/episodes/council-watch-special-is-your-council-hiding-how-it-spends-your-money #RCRMedia"
+      },
+      {
+        "title": "So, if you get one of these, purposefully, accidentally drop it on the road in front of an...",
+        "url": "https://www.youtube.com/watch?v=ePKN7Hg4IzQ",
+        "date_utc": "2026-12-26T05:01:24Z",
+        "summary": "\"So, if you get one of these, purposefully, accidentally drop it on the road in front of an oncoming truck.\" - Steven Sykes Steven's Christmas tech advice comes with a rather unconventional disposal method! 🤣 But behind the humour is a serious warning. From smartwatches collecting sensitive health data to smart TVs tracking what you watch, Steven says our obsession with convenience is turning everyday technology into surveillance tools. His advice? Ditch Windows for Linux, de-Google your Android and keep your smart TV offline! Are we willingly turning our homes into surveillance hubs, sacrificing our privacy just to count our steps and watch Netflix? 🎥 Watch here: https://rcr.media/episodes/tech-tuesday-with-steven-sykes-practical-steps-to-strengthen-online-security #RCRMedia #TechTuesday"
+      },
+      {
         "title": "🎄🕯️🎁 A Christmas message from Peter Williams!",
         "url": "https://www.youtube.com/shorts/qO1VGrWYfcc",
         "date_utc": "2026-12-24T18:30:57Z",
@@ -196,24 +214,6 @@
         "url": "https://www.youtube.com/shorts/dYVxmKDDnGc",
         "date_utc": "2026-12-22T05:19:30Z",
         "summary": "\"So, if someone next to you has an Apple Watch, it'll be listening to everything that you say.\" - Steven Sykes Steven Sykes warns that Apple Watch listening and AI recap features are putting private conversations at risk, allowing the wearer to capture what others say without their knowledge or consent. Should someone else's smartwatch be allowed to listen to your private conversations without your permission? 🎥 Watch here: https://rcr.media/episodes/tech-tuesday-with-steven-sykes-practical-steps-to-strengthen-online-security #RCRMedia #TechTuesday"
-      },
-      {
-        "title": "Chantelle Baker examines how taxpayer-funded broadcasters covered The Opportunity Party",
-        "url": "https://www.youtube.com/shorts/LeHkaOskd38",
-        "date_utc": "2026-12-22T05:00:36Z",
-        "summary": "📺 RNZ and TVNZ gave TOP plenty of airtime. But what were voters actually being told? RCR contributor Chantelle Baker examines how taxpayer-funded broadcasters covered the Opportunity Party compared to other parties, raising serious questions about media bias, impartiality and the influence of the media your taxes pay for. 🎥 For political news, analysis and perspectives you won't find elsewhere, head to https://RCR.Media #RCRMedia"
-      },
-      {
-        "title": "🇦🇺 \"The most secure information is the information never collected.\" - Paul Conlon",
-        "url": "https://www.youtube.com/shorts/dMFMhPlJkKI",
-        "date_utc": "2026-12-21T07:00:49Z",
-        "summary": "🇦🇺 \"The most secure information is the information never collected.\" - Paul Conlon, Author & Engineer 🇦🇺 Paul Conlon argues that avoiding unnecessary loyalty programmes could be one of the simplest ways to reduce your exposure to data breaches and identity theft. Should businesses have to justify collecting our personal information in the first place, rather than simply promising to keep it safe afterwards? 🎥 Watch here: https://rcr.media/episodes/paul-conlon-author-engineer-the-privacy-risks-of-loyalty-programmes #RCRMedia"
-      },
-      {
-        "title": "The fight for the future of freedom really rests on a society's ability to preserve privacy in...",
-        "url": "https://www.youtube.com/shorts/0hPrY4iRkkc",
-        "date_utc": "2026-12-21T06:00:45Z",
-        "summary": "\"The fight for the future of freedom really rests on a society's ability to preserve privacy in society.\" - Naomi Brockwell, Ludlow Institute President & Founder Naomi Brockwell warns that once governments and powerful organisations gain enough surveillance capability, ordinary people may lose the ability to push back. Are we sacrificing the very freedoms that protect us from government overreach in exchange for promises of greater security? 🎥 Watch here: https://rcr.media/episodes/naomi-brockwell-ludlow-institute-president-founder-the-free-internet-is-disappearing-expert-warns-of-growing-digital-authoritarianism #RCRMedia"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-24T18:30:57Z"
+      "newest_utc": "2026-12-26T07:01:47Z"
     },
     "platform youtube": {
       "ok": true,
