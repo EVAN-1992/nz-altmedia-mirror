@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T13:40:17Z",
+  "generated_utc": "2026-12-27T19:53:36Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,12 @@
     ],
     "youtube": [
       {
+        "title": "Would You Have Got the Same Sentence?",
+        "url": "https://www.youtube.com/shorts/hipL-95Js9k",
+        "date_utc": "2026-12-27T18:15:52Z",
+        "summary": "“Nine months home detention on a pension.” — Meagan McNamara This clip certainly struck a nerve with Kiwis in 2026, raising uncomfortable questions about accountability and equality before the law. Should we expect higher standards from those entrusted with upholding the law? And would an ordinary Kiwi have received the same sentence? 🎥 Watch here: https://rcr.media/episodes/meagans-life-is-mental-dear-santa-lets-discuss-the-nz-police #BestOf2026 #RCRMedia"
+      },
+      {
         "title": "🏆 BEST OF 2026 | When the facts get in the way of a good narrative.",
         "url": "https://www.youtube.com/shorts/9bhQK7Vnk7A",
         "date_utc": "2026-12-27T05:15:33Z",
@@ -208,12 +214,6 @@
         "url": "https://www.youtube.com/shorts/aB87w2U97vo",
         "date_utc": "2026-12-22T06:00:46Z",
         "summary": "\"And this has been a huge decision for the court of appeal to turn around and say: 'Health NZ that's a personal grievance’…” - Katie Ashby-Koppens, head of legal for VFF and RCR A hospital administrator dismissed over COVID vaccination requirements fought through multiple legal proceedings before securing recognition that she had raised a personal grievance. How many other dismissed workers could now have grounds to challenge decisions that previously shut them out? 🎥 Watch here: https://rcr.media/episodes/legal-hub-katie-ashby-koppens-covid-legal-victory-could-open-the-door-for-others #RCRMedia #LegalHub"
-      },
-      {
-        "title": "🎄🕯️ A Christmas message from Maree Buscke!",
-        "url": "https://www.youtube.com/shorts/NVaH8d40DEE",
-        "date_utc": "2026-12-22T05:30:31Z",
-        "summary": "🎄🕯️ A Christmas message from Maree Buscke! A big thank you to everyone who has supported RCR, engaged with our content, listened, shared and contributed throughout the year. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️🎁 #RCRMedia"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-27T05:15:33Z"
+      "newest_utc": "2026-12-27T18:15:52Z"
     },
     "platform youtube": {
       "ok": true,
