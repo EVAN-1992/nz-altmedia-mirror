@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T11:55:28Z",
+  "generated_utc": "2026-12-28T22:45:13Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,12 @@
     ],
     "youtube": [
       {
+        "title": "No Biometrics? No Business.",
+        "url": "https://www.youtube.com/watch?v=bj_2tdFe1-U",
+        "date_utc": "2026-12-28T18:05:30Z",
+        "summary": "🏆 BEST OF 2026 | The power of saying NO. “No, I'm not playing your silly game. I'm taking my business elsewhere.” — Steven Sykes, Tech Analyst With digital identity and biometric verification increasingly on the agenda, this popular clip from 2026 is well worth revisiting. Businesses need customers. Never underestimate the power of taking your dollars elsewhere when a company oversteps the mark. If enough Kiwis insisted on retaining non-biometric alternatives, how quickly might businesses rethink their approach? 🎥 Watch here: https://rcr.media/episodes/tech-tuesday-steven-sykes-privacy-phones-and-the-price-of-convenience 🔗 Explore the risks of Digital ID: https://realitycheck.radio/digitalid/ #BestOf2026 #RCRMedia"
+      },
+      {
         "title": "If there is any argument against social media restrictions based on age verification, it is these...",
         "url": "https://www.youtube.com/shorts/7ClDDzuPZ3Y",
         "date_utc": "2026-12-28T05:00:21Z",
@@ -208,12 +214,6 @@
         "url": "https://www.youtube.com/watch?v=7wHSu-CsdTg",
         "date_utc": "2026-12-22T07:00:42Z",
         "summary": "🇦🇺 \"So, he's so focused on grandstanding on the global stage while our living standards decrease here.\" - Tim Wilms from The Unshackled 🇦🇺 Tim Wilms blasts Anthony Albanese for promoting AI regulation internationally while Australians face cyber security threats and mounting cost-of-living pressures at home. Should Albanese spend less time positioning himself as a global AI leader and more time addressing Australia's security and economic problems? 🎥 Watch here: https://rcr.media/episodes/the-wilms-report-with-tim-wilms-australias-crisis-of-confidence-as-cyber-attacks-mount #RCRMedia #TheWilmsReport"
-      },
-      {
-        "title": "🎄🕯️🎁 A Christmas message from Marty Gibson!",
-        "url": "https://www.youtube.com/watch?v=48eaSMBBoMI",
-        "date_utc": "2026-12-22T06:20:23Z",
-        "summary": "🎄🕯️🎁 A Christmas message from Marty Gibson! A big thank you to everyone who has supported RCR throughout the year. Marty shares a few thoughts on taking a break from the media, appreciating life and focusing on being our best selves. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️ #RCRMedia"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-28T05:00:21Z"
+      "newest_utc": "2026-12-28T18:05:30Z"
     },
     "platform youtube": {
       "ok": true,
