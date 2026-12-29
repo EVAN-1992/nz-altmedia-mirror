@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T07:26:08Z",
+  "generated_utc": "2026-12-29T17:25:37Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -218,7 +218,98 @@
     ]
   },
   "the_platform_nz": {
-    "youtube": [],
+    "youtube": [
+      {
+        "title": "Christine Rankin Reflects On Events & Politics From 2026",
+        "url": "https://www.youtube.com/watch?v=4wC8AY3vzWw",
+        "date_utc": "2026-12-18T19:31:14Z",
+        "summary": ""
+      },
+      {
+        "title": "Ashley Church - The Good, The Bad, The Totally Ugly & The Hung Parliament: 2026 In Review",
+        "url": "https://www.youtube.com/watch?v=2fuBzfPXG-8",
+        "date_utc": "2026-12-18T03:33:35Z",
+        "summary": ""
+      },
+      {
+        "title": "Sall Grover Takes A Look Back On All The Woke Nonsense In Australia & The Giggle Vs Tickle Case",
+        "url": "https://www.youtube.com/watch?v=XlhMUJNikY8",
+        "date_utc": "2026-12-18T02:44:11Z",
+        "summary": "Australian women's rights advocate, Sall Grover takes a look back on all the woke nonsense in Australia and the Giggle vs Tickle case."
+      },
+      {
+        "title": "Highlight Of The Year 2026: The Platform's Family",
+        "url": "https://www.youtube.com/watch?v=KS8cA3KAFz0",
+        "date_utc": "2026-12-18T02:00:26Z",
+        "summary": "Highlight of the Year 2026: The Platform's family"
+      },
+      {
+        "title": "Taxpayers' Union's Jordan Williams On The MP Perk-Busting Crusade",
+        "url": "https://www.youtube.com/watch?v=yiZhYo-9HSo",
+        "date_utc": "2026-12-18T01:41:15Z",
+        "summary": ""
+      },
+      {
+        "title": "Cr John Watson And His Demand That Mayor Brown Resign Forthwith",
+        "url": "https://www.youtube.com/watch?v=vOKldCd6Riw",
+        "date_utc": "2026-12-18T01:33:23Z",
+        "summary": "Cr John Watson and his demand that Mayor Brown resign forthwith (an interesting interview)"
+      },
+      {
+        "title": "The Latest Excuse For Thuggery? \"Colonialism\" And Ancestor Noting.",
+        "url": "https://www.youtube.com/watch?v=qy64fUCBkcU",
+        "date_utc": "2026-12-18T01:25:42Z",
+        "summary": "The Latest Excuse For Thuggery? \"Colonialism\" And Ancestor Noting."
+      },
+      {
+        "title": "Sean Plunket Says Thank You & Merry Christmas!",
+        "url": "https://www.youtube.com/watch?v=3WvT60GXjBk",
+        "date_utc": "2026-12-18T00:15:45Z",
+        "summary": ""
+      },
+      {
+        "title": "Richard Pickett On Pleasant Point Christmas Parade",
+        "url": "https://www.youtube.com/watch?v=AfJrHNidhI8",
+        "date_utc": "2026-12-18T00:08:14Z",
+        "summary": ""
+      },
+      {
+        "title": "Free Speech Fridays #187 – Michael Laws & Leah Panapa",
+        "url": "https://www.youtube.com/watch?v=W3qtG8rY70Q",
+        "date_utc": "2026-12-17T23:59:19Z",
+        "summary": "Free Speech Fridays with Michael Laws & Leah Panapa is brought to you by the Free Speech Union. This week Sean Plunket and the panel discuss highs and lows of 2026, Luxon’s claim for Government by Christmas, favourite Platform callers, and more."
+      },
+      {
+        "title": "Bob McCoskrie On Another Year Of Cancel Culture & Free Speech",
+        "url": "https://www.youtube.com/watch?v=VjGmtk2XJ6A",
+        "date_utc": "2026-12-17T22:50:04Z",
+        "summary": ""
+      },
+      {
+        "title": "Chris Lynch Highlights A Great Year For Christchurch",
+        "url": "https://www.youtube.com/watch?v=QouLU_Hx74I",
+        "date_utc": "2026-12-17T22:22:43Z",
+        "summary": ""
+      },
+      {
+        "title": "CTU President Sandra Grey On The Pike River Prosecution",
+        "url": "https://www.youtube.com/watch?v=Kd4cU9J5Smg",
+        "date_utc": "2026-12-17T05:24:43Z",
+        "summary": "CTU president Sandra Grey on the Pike River prosecution and why the CTU wants a Nat to be Workplace Minister"
+      },
+      {
+        "title": "The De-Extinction Biotech Company Wanting To Resurrect The Woolly Mammoth, Dodo & Moa In NZ",
+        "url": "https://www.youtube.com/watch?v=w6ZUn-VGMi0",
+        "date_utc": "2026-12-17T04:26:55Z",
+        "summary": "Nic Rawlence - Associate Professor & Director at Otago University Palaeogenetics Laboratory - The de-extinction biotech company wanting to resurrect the woolly mammoth, the dodo and the moa in NZ."
+      },
+      {
+        "title": "Animal Justice Party Wants Tougher Animal Cruelty Laws After Cow Electrocuted",
+        "url": "https://www.youtube.com/watch?v=rffWMBO1ink",
+        "date_utc": "2026-12-17T04:03:18Z",
+        "summary": "Danette Wereta, National Secretary of Animal Justice Party - The Animal Justice Party is calling for tougher animal cruelty laws following the cow that was electrocuted over 800 times."
+      }
+    ],
     "opinions": [
       {
         "title": "Michael Laws - 18 November 2026",
@@ -297,7 +388,7 @@
   "counts": {
     "rcr_items": 20,
     "rcr_youtube": 15,
-    "platform_youtube": 0,
+    "platform_youtube": 15,
     "platform_opinions": 12
   },
   "sources": {
@@ -332,10 +423,10 @@
       "newest_utc": "2026-12-29T05:15:26Z"
     },
     "platform youtube": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "items": 0,
-      "newest_utc": null
+      "ok": true,
+      "error": null,
+      "items": 15,
+      "newest_utc": "2026-12-18T19:31:14Z"
     },
     "platform opinions": {
       "ok": true,
