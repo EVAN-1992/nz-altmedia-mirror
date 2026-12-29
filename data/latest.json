@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T17:25:37Z",
+  "generated_utc": "2026-12-29T23:47:10Z",
   "note": "Mirror of recent NZ independent-media output, refreshed by GitHub Actions every 3 hours. Exists because the brief's cloud runner cannot reach these domains directly. All date_utc values are ISO 8601 UTC; lists are newest first.",
   "reality_check_radio": {
     "articles_and_episodes": [
@@ -126,6 +126,12 @@
     ],
     "youtube": [
       {
+        "title": "Mass Immigration and Kiwi Identity: A Conversation Worth Having?",
+        "url": "https://www.youtube.com/shorts/gudScVJsZQ0",
+        "date_utc": "2026-12-29T18:16:08Z",
+        "summary": "🏆 BEST OF 2026 | A conversation that certainly got people talking! “Mass immigration is totally destroying the whole ethic of a nation.” — Brian Tamaki, True Patriots of NZ This Roving Report sparked a lively debate among our audience in 2026. Immigration, national identity and social cohesion can be contentious subjects, but that shouldn't put them off-limits for discussion. At RCR, we believe Kiwis are capable of hearing differing perspectives and drawing their own conclusions. What should New Zealand's immigration policy prioritise, and are we having a sufficiently open conversation about it? #BestOf2026 #RCRMedia #RovingReports"
+      },
+      {
         "title": "Could a Line on a Map Cost You Your Home?",
         "url": "https://www.youtube.com/shorts/8WY0CuJo4EI",
         "date_utc": "2026-12-29T05:15:26Z",
@@ -208,12 +214,6 @@
         "url": "https://www.youtube.com/shorts/OwhxWyR1Nq4",
         "date_utc": "2026-12-23T06:15:33Z",
         "summary": "🎄🕯️🎁 A Christmas message from Simon O'Connor! Simon reflects on the meaning of Christmas, the importance of faith and family, and the people who make RCR possible, with a big thank you to everyone who supports RCR. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️ #RCRMedia"
-      },
-      {
-        "title": "🎄🕯️🎁 A Christmas message from Michael Arbon!",
-        "url": "https://www.youtube.com/watch?v=UY1SOHPtGhI",
-        "date_utc": "2026-12-22T07:15:30Z",
-        "summary": "🎄🕯️🎁 A Christmas message from Michael Arbon! A big thank you to everyone who supports RCR from across the ditch 🇦🇺 Michael shares a special message of gratitude, along with thoughts for those facing loneliness or loss this Christmas, wishing everyone peace, hope and a safe festive season. 🎥 This holiday season, take a moment to catch up at https://RCR.Media Wishing you a very Merry Christmas and a Happy New Year from the entire team at RCR! ❤️ #RCRMedia"
       }
     ]
   },
@@ -420,7 +420,7 @@
       "ok": true,
       "error": null,
       "items": 15,
-      "newest_utc": "2026-12-29T05:15:26Z"
+      "newest_utc": "2026-12-29T18:16:08Z"
     },
     "platform youtube": {
       "ok": true,
